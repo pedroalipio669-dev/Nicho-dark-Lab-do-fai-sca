@@ -1,0 +1,111 @@
+# Configuração de um canal do projeto. Os valores "a-definir" saem da primeira pesquisa de nichos e
+# das decisões do dono; enquanto idioma ou nicho estiverem "a-definir", nenhum roteiro é produzido.
+
+[canal]
+nome = "Lab do Faísca"           # nome do canal nas redes (escolhido pelo dono em 2026-12-16)
+idioma = "a-definir"             # pt-BR | en-US | es-MX (a pesquisa recomenda um)
+nicho = "a-definir"              # id de um nicho de nichos.toml
+plataformas = ["youtube", "tiktok", "instagram"]
+videos_por_dia = 2
+# Duração alvo em segundos. O TikTok só paga (Creator Rewards) vídeos com 60 s ou mais;
+# o YouTube Shorts aceita até 3 min. Deixe as métricas ajustarem.
+duracao_alvo_seg = [60, 90]
+
+[voz]
+provedor = "elevenlabs"
+voice_id = ""                    # voz do canal na ElevenLabs, escolhida com o dono
+# Plano da conta da chave do ambiente: "gratis" ou "pago". No grátis, a narração não tem uso comercial
+# (nada dela vai ao ar) e a voz da biblioteca não funciona pela API: a narração vem em MP3, gerada pelo
+# dono numa conta paga (produzir --audio). Com chave de conta paga, mude para "pago".
+plano = "gratis"
+modelo = "eleven_multilingual_v2"
+estabilidade = 0.45
+similaridade = 0.80
+estilo = 0.15
+
+[imagens]
+provedor = "cloudflare"          # cloudflare (cota grátis diária, dividida entre os canais) | fal | openai (pagos)
+modelo_cloudflare = "@cf/black-forest-labs/flux-1-schnell"
+conta_cloudflare = "32c82af1f6c23ab49211396e31b43e6a"  # Account ID da Cloudflare (não é segredo; a chave fica no ambiente)
+modelo_fal = "fal-ai/flux/schnell"
+modelo_openai = "gpt-image-1"
+# Estilo das imagens de todos os vídeos do canal: ajuste ao nicho depois da pesquisa.
+estilo_visual = "documentary photography, natural colors, soft cinematic light, highly detailed, sharp focus"
+
+[video]
+largura = 1080
+altura = 1920
+fps = 30
+fonte = "Inter Display Black"    # arquivo em assets/fontes
+tamanho_legenda = 88
+cor_legenda = "#FFFFFF"
+cor_destaque = "#FFD400"         # palavra sendo falada
+legenda_maiusculas = true
+margem_inferior_legenda = 600    # px a partir da base; fica acima dos botões das redes
+volume_musica = 0.16
+sobra_final_seg = 0.8            # silêncio no fim para o vídeo não cortar a última palavra
+capa_seg = 0.6                   # cartão com o título no fim do vídeo; vira a capa no TikTok e no Instagram (0 = sem)
+gancho_na_tela = false           # true: a pergunta (o texto da capa) escrita na tela durante a cena 1, no lugar da legenda
+
+[publicacao]
+servico = "buffer"               # buffer (plano grátis, 3 canais) | upload-post (pago)
+fuso = "America/Sao_Paulo"
+horarios = ["12:00", "19:00"]
+divulgar_ia = true               # marca o conteúdo como gerado por IA em todas as redes
+categoria_youtube = "27"         # categoria dos vídeos no YouTube: 27 = Educação, 24 = Entretenimento
+# Para o dono deixar o vídeo público à mão no YouTube: "privado" e alguns minutos de antecedência
+# (TikTok e Instagram saem no horário). Só pelo Buffer.
+youtube_privacidade = "publico"  # publico | privado | nao-listado
+youtube_antecedencia_min = 0     # minutos antes do horário das outras redes (0 = junto)
+buffer_organizacao = ""          # vazio = a única organização da conta do Buffer
+perfil = ""                      # só no Upload-Post: nome do perfil criado lá
+
+# Canais do Buffer deste canal (python -m studio canais mostra os ids). Obrigatórios quando o mesmo
+# Buffer tem as contas de mais de um canal do projeto; vazios = a única conta de cada rede.
+# "a-definir" (desde 2026-12-16): o publicar recusa até as contas do Lab do Faísca estarem ligadas
+# na conta do Buffer dele e os ids gravados aqui. Assim, uma conversa aberta por engano no ambiente
+# nicho-dark (o Buffer do Planisfério) nunca publica nas contas do Planisfério.
+[publicacao.buffer_canais]
+youtube = "a-definir"
+tiktok = "a-definir"
+instagram = "a-definir"
+
+[metricas]
+min_horas = 48                   # compara os vídeos pela primeira leitura depois de 48 h no ar
+windsor_conta_youtube = ""       # id da conta do canal no Windsor.ai (vazio = única conta conectada)
+retencao_pelo_upload_post = true # só com servico = "upload-post": retenção do YouTube pelo Upload-Post
+
+[pesquisa]
+janela_dias = 30                 # só vídeos publicados nesse período
+videos_por_busca = 25
+consultas_por_nicho = 1          # cada consulta custa 100 unidades da cota diária (10.000)
+cota_max = 9000
+canal_pequeno_max_inscritos = 10000
+canal_novo_max_dias = 180
+
+[pesquisa.pesos]
+demanda = 0.30                   # views por dia dos vídeos que estão bombando
+abertura = 0.25                  # canais pequenos e novos chegando ao topo
+viralidade = 0.15                # views em relação ao tamanho do canal
+diversidade = 0.10               # topo não dominado por poucos canais
+monetizacao = 0.20               # quanto o mercado paga por mil views
+
+# Estimativas de terceiros para Shorts (US$ por mil views). O YouTube não publica esses números;
+# servem só para comparar mercados. Fontes no README.
+[[pesquisa.mercados]]
+codigo = "pt-BR"
+idioma = "pt"
+regiao = "BR"
+rpm_shorts = 0.04
+
+[[pesquisa.mercados]]
+codigo = "en-US"
+idioma = "en"
+regiao = "US"
+rpm_shorts = 0.20
+
+[[pesquisa.mercados]]
+codigo = "es-MX"
+idioma = "es"
+regiao = "MX"
+rpm_shorts = 0.035
