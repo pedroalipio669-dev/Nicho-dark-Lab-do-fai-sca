@@ -1,0 +1,118 @@
+# Nichos que a pesquisa compara. Cada nicho tem buscas em português (pt), inglês (en) e
+# espanhol (es). Por padrão só a primeira busca de cada idioma é usada (veja
+# pesquisa.consultas_por_nicho no config.toml de cada canal). Acrescente ou remova nichos à vontade.
+# "sensivel = true" marca temas em que o YouTube é mais rígido; o relatório avisa.
+
+[[nicho]]
+id = "curiosidades"
+nome = "Curiosidades e fatos"
+pt = ["curiosidades", "você sabia"]
+en = ["fun facts", "did you know"]
+es = ["curiosidades", "sabías que"]
+
+[[nicho]]
+id = "misterios"
+nome = "Mistérios não resolvidos"
+pt = ["mistérios não resolvidos", "mistério"]
+en = ["unsolved mysteries", "mystery"]
+es = ["misterios sin resolver", "misterio"]
+
+[[nicho]]
+id = "historia"
+nome = "História"
+pt = ["história curiosa", "fatos históricos"]
+en = ["history facts", "history"]
+es = ["historia curiosa", "datos históricos"]
+
+[[nicho]]
+id = "espaco"
+nome = "Espaço e universo"
+pt = ["universo espaço", "astronomia"]
+en = ["space facts", "universe"]
+es = ["universo espacio", "astronomía"]
+
+[[nicho]]
+id = "animais"
+nome = "Animais"
+pt = ["animais curiosidades", "animais incríveis"]
+en = ["animal facts", "amazing animals"]
+es = ["datos de animales", "animales increíbles"]
+
+[[nicho]]
+id = "psicologia"
+nome = "Psicologia e comportamento"
+pt = ["psicologia fatos", "psicologia"]
+en = ["psychology facts", "psychology"]
+es = ["datos psicológicos", "psicología"]
+
+[[nicho]]
+id = "corpo-humano"
+nome = "Corpo humano"
+pt = ["corpo humano curiosidades", "corpo humano"]
+en = ["human body facts", "human body"]
+es = ["cuerpo humano datos", "cuerpo humano"]
+
+[[nicho]]
+id = "ciencia"
+nome = "Ciência"
+pt = ["ciência curiosidades", "experimento científico"]
+en = ["science facts", "science"]
+es = ["datos de ciencia", "ciencia"]
+
+[[nicho]]
+id = "geografia"
+nome = "Geografia e países"
+pt = ["geografia curiosidades", "países curiosidades"]
+en = ["geography facts", "countries facts"]
+es = ["geografía datos", "países curiosidades"]
+
+[[nicho]]
+id = "tecnologia-ia"
+nome = "Tecnologia e IA"
+pt = ["inteligência artificial", "tecnologia curiosidades"]
+en = ["ai tools", "technology facts"]
+es = ["inteligencia artificial", "tecnología curiosidades"]
+
+[[nicho]]
+id = "estoicismo"
+nome = "Estoicismo e mentalidade"
+pt = ["estoicismo", "mentalidade"]
+en = ["stoicism", "mindset"]
+es = ["estoicismo", "mentalidad"]
+
+[[nicho]]
+id = "dinheiro"
+nome = "Dinheiro e economia"
+pt = ["educação financeira", "economia curiosidades"]
+en = ["money facts", "economics explained"]
+es = ["educación financiera", "economía curiosidades"]
+sensivel = true
+
+[[nicho]]
+id = "futebol"
+nome = "Futebol e esportes"
+pt = ["futebol curiosidades", "histórias do futebol"]
+en = ["football facts", "sports facts"]
+es = ["fútbol curiosidades", "historias del fútbol"]
+
+[[nicho]]
+id = "carros"
+nome = "Carros e máquinas"
+pt = ["carros curiosidades", "carros"]
+en = ["car facts", "cars"]
+es = ["datos de autos", "autos"]
+
+[[nicho]]
+id = "luxo"
+nome = "Luxo e bilionários"
+pt = ["bilionários", "luxo"]
+en = ["billionaire lifestyle", "luxury"]
+es = ["millonarios", "lujo"]
+
+[[nicho]]
+id = "terror"
+nome = "Histórias de terror e lendas"
+pt = ["histórias de terror", "lendas urbanas"]
+en = ["scary stories", "urban legends"]
+es = ["historias de terror", "leyendas urbanas"]
+sensivel = true

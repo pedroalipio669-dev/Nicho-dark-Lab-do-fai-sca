@@ -1,0 +1,2208 @@
+{
+ "mercados": [
+  {
+   "mercado": "en-US",
+   "nota_media_top": 74.2,
+   "rpm_shorts": 0.2,
+   "melhores_nichos": [
+    "ciencia",
+    "historia",
+    "geografia",
+    "animais",
+    "corpo-humano"
+   ],
+   "pct_fora_do_idioma": 0.3949367088607595
+  },
+  {
+   "mercado": "pt-BR",
+   "nota_media_top": 52.4,
+   "rpm_shorts": 0.04,
+   "melhores_nichos": [
+    "geografia",
+    "curiosidades",
+    "ciencia",
+    "corpo-humano",
+    "animais"
+   ],
+   "pct_fora_do_idioma": 0.36455696202531646
+  },
+  {
+   "mercado": "es-MX",
+   "nota_media_top": 49.4,
+   "rpm_shorts": 0.035,
+   "melhores_nichos": [
+    "geografia",
+    "futebol",
+    "terror",
+    "espaco",
+    "ciencia"
+   ],
+   "pct_fora_do_idioma": 0.2871536523929471
+  }
+ ],
+ "combinacoes": [
+  {
+   "nicho": "ciencia",
+   "nome": "Ciência",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": false,
+   "videos": 7,
+   "fora_do_idioma": 18,
+   "mediana_views": 3471594,
+   "mediana_views_dia": 318466.2418198371,
+   "pct_canais_pequenos": 0.0,
+   "pct_canais_novos": 0.42857142857142855,
+   "mediana_viralidade": 148.58958333333334,
+   "diversidade": 0.8571428571428571,
+   "engajamento": 0.013904264472407453,
+   "exemplos": [],
+   "componentes": {
+    "demanda": 0.969,
+    "abertura": 0.171,
+    "viralidade": 1.0,
+    "diversidade": 0.857,
+    "monetizacao": 1.0
+   },
+   "nota": 76.9,
+   "receita_30d_video_topo_us": 1910.7974509190226
+  },
+  {
+   "nicho": "historia",
+   "nome": "História",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": false,
+   "videos": 12,
+   "fora_do_idioma": 12,
+   "mediana_views": 2433252.5,
+   "mediana_views_dia": 144301.308711869,
+   "pct_canais_pequenos": 0.3333333333333333,
+   "pct_canais_novos": 0.3333333333333333,
+   "mediana_viralidade": 51.94611624441133,
+   "diversidade": 1.0,
+   "engajamento": 0.023722424362903387,
+   "exemplos": [
+    {
+     "id": "00qEKkuZuZM",
+     "titulo": "Why Warships Were Painted Like Zebras",
+     "canal": "claudeguy",
+     "views": 5949819,
+     "inscritos": 6720,
+     "idade_canal_dias": 858
+    },
+    {
+     "id": "YVsVu3R_200",
+     "titulo": "Two Countries Once Made HALF the World's GDP 🌏 What Happened? #facts",
+     "canal": "Map Unboxed",
+     "views": 1180259,
+     "inscritos": 4750,
+     "idade_canal_dias": 16
+    },
+    {
+     "id": "BgfGBIIkXzU",
+     "titulo": "How vada pav gets started #history #ai #facts #shorts #youtubeshorts",
+     "canal": "apex world",
+     "views": 2200050,
+     "inscritos": 9340,
+     "idade_canal_dias": 196
+    }
+   ],
+   "componentes": {
+    "demanda": 0.869,
+    "abertura": 0.333,
+    "viralidade": 0.777,
+    "diversidade": 1.0,
+    "monetizacao": 1.0
+   },
+   "nota": 76.1,
+   "receita_30d_video_topo_us": 865.807852271214
+  },
+  {
+   "nicho": "geografia",
+   "nome": "Geografia e países",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": false,
+   "videos": 22,
+   "fora_do_idioma": 3,
+   "mediana_views": 764155.5,
+   "mediana_views_dia": 41370.64574689552,
+   "pct_canais_pequenos": 0.45454545454545453,
+   "pct_canais_novos": 0.4090909090909091,
+   "mediana_viralidade": 80.64914272838286,
+   "diversidade": 0.8636363636363636,
+   "engajamento": 0.012304765459053697,
+   "exemplos": [
+    {
+     "id": "AH_4pHwyfqI",
+     "titulo": "Can Countries Roll Down a Hill (Roundest city) #geography #animation",
+     "canal": "Had I Known",
+     "views": 2796008,
+     "inscritos": 5500,
+     "idade_canal_dias": 75
+    },
+    {
+     "id": "s-MKI7UUbsc",
+     "titulo": "Does the USA Fit Inside South America?! 🇺🇸🌎🤯 (True Size Map)",
+     "canal": "Mapsnap 2.0",
+     "views": 549141,
+     "inscritos": 2950,
+     "idade_canal_dias": 87
+    },
+    {
+     "id": "TjJvActX390",
+     "titulo": "Do All 195 Countries Fit Inside the Pacific Ocean?! 🌍🌊",
+     "canal": "Mapsnap 2.0",
+     "views": 616968,
+     "inscritos": 2950,
+     "idade_canal_dias": 87
+    }
+   ],
+   "componentes": {
+    "demanda": 0.71,
+    "abertura": 0.436,
+    "viralidade": 0.87,
+    "diversidade": 0.864,
+    "monetizacao": 1.0
+   },
+   "nota": 73.9,
+   "receita_30d_video_topo_us": 248.22387448137312
+  },
+  {
+   "nicho": "animais",
+   "nome": "Animais",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": false,
+   "videos": 14,
+   "fora_do_idioma": 10,
+   "mediana_views": 5222793.0,
+   "mediana_views_dia": 406626.48051196465,
+   "pct_canais_pequenos": 0.07142857142857142,
+   "pct_canais_novos": 0.5,
+   "mediana_viralidade": 30.31030256028868,
+   "diversidade": 0.6428571428571429,
+   "engajamento": 0.014804035966693866,
+   "exemplos": [
+    {
+     "id": "8U6chIFhnfw",
+     "titulo": "Octopus VS Crab Limb Regrowth 🦀🐙",
+     "canal": "SKELEVISION",
+     "views": 6335565,
+     "inscritos": 3760,
+     "idade_canal_dias": 2346
+    }
+   ],
+   "componentes": {
+    "demanda": 1.0,
+    "abertura": 0.243,
+    "viralidade": 0.665,
+    "diversidade": 0.643,
+    "monetizacao": 1.0
+   },
+   "nota": 72.5,
+   "receita_30d_video_topo_us": 2439.758883071788
+  },
+  {
+   "nicho": "corpo-humano",
+   "nome": "Corpo humano",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": false,
+   "videos": 13,
+   "fora_do_idioma": 12,
+   "mediana_views": 2180840,
+   "mediana_views_dia": 117186.5645265188,
+   "pct_canais_pequenos": 0.15384615384615385,
+   "pct_canais_novos": 0.38461538461538464,
+   "mediana_viralidade": 29.934455445544554,
+   "diversidade": 1.0,
+   "engajamento": 0.018844631185719884,
+   "exemplos": [
+    {
+     "id": "FWwa6E0WDgg",
+     "titulo": "What Happens When You Break a Bone? #Shorts",
+     "canal": "Mindvast",
+     "views": 4267583,
+     "inscritos": 4320,
+     "idade_canal_dias": 280
+    },
+    {
+     "id": "GBhlFNiL550",
+     "titulo": "🍺 What Happens Inside Your Body After ONE Drink?",
+     "canal": "FactoraX",
+     "views": 2158375,
+     "inscritos": 4460,
+     "idade_canal_dias": 40
+    }
+   ],
+   "componentes": {
+    "demanda": 0.842,
+    "abertura": 0.246,
+    "viralidade": 0.662,
+    "diversidade": 1.0,
+    "monetizacao": 1.0
+   },
+   "nota": 71.4,
+   "receita_30d_video_topo_us": 703.1193871591129
+  },
+  {
+   "nicho": "tecnologia-ia",
+   "nome": "Tecnologia e IA",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": false,
+   "videos": 15,
+   "fora_do_idioma": 9,
+   "mediana_views": 262732,
+   "mediana_views_dia": 32653.527487588322,
+   "pct_canais_pequenos": 0.5333333333333333,
+   "pct_canais_novos": 0.26666666666666666,
+   "mediana_viralidade": 33.38398983481576,
+   "diversidade": 1.0,
+   "engajamento": 0.030023251600434835,
+   "exemplos": [
+    {
+     "id": "QAxeFEc2s-w",
+     "titulo": "Anthropic Says AI Wrote a Yemen Rocket's Software 💻 #yemen  #ai  #anthropic  #rocket  #technology",
+     "canal": "Rainbow Lab Films",
+     "views": 696638,
+     "inscritos": 3950,
+     "idade_canal_dias": 393
+    },
+    {
+     "id": "-FVLwbKGs4A",
+     "titulo": "Bad, Good, Great. AI tools edition✨🎉🔥",
+     "canal": "Market Smart With Sahil",
+     "views": 813871,
+     "inscritos": 1230,
+     "idade_canal_dias": 441
+    },
+    {
+     "id": "xZB0vvSePMk",
+     "titulo": "Claude turns a floor plan into a 3D house 🏠 #claude #aitools #3d #architecture",
+     "canal": "Daniel Pham",
+     "views": 93363,
+     "inscritos": 569,
+     "idade_canal_dias": 15
+    }
+   ],
+   "componentes": {
+    "demanda": 0.68,
+    "abertura": 0.427,
+    "viralidade": 0.685,
+    "diversidade": 1.0,
+    "monetizacao": 1.0
+   },
+   "nota": 71.3,
+   "receita_30d_video_topo_us": 195.92116492552995
+  },
+  {
+   "nicho": "espaco",
+   "nome": "Espaço e universo",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": false,
+   "videos": 16,
+   "fora_do_idioma": 9,
+   "mediana_views": 579634.0,
+   "mediana_views_dia": 39583.26846179251,
+   "pct_canais_pequenos": 0.375,
+   "pct_canais_novos": 0.5625,
+   "mediana_viralidade": 35.42256876612031,
+   "diversidade": 0.8125,
+   "engajamento": 0.013722360989006114,
+   "exemplos": [
+    {
+     "id": "5icgX2jJ5uM",
+     "titulo": "What Would Earth Look Like Without Humans? #space #cosmicexploration #earth #facts",
+     "canal": "Cosmic science infinite",
+     "views": 875815,
+     "inscritos": 7700,
+     "idade_canal_dias": 36
+    },
+    {
+     "id": "QbQRLBK2YOk",
+     "titulo": "What If We Launched All Earth's Trash Into Space? 🚀🌍😳 #shorts #facts",
+     "canal": "The Lake facto",
+     "views": 1608813,
+     "inscritos": 1130,
+     "idade_canal_dias": 1151
+    },
+    {
+     "id": "FIMRiDi3kfE",
+     "titulo": "Earth Becomes a Black Hole! 🌍🌀#Earth #BlackHole #SpaceFacts #ScienceFacts #WhatIf",
+     "canal": "SibtainVlogging_fact",
+     "views": 738843,
+     "inscritos": 4290,
+     "idade_canal_dias": 405
+    }
+   ],
+   "componentes": {
+    "demanda": 0.704,
+    "abertura": 0.45,
+    "viralidade": 0.697,
+    "diversidade": 0.812,
+    "monetizacao": 1.0
+   },
+   "nota": 71.0,
+   "receita_30d_video_topo_us": 237.4996107707551
+  },
+  {
+   "nicho": "curiosidades",
+   "nome": "Curiosidades e fatos",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": false,
+   "videos": 11,
+   "fora_do_idioma": 14,
+   "mediana_views": 2345394,
+   "mediana_views_dia": 258542.63644762977,
+   "pct_canais_pequenos": 0.09090909090909091,
+   "pct_canais_novos": 0.2727272727272727,
+   "mediana_viralidade": 5.755355555555555,
+   "diversidade": 0.9090909090909091,
+   "engajamento": 0.018124232043884216,
+   "exemplos": [
+    {
+     "id": "jDvepDYkDJ8",
+     "titulo": "I've Got a Temper Too! 😂 #animals #funny #facts",
+     "canal": "Ilaria Figurelli",
+     "views": 1566553,
+     "inscritos": 2400,
+     "idade_canal_dias": 14
+    }
+   ],
+   "componentes": {
+    "demanda": 0.943,
+    "abertura": 0.164,
+    "viralidade": 0.336,
+    "diversidade": 0.909,
+    "monetizacao": 1.0
+   },
+   "nota": 66.5,
+   "receita_30d_video_topo_us": 1551.2558186857786
+  },
+  {
+   "nicho": "futebol",
+   "nome": "Futebol e esportes",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": false,
+   "videos": 10,
+   "fora_do_idioma": 15,
+   "mediana_views": 942696.5,
+   "mediana_views_dia": 48916.266753173186,
+   "pct_canais_pequenos": 0.2,
+   "pct_canais_novos": 0.3,
+   "mediana_viralidade": 45.90741333818514,
+   "diversidade": 0.7,
+   "engajamento": 0.0059192160753525945,
+   "exemplos": [
+    {
+     "id": "YWZUftNetVA",
+     "titulo": "The Secret Behind Football Goalkeeper Gloves! ⚽",
+     "canal": "Fact Nive",
+     "views": 526252,
+     "inscritos": 8180,
+     "idade_canal_dias": 61
+    },
+    {
+     "id": "KoMjAqTseOY",
+     "titulo": "They gained the opposition's trust before making their move! #shorts #facts #usa #olympics",
+     "canal": "OddSeek",
+     "views": 553503,
+     "inscritos": 499,
+     "idade_canal_dias": 49
+    }
+   ],
+   "componentes": {
+    "demanda": 0.731,
+    "abertura": 0.24,
+    "viralidade": 0.751,
+    "diversidade": 0.7,
+    "monetizacao": 1.0
+   },
+   "nota": 66.2,
+   "receita_30d_video_topo_us": 293.49760051903917
+  },
+  {
+   "nicho": "psicologia",
+   "nome": "Psicologia e comportamento",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": false,
+   "videos": 22,
+   "fora_do_idioma": 3,
+   "mediana_views": 314216.5,
+   "mediana_views_dia": 26852.68498737961,
+   "pct_canais_pequenos": 0.36363636363636365,
+   "pct_canais_novos": 0.2727272727272727,
+   "mediana_viralidade": 27.26298746294961,
+   "diversidade": 0.8636363636363636,
+   "engajamento": 0.027603574033231416,
+   "exemplos": [
+    {
+     "id": "jhV3ID6pdOk",
+     "titulo": "If youre the youngest daughter how accurate was this Comment BABY GIRL.",
+     "canal": "Sibling Mind",
+     "views": 557616,
+     "inscritos": 2600,
+     "idade_canal_dias": 16
+    },
+    {
+     "id": "10kEzNjy3to",
+     "titulo": "The Rarest Personality INFJ Door Slam: Why They Cut You Off Forever 🚪 #psychology #shorts",
+     "canal": "Mind Psycology ",
+     "views": 943011,
+     "inscritos": 4540,
+     "idade_canal_dias": 35
+    },
+    {
+     "id": "aVY91Q1XdCA",
+     "titulo": "If youre the oldest child how accurate was this Comment OLDEST",
+     "canal": "Sibling Mind",
+     "views": 965169,
+     "inscritos": 2600,
+     "idade_canal_dias": 16
+    }
+   ],
+   "componentes": {
+    "demanda": 0.655,
+    "abertura": 0.327,
+    "viralidade": 0.643,
+    "diversidade": 0.864,
+    "monetizacao": 1.0
+   },
+   "nota": 66.1,
+   "receita_30d_video_topo_us": 161.11610992427768
+  },
+  {
+   "nicho": "terror",
+   "nome": "Histórias de terror e lendas",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": true,
+   "videos": 16,
+   "fora_do_idioma": 9,
+   "mediana_views": 3212576.5,
+   "mediana_views_dia": 212597.03467276972,
+   "pct_canais_pequenos": 0.0625,
+   "pct_canais_novos": 0.0625,
+   "mediana_viralidade": 21.147556885193765,
+   "diversidade": 0.75,
+   "engajamento": 0.02403647481780565,
+   "exemplos": [
+    {
+     "id": "WYMMRwMUDlY",
+     "titulo": "#scary #creepy #scarystories #mystery #paranormal #viral #foryou #fypシ゚viral",
+     "canal": "Horror Mystery creepy ",
+     "views": 2024114,
+     "inscritos": 5130,
+     "idade_canal_dias": 27
+    }
+   ],
+   "componentes": {
+    "demanda": 0.918,
+    "abertura": 0.062,
+    "viralidade": 0.591,
+    "diversidade": 0.75,
+    "monetizacao": 1.0
+   },
+   "nota": 65.5,
+   "receita_30d_video_topo_us": 1275.5822080366183
+  },
+  {
+   "nicho": "carros",
+   "nome": "Carros e máquinas",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": false,
+   "videos": 15,
+   "fora_do_idioma": 10,
+   "mediana_views": 1138321,
+   "mediana_views_dia": 93624.32622640951,
+   "pct_canais_pequenos": 0.13333333333333333,
+   "pct_canais_novos": 0.3333333333333333,
+   "mediana_viralidade": 10.0495125,
+   "diversidade": 0.8666666666666667,
+   "engajamento": 0.0055630807962077766,
+   "exemplos": [
+    {
+     "id": "h8cs5PGww1o",
+     "titulo": "Locked out of a moving car with the keys inside #trending #facts",
+     "canal": "Sweety",
+     "views": 979414,
+     "inscritos": 651,
+     "idade_canal_dias": 735
+    },
+    {
+     "id": "wmJEqnSRxqY",
+     "titulo": "This Car Modifier Has Next-Level Attitude! #facts",
+     "canal": "A6M Facts",
+     "views": 1198013,
+     "inscritos": 7550,
+     "idade_canal_dias": 190
+    }
+   ],
+   "componentes": {
+    "demanda": 0.814,
+    "abertura": 0.213,
+    "viralidade": 0.442,
+    "diversidade": 0.867,
+    "monetizacao": 1.0
+   },
+   "nota": 65.0,
+   "receita_30d_video_topo_us": 561.7459573584571
+  },
+  {
+   "nicho": "luxo",
+   "nome": "Luxo e bilionários",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": false,
+   "videos": 21,
+   "fora_do_idioma": 3,
+   "mediana_views": 487812,
+   "mediana_views_dia": 31767.648722473983,
+   "pct_canais_pequenos": 0.19047619047619047,
+   "pct_canais_novos": 0.2857142857142857,
+   "mediana_viralidade": 34.20897435897436,
+   "diversidade": 0.8095238095238095,
+   "engajamento": 0.006938732220087913,
+   "exemplos": [
+    {
+     "id": "CGtctjMGkcg",
+     "titulo": "The Billionaire Who Never Looks Down on Anyone 💸💰🤝 #lifestyle #billionaire #millionaire  #magnusvoss",
+     "canal": "Magnus Voss",
+     "views": 424285,
+     "inscritos": 2580,
+     "idade_canal_dias": 144
+    },
+    {
+     "id": "N-oyk-8nJ0I",
+     "titulo": "Elon Musk Ka Billion Dollar Empire! 💰  #billionairelifestyle",
+     "canal": "ExtremeLegacy ",
+     "views": 386901,
+     "inscritos": 1420,
+     "idade_canal_dias": 2770
+    },
+    {
+     "id": "QVSHDic3GjY",
+     "titulo": "Billionaire’s lifestyle ✨💸 #shorts #millionaire #billionaire",
+     "canal": "Luxinity",
+     "views": 272455,
+     "inscritos": 1210,
+     "idade_canal_dias": 15
+    }
+   ],
+   "componentes": {
+    "demanda": 0.677,
+    "abertura": 0.229,
+    "viralidade": 0.69,
+    "diversidade": 0.81,
+    "monetizacao": 1.0
+   },
+   "nota": 64.5,
+   "receita_30d_video_topo_us": 190.6058923348439
+  },
+  {
+   "nicho": "estoicismo",
+   "nome": "Estoicismo e mentalidade",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": false,
+   "videos": 16,
+   "fora_do_idioma": 8,
+   "mediana_views": 213619.0,
+   "mediana_views_dia": 16295.106798164434,
+   "pct_canais_pequenos": 0.25,
+   "pct_canais_novos": 0.5,
+   "mediana_viralidade": 11.946689977632253,
+   "diversidade": 0.8125,
+   "engajamento": 0.011957516629855334,
+   "exemplos": [
+    {
+     "id": "SQHrXUlMtXY",
+     "titulo": "5 Things You Must NEVER Give A Woman | Stoicism",
+     "canal": "The Mind Uncovered",
+     "views": 603729,
+     "inscritos": 4670,
+     "idade_canal_dias": 37
+    },
+    {
+     "id": "DVLaAvs4OSc",
+     "titulo": "Nobody Can Control You When You Drop These Two Things — Seneca #shorts #seneca #stoicism #quotes",
+     "canal": "Mind Control & Calm",
+     "views": 256749,
+     "inscritos": 1040,
+     "idade_canal_dias": 54
+    },
+    {
+     "id": "wjLCRXCO-VU",
+     "titulo": "Carl Jung on God #shorts  #motivation #stoicphilosophy #stoicism #mentalstrength #philosophy",
+     "canal": "Empire of Self",
+     "views": 152771,
+     "inscritos": 220,
+     "idade_canal_dias": 39
+    }
+   ],
+   "componentes": {
+    "demanda": 0.592,
+    "abertura": 0.35,
+    "viralidade": 0.476,
+    "diversidade": 0.812,
+    "monetizacao": 1.0
+   },
+   "nota": 61.8,
+   "receita_30d_video_topo_us": 97.77064078898661
+  },
+  {
+   "nicho": "dinheiro",
+   "nome": "Dinheiro e economia",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": true,
+   "videos": 10,
+   "fora_do_idioma": 15,
+   "mediana_views": 1559355.0,
+   "mediana_views_dia": 84115.37354065703,
+   "pct_canais_pequenos": 0.0,
+   "pct_canais_novos": 0.4,
+   "mediana_viralidade": 8.144503910225508,
+   "diversidade": 0.7,
+   "engajamento": 0.022730048983001475,
+   "exemplos": [],
+   "componentes": {
+    "demanda": 0.8,
+    "abertura": 0.16,
+    "viralidade": 0.401,
+    "diversidade": 0.7,
+    "monetizacao": 1.0
+   },
+   "nota": 61.0,
+   "receita_30d_video_topo_us": 504.6922412439422
+  },
+  {
+   "nicho": "geografia",
+   "nome": "Geografia e países",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": false,
+   "videos": 15,
+   "fora_do_idioma": 10,
+   "mediana_views": 176862,
+   "mediana_views_dia": 11208.502929798928,
+   "pct_canais_pequenos": 0.8,
+   "pct_canais_novos": 0.7333333333333333,
+   "mediana_viralidade": 90.46201550387597,
+   "diversidade": 0.8,
+   "engajamento": 0.013227427284343665,
+   "exemplos": [
+    {
+     "id": "aMKFEofCc8Y",
+     "titulo": "¿Y si ARGENTINA se enojara con TODOS? ¿Quién aguantaría más? #argentina #geografia #curiosidades",
+     "canal": "GEO Datos Curiosos",
+     "views": 406820,
+     "inscritos": 2170,
+     "idade_canal_dias": 62
+    },
+    {
+     "id": "NvXmomMIQNA",
+     "titulo": "Banderas idénticas que confunden a cualquiera 🤯🚩 #geografia #datos #sabiasque",
+     "canal": "mapamundo",
+     "views": 61160,
+     "inscritos": 2580,
+     "idade_canal_dias": 28
+    },
+    {
+     "id": "Myg3g6Mi3_M",
+     "titulo": "Estos 7 países tienen un nombre que les puso España #curiosidades #geografia #españa #datos",
+     "canal": "Línea Discontinua",
+     "views": 738768,
+     "inscritos": 2890,
+     "idade_canal_dias": 3631
+    }
+   ],
+   "componentes": {
+    "demanda": 0.544,
+    "abertura": 0.773,
+    "viralidade": 0.895,
+    "diversidade": 0.8,
+    "monetizacao": 0.0
+   },
+   "nota": 57.1,
+   "receita_30d_video_topo_us": 11.768928076288875
+  },
+  {
+   "nicho": "geografia",
+   "nome": "Geografia e países",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 19,
+   "fora_do_idioma": 6,
+   "mediana_views": 351037,
+   "mediana_views_dia": 39962.818525649986,
+   "pct_canais_pequenos": 0.47368421052631576,
+   "pct_canais_novos": 0.47368421052631576,
+   "mediana_viralidade": 61.9353591160221,
+   "diversidade": 0.7368421052631579,
+   "engajamento": 0.02091975344706707,
+   "exemplos": [
+    {
+     "id": "P6f3XhTcTdM",
+     "titulo": "E se o Brasil trocasse de lugar com o Japão? 🇧🇷🇯🇵",
+     "canal": "Curioso, Né?",
+     "views": 197233,
+     "inscritos": 631,
+     "idade_canal_dias": 12
+    },
+    {
+     "id": "Lq0H6DsHao8",
+     "titulo": "E se o maior tsunami da história atingisse o Rio? 🌊",
+     "canal": "Isso Existe - Fatos E Curiosidades",
+     "views": 206555,
+     "inscritos": 1170,
+     "idade_canal_dias": 163
+    },
+    {
+     "id": "9UgZD0ffGGo",
+     "titulo": "A Antártida tem DONO? A resposta surpreende",
+     "canal": "Historiando pelo Mapa",
+     "views": 169933,
+     "inscritos": 1430,
+     "idade_canal_dias": 4100
+    }
+   ],
+   "componentes": {
+    "demanda": 0.706,
+    "abertura": 0.474,
+    "viralidade": 0.814,
+    "diversidade": 0.737,
+    "monetizacao": 0.077
+   },
+   "nota": 54.1,
+   "receita_30d_video_topo_us": 47.95538223077999
+  },
+  {
+   "nicho": "futebol",
+   "nome": "Futebol e esportes",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": false,
+   "videos": 14,
+   "fora_do_idioma": 11,
+   "mediana_views": 700348.5,
+   "mediana_views_dia": 63170.534997583825,
+   "pct_canais_pequenos": 0.35714285714285715,
+   "pct_canais_novos": 0.35714285714285715,
+   "mediana_viralidade": 88.41441620879121,
+   "diversidade": 0.8571428571428571,
+   "engajamento": 0.011403575980376566,
+   "exemplos": [
+    {
+     "id": "HdXR6w3yhqQ",
+     "titulo": "El secreto del área ⚽",
+     "canal": "ahorayalosabesen60",
+     "views": 303716,
+     "inscritos": 1220,
+     "idade_canal_dias": 19
+    },
+    {
+     "id": "qYSsE0DXGjI",
+     "titulo": "Messi perdió dos finales del Mundo sin Di María",
+     "canal": "Así Funciona | Curiosidades 3D",
+     "views": 1709462,
+     "inscritos": 3240,
+     "idade_canal_dias": 40
+    },
+    {
+     "id": "dzZYjdIb-VQ",
+     "titulo": "Que pasaria si mexico hubiera ganado el mundial #futbol",
+     "canal": "El tikibolero",
+     "views": 330970,
+     "inscritos": 1010,
+     "idade_canal_dias": 274
+    }
+   ],
+   "componentes": {
+    "demanda": 0.764,
+    "abertura": 0.357,
+    "viralidade": 0.89,
+    "diversidade": 0.857,
+    "monetizacao": 0.0
+   },
+   "nota": 53.8,
+   "receita_30d_video_topo_us": 66.32906174746303
+  },
+  {
+   "nicho": "curiosidades",
+   "nome": "Curiosidades e fatos",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 16,
+   "fora_do_idioma": 9,
+   "mediana_views": 3299645.5,
+   "mediana_views_dia": 310578.2810843495,
+   "pct_canais_pequenos": 0.0625,
+   "pct_canais_novos": 0.1875,
+   "mediana_viralidade": 29.678683899272084,
+   "diversidade": 0.9375,
+   "engajamento": 0.01451865261300894,
+   "exemplos": [
+    {
+     "id": "LeKbtvDkfGo",
+     "titulo": "#futebol #hulk #curiosidades",
+     "canal": "Caius_B Shorts",
+     "views": 3095835,
+     "inscritos": 7710,
+     "idade_canal_dias": 418
+    }
+   ],
+   "componentes": {
+    "demanda": 0.966,
+    "abertura": 0.113,
+    "viralidade": 0.661,
+    "diversidade": 0.938,
+    "monetizacao": 0.077
+   },
+   "nota": 52.6,
+   "receita_30d_video_topo_us": 372.69393730121936
+  },
+  {
+   "nicho": "ciencia",
+   "nome": "Ciência",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 12,
+   "fora_do_idioma": 13,
+   "mediana_views": 875386.5,
+   "mediana_views_dia": 63495.65419350408,
+   "pct_canais_pequenos": 0.3333333333333333,
+   "pct_canais_novos": 0.3333333333333333,
+   "mediana_viralidade": 36.01448624904507,
+   "diversidade": 0.9166666666666666,
+   "engajamento": 0.0408045986511775,
+   "exemplos": [
+    {
+     "id": "BgwG3KFCzc0",
+     "titulo": "A formiga que a matemática não consegue provar",
+     "canal": "Eita, Mundo!",
+     "views": 2611754,
+     "inscritos": 7190,
+     "idade_canal_dias": 4039
+    },
+    {
+     "id": "KcIK9YPCd_E",
+     "titulo": "Por que o mosquito pica mais uns que outros? Não é sangue doce 🦟",
+     "canal": "Explicadinhos",
+     "views": 1469692,
+     "inscritos": 9030,
+     "idade_canal_dias": 22
+    },
+    {
+     "id": "QLZoTo1Cjc8",
+     "titulo": "Eventos astronomicos mes de novembro#astronomia#curiosidades #universo#misterio#terra#space#ciencia",
+     "canal": "Universo",
+     "views": 661464,
+     "inscritos": 4240,
+     "idade_canal_dias": 98
+    }
+   ],
+   "componentes": {
+    "demanda": 0.764,
+    "abertura": 0.333,
+    "viralidade": 0.701,
+    "diversidade": 0.917,
+    "monetizacao": 0.077
+   },
+   "nota": 52.5,
+   "receita_30d_video_topo_us": 76.19478503220489
+  },
+  {
+   "nicho": "corpo-humano",
+   "nome": "Corpo humano",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 14,
+   "fora_do_idioma": 11,
+   "mediana_views": 617652.5,
+   "mediana_views_dia": 44217.68898320246,
+   "pct_canais_pequenos": 0.35714285714285715,
+   "pct_canais_novos": 0.5,
+   "mediana_viralidade": 52.92223788084563,
+   "diversidade": 0.7142857142857143,
+   "engajamento": 0.024102288658859855,
+   "exemplos": [
+    {
+     "id": "N22DYaBneDQ",
+     "titulo": "O que acontece no seu corpo quando você se corta? 🩸🔬#corpohumano #curiosidades #ciencia #biologia",
+     "canal": "UAU",
+     "views": 832553,
+     "inscritos": 1820,
+     "idade_canal_dias": 34
+    },
+    {
+     "id": "huA2jzeaDWs",
+     "titulo": "Você NÃO consegue fazer isso com o PÉ… testa aí 😳 #curiosidades #corpohumano #shorts",
+     "canal": "SeraQueAguenta",
+     "views": 323003,
+     "inscritos": 1140,
+     "idade_canal_dias": 3364
+    },
+    {
+     "id": "KwqLfPEXmag",
+     "titulo": "pessoa solta gazes quinze a vinte vezes por dia #corpohumano #curiosidades #ciência #ciência  #saude",
+     "canal": "Mente curiosa",
+     "views": 579837,
+     "inscritos": 4380,
+     "idade_canal_dias": 18
+    }
+   ],
+   "componentes": {
+    "demanda": 0.719,
+    "abertura": 0.414,
+    "viralidade": 0.781,
+    "diversidade": 0.714,
+    "monetizacao": 0.077
+   },
+   "nota": 52.3,
+   "receita_30d_video_topo_us": 53.061226779842954
+  },
+  {
+   "nicho": "misterios",
+   "nome": "Mistérios não resolvidos",
+   "mercado": "en-US",
+   "rpm_shorts": 0.2,
+   "sensivel": false,
+   "videos": 19,
+   "fora_do_idioma": 6,
+   "mediana_views": 11722,
+   "mediana_views_dia": 1092.7638272240833,
+   "pct_canais_pequenos": 0.631578947368421,
+   "pct_canais_novos": 0.15789473684210525,
+   "mediana_viralidade": 2.421900826446281,
+   "diversidade": 0.9473684210526315,
+   "engajamento": 0.019433465085639,
+   "exemplos": [
+    {
+     "id": "o8BgXbqBG8s",
+     "titulo": "The unsolved PCP poisoning on the set of Titanic",
+     "canal": "Showgist",
+     "views": 11722,
+     "inscritos": 4840,
+     "idade_canal_dias": 820
+    },
+    {
+     "id": "PYneD3cBqF0",
+     "titulo": "Mysterious Women with the Torenza Passport | Unsolved Mystery #shorts",
+     "canal": "ATS - Adil The Speaker ",
+     "views": 49877,
+     "inscritos": 6050,
+     "idade_canal_dias": 742
+    },
+    {
+     "id": "ZxpPWIHkWVU",
+     "titulo": "The Unsolved Mystery of Brittany Murphy & Simon Monjack.   #brittany #simonmonjack",
+     "canal": "Celeb Stories ",
+     "views": 21742,
+     "inscritos": 2020,
+     "idade_canal_dias": 227
+    }
+   ],
+   "componentes": {
+    "demanda": 0.249,
+    "abertura": 0.442,
+    "viralidade": 0.191,
+    "diversidade": 0.947,
+    "monetizacao": 1.0
+   },
+   "nota": 50.9,
+   "receita_30d_video_topo_us": 6.5565829633445
+  },
+  {
+   "nicho": "animais",
+   "nome": "Animais",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 19,
+   "fora_do_idioma": 6,
+   "mediana_views": 2676213,
+   "mediana_views_dia": 245478.19563975133,
+   "pct_canais_pequenos": 0.0,
+   "pct_canais_novos": 0.2631578947368421,
+   "mediana_viralidade": 33.719577464788735,
+   "diversidade": 0.7894736842105263,
+   "engajamento": 0.02007691519312372,
+   "exemplos": [],
+   "componentes": {
+    "demanda": 0.936,
+    "abertura": 0.105,
+    "viralidade": 0.687,
+    "diversidade": 0.789,
+    "monetizacao": 0.077
+   },
+   "nota": 50.4,
+   "receita_30d_video_topo_us": 294.57383476770156
+  },
+  {
+   "nicho": "espaco",
+   "nome": "Espaço e universo",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 21,
+   "fora_do_idioma": 4,
+   "mediana_views": 51473,
+   "mediana_views_dia": 7663.913028425026,
+   "pct_canais_pequenos": 0.6666666666666666,
+   "pct_canais_novos": 0.42857142857142855,
+   "mediana_viralidade": 19.623063683304647,
+   "diversidade": 0.9047619047619048,
+   "engajamento": 0.02574440604600831,
+   "exemplos": [
+    {
+     "id": "_afaI357kyA",
+     "titulo": "Zoom Out do Universo: da Formiga ao Hiperverso no Espaço🌍💫 #phonk #funk #curiosidades",
+     "canal": "Mistérios do Mapa",
+     "views": 23277,
+     "inscritos": 78,
+     "idade_canal_dias": 6
+    },
+    {
+     "id": "FZbme3Rnhr8",
+     "titulo": "O Que Acontece Se Você Ficar Sem Traje No Espaço? [4K]🧑‍🚀🌌 #ciência #astronomia #space",
+     "canal": "Ciência Cósmica",
+     "views": 25077,
+     "inscritos": 2970,
+     "idade_canal_dias": 1585
+    },
+    {
+     "id": "fYuqqvwOYns",
+     "titulo": "A Primeira Estrela Verde do Universo?[4K]🟢⭐#universo #estrelas  #ciência #curiosidades #astronomia",
+     "canal": "Ciência Cósmica",
+     "views": 90034,
+     "inscritos": 2970,
+     "idade_canal_dias": 1585
+    }
+   ],
+   "componentes": {
+    "demanda": 0.496,
+    "abertura": 0.571,
+    "viralidade": 0.575,
+    "diversidade": 0.905,
+    "monetizacao": 0.077
+   },
+   "nota": 48.4,
+   "receita_30d_video_topo_us": 9.19669563411003
+  },
+  {
+   "nicho": "terror",
+   "nome": "Histórias de terror e lendas",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": true,
+   "videos": 18,
+   "fora_do_idioma": 7,
+   "mediana_views": 579561.5,
+   "mediana_views_dia": 40739.081692728505,
+   "pct_canais_pequenos": 0.2777777777777778,
+   "pct_canais_novos": 0.3333333333333333,
+   "mediana_viralidade": 24.068481661272923,
+   "diversidade": 0.8888888888888888,
+   "engajamento": 0.02085456337103311,
+   "exemplos": [
+    {
+     "id": "Tslap7rJsRw",
+     "titulo": "El terror de los soviéticos: La Muerte Blanca #shorts",
+     "canal": "La Parte Rara",
+     "views": 962270,
+     "inscritos": 4430,
+     "idade_canal_dias": 4433
+    },
+    {
+     "id": "3j_pdiWPMF4",
+     "titulo": "La Llorona · Capítulo 3: La casa 🚪💧 Leyenda de terror de Xochimilco",
+     "canal": "No Contestes · Terror",
+     "views": 886195,
+     "inscritos": 5580,
+     "idade_canal_dias": 15
+    },
+    {
+     "id": "KmQb03hFfjI",
+     "titulo": "🎅 ¡Santa Se Come A Los Niños! 😨#SantaClaus #Navidad #HistoriasDeTerror   #misterio #sabiasque",
+     "canal": "La Historia de Él fens",
+     "views": 597639,
+     "inscritos": 6020,
+     "idade_canal_dias": 22
+    }
+   ],
+   "componentes": {
+    "demanda": 0.708,
+    "abertura": 0.3,
+    "viralidade": 0.617,
+    "diversidade": 0.889,
+    "monetizacao": 0.0
+   },
+   "nota": 46.9,
+   "receita_30d_video_topo_us": 42.77603577736494
+  },
+  {
+   "nicho": "futebol",
+   "nome": "Futebol e esportes",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 22,
+   "fora_do_idioma": 2,
+   "mediana_views": 862045.0,
+   "mediana_views_dia": 61485.662556238254,
+   "pct_canais_pequenos": 0.13636363636363635,
+   "pct_canais_novos": 0.18181818181818182,
+   "mediana_viralidade": 31.90779670015519,
+   "diversidade": 0.7727272727272727,
+   "engajamento": 0.023958381343623332,
+   "exemplos": [
+    {
+     "id": "LeKbtvDkfGo",
+     "titulo": "#futebol #hulk #curiosidades",
+     "canal": "Caius_B Shorts",
+     "views": 3095835,
+     "inscritos": 7710,
+     "idade_canal_dias": 418
+    },
+    {
+     "id": "s7OD_Lia6Wo",
+     "titulo": "O NEYMAR não CAI. DERRUBAM ELE",
+     "canal": "Meia-Lua FC",
+     "views": 672402,
+     "inscritos": 2490,
+     "idade_canal_dias": 29
+    },
+    {
+     "id": "WSrink1YHJE",
+     "titulo": "#futebol #jogadoresdefutebol #curiosidades",
+     "canal": "Caius_B Shorts",
+     "views": 906803,
+     "inscritos": 7710,
+     "idade_canal_dias": 418
+    }
+   ],
+   "componentes": {
+    "demanda": 0.76,
+    "abertura": 0.155,
+    "viralidade": 0.676,
+    "diversidade": 0.773,
+    "monetizacao": 0.077
+   },
+   "nota": 46.1,
+   "receita_30d_video_topo_us": 73.7827950674859
+  },
+  {
+   "nicho": "espaco",
+   "nome": "Espaço e universo",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": false,
+   "videos": 23,
+   "fora_do_idioma": 2,
+   "mediana_views": 288412,
+   "mediana_views_dia": 21580.615260718638,
+   "pct_canais_pequenos": 0.34782608695652173,
+   "pct_canais_novos": 0.30434782608695654,
+   "mediana_viralidade": 25.885275080906148,
+   "diversidade": 0.8260869565217391,
+   "engajamento": 0.0288646789097509,
+   "exemplos": [
+    {
+     "id": "eaDLGzw_6GM",
+     "titulo": "¿Qué tan grande es el universo de verdad?",
+     "canal": "Te lo Explico Shorts",
+     "views": 662513,
+     "inscritos": 2430,
+     "idade_canal_dias": 1387
+    },
+    {
+     "id": "p6XAzA6pZZo",
+     "titulo": "LA SEÑAL JAPONESA QUE NUNCA DEBIO SER DESCIFRADA #astronomia #terroranalógico #espacio",
+     "canal": "Perritocurioso",
+     "views": 485284,
+     "inscritos": 8920,
+     "idade_canal_dias": 144
+    },
+    {
+     "id": "URfMlHa6X54",
+     "titulo": "¡Alineación histórica este 30 de noviembre! 🤩✨ #astronomia #espacio #shorts",
+     "canal": "DatoNauta",
+     "views": 226674,
+     "inscritos": 1380,
+     "idade_canal_dias": 4119
+    }
+   ],
+   "componentes": {
+    "demanda": 0.628,
+    "abertura": 0.33,
+    "viralidade": 0.632,
+    "diversidade": 0.826,
+    "monetizacao": 0.0
+   },
+   "nota": 44.8,
+   "receita_30d_video_topo_us": 22.659646023754572
+  },
+  {
+   "nicho": "ciencia",
+   "nome": "Ciência",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": false,
+   "videos": 20,
+   "fora_do_idioma": 5,
+   "mediana_views": 123073.5,
+   "mediana_views_dia": 10675.77968970523,
+   "pct_canais_pequenos": 0.5,
+   "pct_canais_novos": 0.6,
+   "mediana_viralidade": 10.75675,
+   "diversidade": 0.8,
+   "engajamento": 0.01934903989122082,
+   "exemplos": [
+    {
+     "id": "1UuoBqUifaA",
+     "titulo": "Eres Elon Musk y vas perdiendo la carrera de la IA: su plan maestro #Shorts",
+     "canal": "Abraham Olvera | AI",
+     "views": 701237,
+     "inscritos": 3260,
+     "idade_canal_dias": 3887
+    },
+    {
+     "id": "r5vFHQfBOiw",
+     "titulo": "El dato que cambiará tu forma de ver el Universo 🚀#astronomia #ciencia #universo",
+     "canal": "Señal Estelar",
+     "views": 494097,
+     "inscritos": 3230,
+     "idade_canal_dias": 106
+    },
+    {
+     "id": "1tMLrM5LisI",
+     "titulo": "Este satélite estuvo MUERTO 45 años… y volvió a hablar #curiosidades #ciencia",
+     "canal": "Curioso Cosmico",
+     "views": 185046,
+     "inscritos": 4670,
+     "idade_canal_dias": 24
+    }
+   ],
+   "componentes": {
+    "demanda": 0.538,
+    "abertura": 0.54,
+    "viralidade": 0.455,
+    "diversidade": 0.8,
+    "monetizacao": 0.0
+   },
+   "nota": 44.5,
+   "receita_30d_video_topo_us": 11.209568674190493
+  },
+  {
+   "nicho": "tecnologia-ia",
+   "nome": "Tecnologia e IA",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": false,
+   "videos": 18,
+   "fora_do_idioma": 7,
+   "mediana_views": 861998.5,
+   "mediana_views_dia": 99143.0637231773,
+   "pct_canais_pequenos": 0.16666666666666666,
+   "pct_canais_novos": 0.2222222222222222,
+   "mediana_viralidade": 6.080053389069689,
+   "diversidade": 0.8333333333333334,
+   "engajamento": 0.02643821291935812,
+   "exemplos": [
+    {
+     "id": "oYchMVQlWVg",
+     "titulo": "Los humanos usando la IA #inteligenciaartificial #ias #cienciadivertida #lean",
+     "canal": "Aventurero de la ciencia",
+     "views": 740759,
+     "inscritos": 3170,
+     "idade_canal_dias": 1981
+    },
+    {
+     "id": "vWTpDe6Lo14",
+     "titulo": "Terminator ya no es solo una película.",
+     "canal": "Murph Studios",
+     "views": 1278487,
+     "inscritos": 3860,
+     "idade_canal_dias": 42
+    },
+    {
+     "id": "1UuoBqUifaA",
+     "titulo": "Eres Elon Musk y vas perdiendo la carrera de la IA: su plan maestro #Shorts",
+     "canal": "Abraham Olvera | AI",
+     "views": 701258,
+     "inscritos": 3260,
+     "idade_canal_dias": 3887
+    }
+   ],
+   "componentes": {
+    "demanda": 0.821,
+    "abertura": 0.189,
+    "viralidade": 0.346,
+    "diversidade": 0.833,
+    "monetizacao": 0.0
+   },
+   "nota": 42.9,
+   "receita_30d_video_topo_us": 104.10021690933618
+  },
+  {
+   "nicho": "carros",
+   "nome": "Carros e máquinas",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 21,
+   "fora_do_idioma": 4,
+   "mediana_views": 888245,
+   "mediana_views_dia": 50892.692034307925,
+   "pct_canais_pequenos": 0.14285714285714285,
+   "pct_canais_novos": 0.14285714285714285,
+   "mediana_viralidade": 8.262466765140324,
+   "diversidade": 0.9523809523809523,
+   "engajamento": 0.028170101923286724,
+   "exemplos": [
+    {
+     "id": "eTRLuW13mGw",
+     "titulo": "😂Esse carro parece que foi AMASSADO! #cur #curiosidades",
+     "canal": "Que Loucura",
+     "views": 863145,
+     "inscritos": 6440,
+     "idade_canal_dias": 231
+    },
+    {
+     "id": "tjwZbYizJbE",
+     "titulo": "O carro mais FINO do MUNDO!! 😱 #curiosidades #carros",
+     "canal": "Guga Shorts",
+     "views": 644359,
+     "inscritos": 9130,
+     "idade_canal_dias": 340
+    },
+    {
+     "id": "G7Ml0lnTFww",
+     "titulo": "Tem um carro te seguindo ? Não acelera. #curiosidades",
+     "canal": "Modo Curioso | Tecnologia Explicada",
+     "views": 480749,
+     "inscritos": 2450,
+     "idade_canal_dias": 39
+    }
+   ],
+   "componentes": {
+    "demanda": 0.736,
+    "abertura": 0.143,
+    "viralidade": 0.404,
+    "diversidade": 0.952,
+    "monetizacao": 0.077
+   },
+   "nota": 42.8,
+   "receita_30d_video_topo_us": 61.07123044116951
+  },
+  {
+   "nicho": "estoicismo",
+   "nome": "Estoicismo e mentalidade",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": false,
+   "videos": 25,
+   "fora_do_idioma": 0,
+   "mediana_views": 341201,
+   "mediana_views_dia": 20680.098251716277,
+   "pct_canais_pequenos": 0.28,
+   "pct_canais_novos": 0.56,
+   "mediana_viralidade": 17.387878787878787,
+   "diversidade": 0.52,
+   "engajamento": 0.048718391099381225,
+   "exemplos": [
+    {
+     "id": "h3adqtTMux0",
+     "titulo": "3 ERRORES que te hacen PERDER el RESPETO de tu FAMILIA después de los 60 | Estoicismo #vejez",
+     "canal": "El Arte de la Virtud",
+     "views": 341201,
+     "inscritos": 8330,
+     "idade_canal_dias": 71
+    },
+    {
+     "id": "mDs_kybCWrg",
+     "titulo": "3 MOMENTOS EN LOS QUE DEBES QUEDARTE CALLADO | Estoicismo #filosofia #estoicismo",
+     "canal": "Voz De Estoicismo ",
+     "views": 195995,
+     "inscritos": 1480,
+     "idade_canal_dias": 31
+    },
+    {
+     "id": "o4F02ugi67g",
+     "titulo": "Su amo le torcía la pierna para ver cuánto aguantaba… y el esclavo le dijo esto",
+     "canal": "Golpe de Claridad",
+     "views": 149188,
+     "inscritos": 8580,
+     "idade_canal_dias": 46
+    }
+   ],
+   "componentes": {
+    "demanda": 0.622,
+    "abertura": 0.392,
+    "viralidade": 0.551,
+    "diversidade": 0.52,
+    "monetizacao": 0.0
+   },
+   "nota": 41.9,
+   "receita_30d_video_topo_us": 21.71410316430209
+  },
+  {
+   "nicho": "terror",
+   "nome": "Histórias de terror e lendas",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": true,
+   "videos": 18,
+   "fora_do_idioma": 7,
+   "mediana_views": 670960.0,
+   "mediana_views_dia": 31412.431896069204,
+   "pct_canais_pequenos": 0.1111111111111111,
+   "pct_canais_novos": 0.3888888888888889,
+   "mediana_viralidade": 15.58542286783709,
+   "diversidade": 0.6111111111111112,
+   "engajamento": 0.03289822762897123,
+   "exemplos": [
+    {
+     "id": "hKJUP0UrLbU",
+     "titulo": "OPHANIM #analoghorror #horror #terror #misterio #terrorymisterio #historia",
+     "canal": " L u s k 4",
+     "views": 639819,
+     "inscritos": 8570,
+     "idade_canal_dias": 3522
+    },
+    {
+     "id": "Zu-q1Tkwm7E",
+     "titulo": "Na Vila Torta, toda criança volta da mata COMPORTADA DEMAIS (especial de sexta-feira 13)",
+     "canal": "MIRABOLIST",
+     "views": 354347,
+     "inscritos": 7290,
+     "idade_canal_dias": 37
+    }
+   ],
+   "componentes": {
+    "demanda": 0.675,
+    "abertura": 0.222,
+    "viralidade": 0.529,
+    "diversidade": 0.611,
+    "monetizacao": 0.077
+   },
+   "nota": 41.4,
+   "receita_30d_video_topo_us": 37.694918275283044
+  },
+  {
+   "nicho": "estoicismo",
+   "nome": "Estoicismo e mentalidade",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 6,
+   "fora_do_idioma": 19,
+   "mediana_views": 197705.5,
+   "mediana_views_dia": 17809.025319612774,
+   "pct_canais_pequenos": 0.3333333333333333,
+   "pct_canais_novos": 0.6666666666666666,
+   "mediana_viralidade": 3.103084725536993,
+   "diversidade": 0.5,
+   "engajamento": 0.0007886218827203864,
+   "exemplos": [
+    {
+     "id": "s0AOhNumA0g",
+     "titulo": "Você se casou? #estoicismo #frases #maturidadeplena",
+     "canal": "O FIM DA SUBMISSÃO ",
+     "views": 327102,
+     "inscritos": 1430,
+     "idade_canal_dias": 718
+    },
+    {
+     "id": "TA5xFi7UEXU",
+     "titulo": "Gladiador - Maximus Decimus Meridius ⚔️🛡️ #mentisimperium #autocontrole #maximus #gladiador",
+     "canal": "Mentis Imperium",
+     "views": 125872,
+     "inscritos": 3600,
+     "idade_canal_dias": 2932
+    }
+   ],
+   "componentes": {
+    "demanda": 0.603,
+    "abertura": 0.467,
+    "viralidade": 0.229,
+    "diversidade": 0.5,
+    "monetizacao": 0.077
+   },
+   "nota": 39.7,
+   "receita_30d_video_topo_us": 21.370830383535328
+  },
+  {
+   "nicho": "luxo",
+   "nome": "Luxo e bilionários",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 9,
+   "fora_do_idioma": 15,
+   "mediana_views": 652948,
+   "mediana_views_dia": 32544.061041754256,
+   "pct_canais_pequenos": 0.2222222222222222,
+   "pct_canais_novos": 0.1111111111111111,
+   "mediana_viralidade": 2.868815476190476,
+   "diversidade": 1.0,
+   "engajamento": 0.030704532549448882,
+   "exemplos": [
+    {
+     "id": "la5OyAkrsZ8",
+     "titulo": "O mundo onde todos são bilionários… menos eu 😳 #shorts",
+     "canal": "O Fiasco ",
+     "views": 254049,
+     "inscritos": 691,
+     "idade_canal_dias": 26
+    },
+    {
+     "id": "RktwpvqBjlk",
+     "titulo": "A MAIOR GARAGEM DOS BILIONÁRIOS #alfredorkf #alfredosoares #kompbr @canaldoalfredosoares @kompbr",
+     "canal": "Ale Mental",
+     "views": 975654,
+     "inscritos": 2720,
+     "idade_canal_dias": 283
+    }
+   ],
+   "componentes": {
+    "demanda": 0.68,
+    "abertura": 0.178,
+    "viralidade": 0.217,
+    "diversidade": 1.0,
+    "monetizacao": 0.077
+   },
+   "nota": 39.6,
+   "receita_30d_video_topo_us": 39.05287325010511
+  },
+  {
+   "nicho": "tecnologia-ia",
+   "nome": "Tecnologia e IA",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 9,
+   "fora_do_idioma": 14,
+   "mediana_views": 649914,
+   "mediana_views_dia": 51290.34532543187,
+   "pct_canais_pequenos": 0.1111111111111111,
+   "pct_canais_novos": 0.0,
+   "mediana_viralidade": 3.1070589970501477,
+   "diversidade": 1.0,
+   "engajamento": 0.03300368861351527,
+   "exemplos": [
+    {
+     "id": "R0YZLr6Caso",
+     "titulo": "A VOVÓ ACHOU QUE A INTELIGÊNCIA ARTIFICIAL FAZIA TUDO! 🤖",
+     "canal": "Universo7play",
+     "views": 424335,
+     "inscritos": 5940,
+     "idade_canal_dias": 3973
+    }
+   ],
+   "componentes": {
+    "demanda": 0.737,
+    "abertura": 0.067,
+    "viralidade": 0.23,
+    "diversidade": 1.0,
+    "monetizacao": 0.077
+   },
+   "nota": 38.8,
+   "receita_30d_video_topo_us": 61.54841439051823
+  },
+  {
+   "nicho": "corpo-humano",
+   "nome": "Corpo humano",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": false,
+   "videos": 14,
+   "fora_do_idioma": 11,
+   "mediana_views": 63603.5,
+   "mediana_views_dia": 5045.257375919851,
+   "pct_canais_pequenos": 0.42857142857142855,
+   "pct_canais_novos": 0.35714285714285715,
+   "mediana_viralidade": 5.939500896450438,
+   "diversidade": 1.0,
+   "engajamento": 0.020076591222660638,
+   "exemplos": [
+    {
+     "id": "Xldv-Aj4e1g",
+     "titulo": "Tu respiracion automatica acaba de apagarse",
+     "canal": "Datos Curiosos | Ciencia, Cerebro e Historia",
+     "views": 1058251,
+     "inscritos": 3480,
+     "idade_canal_dias": 26
+    },
+    {
+     "id": "zZ08El7HB9U",
+     "titulo": "Cómo el cuerpo humano logra sobrevivir con un solo pulmón",
+     "canal": "MundoDeMedicina",
+     "views": 93465,
+     "inscritos": 9000,
+     "idade_canal_dias": 37
+    },
+    {
+     "id": "o2MLgOdfPgQ",
+     "titulo": "¿Qué le pasa a tu cuerpo justo después de morir? 😱",
+     "canal": "Leo Explica",
+     "views": 61257,
+     "inscritos": 9620,
+     "idade_canal_dias": 1966
+    }
+   ],
+   "componentes": {
+    "demanda": 0.443,
+    "abertura": 0.4,
+    "viralidade": 0.342,
+    "diversidade": 1.0,
+    "monetizacao": 0.0
+   },
+   "nota": 38.4,
+   "receita_30d_video_topo_us": 5.297520244715844
+  },
+  {
+   "nicho": "historia",
+   "nome": "História",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 19,
+   "fora_do_idioma": 6,
+   "mediana_views": 224382,
+   "mediana_views_dia": 27781.161647844634,
+   "pct_canais_pequenos": 0.21052631578947367,
+   "pct_canais_novos": 0.10526315789473684,
+   "mediana_viralidade": 10.556839378238342,
+   "diversidade": 0.5789473684210527,
+   "engajamento": 0.031039922479502345,
+   "exemplos": [
+    {
+     "id": "s4KmOsy8kOQ",
+     "titulo": "#curiosidades #fatocurioso #historia",
+     "canal": "davi souza",
+     "views": 224382,
+     "inscritos": 276,
+     "idade_canal_dias": 3
+    },
+    {
+     "id": "sV8LLocdSbI",
+     "titulo": "Ele ficou rico olhando pinto. 🐣💰 #curiosidades #historia #humor #animação",
+     "canal": "Deixa Eu Te Contar ",
+     "views": 1164589,
+     "inscritos": 2640,
+     "idade_canal_dias": 280
+    },
+    {
+     "id": "D7v8QC3Cuq8",
+     "titulo": "Por que é chato nascer em 2010? 📱😷 #curiosidades #historia #animacao #2010 #genz",
+     "canal": "Curiosidades absurdas",
+     "views": 181297,
+     "inscritos": 3110,
+     "idade_canal_dias": 494
+    }
+   ],
+   "componentes": {
+    "demanda": 0.66,
+    "abertura": 0.168,
+    "viralidade": 0.451,
+    "diversidade": 0.579,
+    "monetizacao": 0.077
+   },
+   "nota": 38.1,
+   "receita_30d_video_topo_us": 33.337393977413555
+  },
+  {
+   "nicho": "animais",
+   "nome": "Animais",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": false,
+   "videos": 22,
+   "fora_do_idioma": 3,
+   "mediana_views": 896926.0,
+   "mediana_views_dia": 62599.65842836234,
+   "pct_canais_pequenos": 0.09090909090909091,
+   "pct_canais_novos": 0.09090909090909091,
+   "mediana_viralidade": 11.493050383631713,
+   "diversidade": 0.5909090909090909,
+   "engajamento": 0.013711383503187523,
+   "exemplos": [
+    {
+     "id": "BS496gAdJLs",
+     "titulo": "ELEFANTE vs RINOCERONTE: ¿quién gana? 🐘🦏 Datos curiosos / Animals Kids #elefante #shorts",
+     "canal": "Animals Kids",
+     "views": 395923,
+     "inscritos": 5340,
+     "idade_canal_dias": 84
+    },
+    {
+     "id": "ar13mmQyGNM",
+     "titulo": "3 animales que tuvieron la peor infancia 😭",
+     "canal": "Aria Wonders",
+     "views": 488876,
+     "inscritos": 2700,
+     "idade_canal_dias": 876
+    }
+   ],
+   "componentes": {
+    "demanda": 0.763,
+    "abertura": 0.091,
+    "viralidade": 0.468,
+    "diversidade": 0.591,
+    "monetizacao": 0.0
+   },
+   "nota": 38.1,
+   "receita_30d_video_topo_us": 65.72964134978047
+  },
+  {
+   "nicho": "curiosidades",
+   "nome": "Curiosidades e fatos",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": false,
+   "videos": 19,
+   "fora_do_idioma": 6,
+   "mediana_views": 3911731,
+   "mediana_views_dia": 383306.75546277204,
+   "pct_canais_pequenos": 0.0,
+   "pct_canais_novos": 0.0,
+   "mediana_viralidade": 1.599156346749226,
+   "diversidade": 0.5789473684210527,
+   "engajamento": 0.017794131044562966,
+   "exemplos": [],
+   "componentes": {
+    "demanda": 0.993,
+    "abertura": 0.0,
+    "viralidade": 0.132,
+    "diversidade": 0.579,
+    "monetizacao": 0.0
+   },
+   "nota": 37.5,
+   "receita_30d_video_topo_us": 402.4720932359106
+  },
+  {
+   "nicho": "historia",
+   "nome": "História",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": false,
+   "videos": 19,
+   "fora_do_idioma": 6,
+   "mediana_views": 19354,
+   "mediana_views_dia": 1665.3276430680116,
+   "pct_canais_pequenos": 0.5789473684210527,
+   "pct_canais_novos": 0.3157894736842105,
+   "mediana_viralidade": 6.372779369627507,
+   "diversidade": 1.0,
+   "engajamento": 0.015519705942413723,
+   "exemplos": [
+    {
+     "id": "uh4XEJmHJuI",
+     "titulo": "😮 Scarlett Johansson y una curiosa historia del rodaje de The Island",
+     "canal": "Toonitos",
+     "views": 47314,
+     "inscritos": 5630,
+     "idade_canal_dias": 385
+    },
+    {
+     "id": "hcWV-JEAROM",
+     "titulo": "La curiosa historia detrás del carrito de supermercado",
+     "canal": "Smart Money - Dinero Inteligente",
+     "views": 10997,
+     "inscritos": 216,
+     "idade_canal_dias": 1069
+    },
+    {
+     "id": "6brfL6Hl9PI",
+     "titulo": "¡El Escondite Más Secreto del Castillo! #EsconditeSecreto #Castillo #HistoriaCuriosa",
+     "canal": "Historias Brillantes Universe",
+     "views": 44020,
+     "inscritos": 7600,
+     "idade_canal_dias": 114
+    }
+   ],
+   "componentes": {
+    "demanda": 0.303,
+    "abertura": 0.474,
+    "viralidade": 0.355,
+    "diversidade": 1.0,
+    "monetizacao": 0.0
+   },
+   "nota": 36.2,
+   "receita_30d_video_topo_us": 1.7485940252214123
+  },
+  {
+   "nicho": "psicologia",
+   "nome": "Psicologia e comportamento",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 19,
+   "fora_do_idioma": 5,
+   "mediana_views": 1750,
+   "mediana_views_dia": 152.43806372933747,
+   "pct_canais_pequenos": 0.7894736842105263,
+   "pct_canais_novos": 0.6842105263157895,
+   "mediana_viralidade": 6.963879598662207,
+   "diversidade": 0.9473684210526315,
+   "engajamento": 0.036134683821516564,
+   "exemplos": [
+    {
+     "id": "3cJYLSFDyhc",
+     "titulo": "FATOS DE PSICOLOGIA SOMBRIA #psicologia #comportamentohumano  #reflexão",
+     "canal": "Outromente",
+     "views": 41644,
+     "inscritos": 5980,
+     "idade_canal_dias": 149
+    },
+    {
+     "id": "abaeHroA3YU",
+     "titulo": "Psicologia fatos! #motivação #reflexão #frases #fatos #verdades #shorts",
+     "canal": "Moral 2026",
+     "views": 10705,
+     "inscritos": 2140,
+     "idade_canal_dias": 129
+    },
+    {
+     "id": "gpJuOsYwfIw",
+     "titulo": "Você provavelmente sabe menos que um cavalo",
+     "canal": "Axioma",
+     "views": 1205,
+     "inscritos": 201,
+     "idade_canal_dias": 16
+    }
+   ],
+   "componentes": {
+    "demanda": 0.0,
+    "abertura": 0.747,
+    "viralidade": 0.372,
+    "diversidade": 0.947,
+    "monetizacao": 0.077
+   },
+   "nota": 35.3,
+   "receita_30d_video_topo_us": 0.18292567647520497
+  },
+  {
+   "nicho": "dinheiro",
+   "nome": "Dinheiro e economia",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": true,
+   "videos": 22,
+   "fora_do_idioma": 3,
+   "mediana_views": 17906.5,
+   "mediana_views_dia": 2096.1475763554654,
+   "pct_canais_pequenos": 0.6363636363636364,
+   "pct_canais_novos": 0.22727272727272727,
+   "mediana_viralidade": 2.8852657858015,
+   "diversidade": 0.7272727272727273,
+   "engajamento": 0.035655910687835524,
+   "exemplos": [
+    {
+     "id": "9G167vCR8zk",
+     "titulo": "República AFAP presentó “2x3 Ahorro”, una gira nacional que combinó educación financiera con humor",
+     "canal": "República AFAP",
+     "views": 50115,
+     "inscritos": 1470,
+     "idade_canal_dias": 6407
+    },
+    {
+     "id": "RVqjJZbWafI",
+     "titulo": "La DIFERENCIA Entre El RICO y El POBRE Es SENCILLO | Sir Cerdo",
+     "canal": "Sir Cerdo",
+     "views": 210491,
+     "inscritos": 8820,
+     "idade_canal_dias": 1906
+    },
+    {
+     "id": "r56jJXcJGH4",
+     "titulo": "Antes de firmar cualquier préstamo, haz estas 7 cuentas.",
+     "canal": "Sir Cerdo",
+     "views": 6171,
+     "inscritos": 8820,
+     "idade_canal_dias": 1906
+    }
+   ],
+   "componentes": {
+    "demanda": 0.332,
+    "abertura": 0.473,
+    "viralidade": 0.218,
+    "diversidade": 0.727,
+    "monetizacao": 0.0
+   },
+   "nota": 32.3,
+   "receita_30d_video_topo_us": 2.200954955173239
+  },
+  {
+   "nicho": "misterios",
+   "nome": "Mistérios não resolvidos",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": false,
+   "videos": 10,
+   "fora_do_idioma": 14,
+   "mediana_views": 32059.0,
+   "mediana_views_dia": 2692.322577520282,
+   "pct_canais_pequenos": 0.4,
+   "pct_canais_novos": 0.2,
+   "mediana_viralidade": 2.771786427539088,
+   "diversidade": 0.9,
+   "engajamento": 0.030485914581553954,
+   "exemplos": [
+    {
+     "id": "_7AUj184jsw",
+     "titulo": "MUERTO en la PLAYA sin NOMBRE y con un CÓDIGO 😱 | Somerton 1948  #misteriossinresolver  #historia",
+     "canal": "Archivos del Enigma",
+     "views": 39116,
+     "inscritos": 80,
+     "idade_canal_dias": 40
+    },
+    {
+     "id": "LN_nOMKCXvE",
+     "titulo": "Misterios sin resolver del espacio 👇💀/OrbitraOficial",
+     "canal": "ORBVITRA ",
+     "views": 23356,
+     "inscritos": 1070,
+     "idade_canal_dias": 321
+    },
+    {
+     "id": "VydIon8IBhY",
+     "titulo": "MISTERIOS sin RESOLVER de GTA 6 | EL HOMBRE LOBO",
+     "canal": "WISMA",
+     "views": 12676,
+     "inscritos": 2670,
+     "idade_canal_dias": 91
+    }
+   ],
+   "componentes": {
+    "demanda": 0.363,
+    "abertura": 0.32,
+    "viralidade": 0.211,
+    "diversidade": 0.9,
+    "monetizacao": 0.0
+   },
+   "nota": 31.1,
+   "receita_30d_video_topo_us": 2.8269387063962963
+  },
+  {
+   "nicho": "misterios",
+   "nome": "Mistérios não resolvidos",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 9,
+   "fora_do_idioma": 16,
+   "mediana_views": 15529,
+   "mediana_views_dia": 1290.6772812161034,
+   "pct_canais_pequenos": 0.5555555555555556,
+   "pct_canais_novos": 0.3333333333333333,
+   "mediana_viralidade": 1.4246788990825687,
+   "diversidade": 0.6666666666666666,
+   "engajamento": 0.031048387096774193,
+   "exemplos": [
+    {
+     "id": "kLAuYGUcIdo",
+     "titulo": "MISTÉRIOS NÃO RESOLVIDOS DA BÍBLIA #curiosidades",
+     "canal": "Curiosidades do mundo ",
+     "views": 23013,
+     "inscritos": 336,
+     "idade_canal_dias": 4119
+    },
+    {
+     "id": "LSnOQAs7lcQ",
+     "titulo": "ESCOLA ASSOMBRADA !! #casosreais #mistérios #mistériosnãoresolvidos #sobrenatural #fantasmas #medo",
+     "canal": "1914AC",
+     "views": 7634,
+     "inscritos": 69,
+     "idade_canal_dias": 22
+    },
+    {
+     "id": "4QMi5unI9OU",
+     "titulo": "O FANTASMA VOLTOU !!! #casosreais #mistérios #mistériosnãoresolvidos #sobrenatural #fantasmas #medo",
+     "canal": "1914AC",
+     "views": 2480,
+     "inscritos": 69,
+     "idade_canal_dias": 22
+    }
+   ],
+   "componentes": {
+    "demanda": 0.27,
+    "abertura": 0.467,
+    "viralidade": 0.117,
+    "diversidade": 0.667,
+    "monetizacao": 0.077
+   },
+   "nota": 29.7,
+   "receita_30d_video_topo_us": 1.5488127374593241
+  },
+  {
+   "nicho": "luxo",
+   "nome": "Luxo e bilionários",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": false,
+   "videos": 23,
+   "fora_do_idioma": 0,
+   "mediana_views": 244978,
+   "mediana_views_dia": 24894.713765490418,
+   "pct_canais_pequenos": 0.043478260869565216,
+   "pct_canais_novos": 0.043478260869565216,
+   "mediana_viralidade": 0.826961894953656,
+   "diversidade": 0.6086956521739131,
+   "engajamento": 0.029394261176003827,
+   "exemplos": [
+    {
+     "id": "cx5mLlSGrrg",
+     "titulo": "De MotoGP a Millonario: La Fortuna Oculta de Marc Márquez 💰",
+     "canal": "Foco Celebrity",
+     "views": 128629,
+     "inscritos": 1590,
+     "idade_canal_dias": 44
+    }
+   ],
+   "componentes": {
+    "demanda": 0.646,
+    "abertura": 0.043,
+    "viralidade": 0.056,
+    "diversidade": 0.609,
+    "monetizacao": 0.0
+   },
+   "nota": 27.4,
+   "receita_30d_video_topo_us": 26.139449453764943
+  },
+  {
+   "nicho": "psicologia",
+   "nome": "Psicologia e comportamento",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": false,
+   "videos": 15,
+   "fora_do_idioma": 10,
+   "mediana_views": 113489,
+   "mediana_views_dia": 5025.873319690442,
+   "pct_canais_pequenos": 0.13333333333333333,
+   "pct_canais_novos": 0.06666666666666667,
+   "mediana_viralidade": 4.194095238095238,
+   "diversidade": 0.6,
+   "engajamento": 0.015019782558100875,
+   "exemplos": [
+    {
+     "id": "_4gF_JmDhfo",
+     "titulo": "¿PORQUE TE RIES CUANDO TE REGAÑAN?  #mente #curiosidades #porque",
+     "canal": "Nudos Mentales",
+     "views": 862745,
+     "inscritos": 2960,
+     "idade_canal_dias": 47
+    },
+    {
+     "id": "jHqppVYiUbc",
+     "titulo": "El color que calmaba a los presos #curiosidades #psicologia #datos #historia #datoscuriosos #shorts",
+     "canal": "Chasqui Explica",
+     "views": 3371,
+     "inscritos": 80,
+     "idade_canal_dias": 6506
+    }
+   ],
+   "componentes": {
+    "demanda": 0.443,
+    "abertura": 0.107,
+    "viralidade": 0.28,
+    "diversidade": 0.6,
+    "monetizacao": 0.0
+   },
+   "nota": 26.1,
+   "receita_30d_video_topo_us": 5.277166985674965
+  },
+  {
+   "nicho": "dinheiro",
+   "nome": "Dinheiro e economia",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": true,
+   "videos": 18,
+   "fora_do_idioma": 7,
+   "mediana_views": 36542.0,
+   "mediana_views_dia": 2922.9324422527525,
+   "pct_canais_pequenos": 0.2777777777777778,
+   "pct_canais_novos": 0.2222222222222222,
+   "mediana_viralidade": 0.40642743288590605,
+   "diversidade": 0.6111111111111112,
+   "engajamento": 0.05176040299602143,
+   "exemplos": [
+    {
+     "id": "Xc9HPVyexB8",
+     "titulo": "Como R$ 100 viraram R$ 204.984: a mentalidade do vendedor de ovos",
+     "canal": "Nosso Papo de Dinheiro",
+     "views": 912411,
+     "inscritos": 9260,
+     "idade_canal_dias": 26
+    },
+    {
+     "id": "WgKwsRpTaPI",
+     "titulo": "O segredo não é trabalhar mais, é trabalhar com estratégia!🐺 #shorts #educaçãofinanceira",
+     "canal": "O Lobo Estrategista BR",
+     "views": 141537,
+     "inscritos": 1960,
+     "idade_canal_dias": 5
+    },
+    {
+     "id": "Cd2sRlOQPy0",
+     "titulo": "PRA QUE ESTUDAR BHASKARA SE DÁ PRA APRENDER EDUCAÇÃO FINANCEIRA? PROFESSOR NOSLEN RESPONDE",
+     "canal": "Na Berlinda",
+     "views": 31586,
+     "inscritos": 86,
+     "idade_canal_dias": 7
+    }
+   ],
+   "componentes": {
+    "demanda": 0.374,
+    "abertura": 0.256,
+    "viralidade": 0.0,
+    "diversidade": 0.611,
+    "monetizacao": 0.077
+   },
+   "nota": 25.2,
+   "receita_30d_video_topo_us": 3.5075189307033035
+  },
+  {
+   "nicho": "carros",
+   "nome": "Carros e máquinas",
+   "mercado": "es-MX",
+   "rpm_shorts": 0.035,
+   "sensivel": false,
+   "videos": 6,
+   "fora_do_idioma": 19,
+   "mediana_views": 54482.0,
+   "mediana_views_dia": 2044.7518416107064,
+   "pct_canais_pequenos": 0.0,
+   "pct_canais_novos": 0.0,
+   "mediana_viralidade": 0.6656647398843931,
+   "diversidade": 0.8333333333333334,
+   "engajamento": 0.017948079667131266,
+   "exemplos": [],
+   "componentes": {
+    "demanda": 0.329,
+    "abertura": 0.0,
+    "viralidade": 0.036,
+    "diversidade": 0.833,
+    "monetizacao": 0.0
+   },
+   "nota": 18.7,
+   "receita_30d_video_topo_us": 2.146989433691242
+  }
+ ]
+}

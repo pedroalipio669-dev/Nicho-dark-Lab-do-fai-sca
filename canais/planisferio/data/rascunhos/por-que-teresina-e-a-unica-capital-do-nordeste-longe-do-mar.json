@@ -1,0 +1,187 @@
+{
+  "id": "por-que-teresina-e-a-unica-capital-do-nordeste-longe-do-mar",
+  "idioma": "pt-BR",
+  "nicho": "geografia",
+  "formato": "historia",
+  "tipo_gancho": "curiosidade",
+  "titulo": "Por que Teresina é a única capital do Nordeste longe do mar?",
+  "legenda": "Das nove capitais do Nordeste, só Teresina fica longe do mar. A explicação começa nas fazendas de gado do século 17 e termina na beira de dois rios. Você trocaria a praia por dois rios?",
+  "hashtags": [
+    "#geografia",
+    "#historia",
+    "#teresina",
+    "#piaui",
+    "#nordeste"
+  ],
+  "capa": {
+    "texto": "Por que Teresina é a única capital *longe do mar*?",
+    "cena": 1
+  },
+  "hipotese": "História de uma capital (historia tem +0,30 de média; a \"capital\" é o melhor vídeo, +0,43), com um mapa que mostra a resposta logo na cena 2: oito capitais na praia e Teresina sozinha no interior. Final com pergunta de opinião de resposta fácil (\"trocaria a praia por dois rios?\"). Uns 83 s: mais um dado para o teste de duração.",
+  "cenas": [
+    {
+      "narracao": "Por que Teresina é a única capital do Nordeste longe do mar?",
+      "visual": "Aerial view of a mid-sized tropical city with many green trees on the bank of a wide brown river, a second river joining it, warm sunset light, no text"
+    },
+    {
+      "narracao": "Das nove capitais do Nordeste, oito ficam na beira da praia. Teresina, no Piauí, fica a uns 340 quilômetros do litoral, pela estrada.",
+      "mapa": {
+        "destacar": [
+          "BR-PI"
+        ],
+        "regiao": [
+          -46.5,
+          -13.5,
+          -33,
+          -1.5
+        ],
+        "rotulos": [],
+        "pontos": [
+          {
+            "lonlat": [
+              -42.8019,
+              -5.0892
+            ],
+            "texto": "Teresina"
+          },
+          {
+            "lonlat": [
+              -44.3028,
+              -2.5297
+            ],
+            "texto": ""
+          },
+          {
+            "lonlat": [
+              -38.5267,
+              -3.7319
+            ],
+            "texto": ""
+          },
+          {
+            "lonlat": [
+              -35.2094,
+              -5.795
+            ],
+            "texto": ""
+          },
+          {
+            "lonlat": [
+              -34.8631,
+              -7.115
+            ],
+            "texto": ""
+          },
+          {
+            "lonlat": [
+              -34.877,
+              -8.0476
+            ],
+            "texto": ""
+          },
+          {
+            "lonlat": [
+              -35.7353,
+              -9.6658
+            ],
+            "texto": ""
+          },
+          {
+            "lonlat": [
+              -37.0731,
+              -10.9472
+            ],
+            "texto": ""
+          },
+          {
+            "lonlat": [
+              -38.5014,
+              -12.9714
+            ],
+            "texto": ""
+          }
+        ]
+      }
+    },
+    {
+      "narracao": "A explicação começa no século 17. As outras capitais nasceram como portos, na beira do mar. Já o Piauí foi ocupado ao contrário: do sertão para o litoral.",
+      "visual": "A long straight red dirt road crossing flat dry Brazilian caatinga in the dry season, leafless grey thorny shrubs and low twisted trees on both sides, hazy golden light, no people, no animals"
+    },
+    {
+      "narracao": "Os primeiros colonos portugueses foram criadores de gado, vindos da Bahia e de Pernambuco. As vilas nasceram em volta das fazendas, no interior.",
+      "visual": "An old whitewashed colonial farmhouse with a clay tile roof and a wooden cattle corral in dry backcountry, carnauba palms in the distance, harsh afternoon sun, no people"
+    },
+    {
+      "narracao": "Tanto que a primeira capital, Oeiras, ficava no meio do sertão, longe do mar e longe do maior rio do estado, o Parnaíba.",
+      "visual": "A small whitewashed 18th-century colonial church with a single bell tower facing a dusty square in a quiet dry town, hills with sparse vegetation behind, bright sun, no people"
+    },
+    {
+      "narracao": "E o litoral do Piauí é o menor do Brasil: tem só 66 quilômetros.",
+      "visual": "Aerial view of a river delta meeting the ocean, green mangrove islands, winding channels and white sand dunes along a short stretch of coast, bright daylight"
+    },
+    {
+      "narracao": "Isolada, Oeiras atrapalhava o governo e o comércio. Teve até quem quisesse levar a capital para Parnaíba, pertinho do mar.",
+      "visual": "Old leather-bound ledgers, rolled papers and a brass oil lamp on a worn wooden desk in a dim 19th-century colonial office, shafts of light through a shuttered window"
+    },
+    {
+      "narracao": "Mas, em 1852, o presidente da província, José Antônio Saraiva, ficou no meio do caminho: levou a capital para a beira do Rio Parnaíba, onde ele encontra o Poti.",
+      "mapa": {
+        "destacar": [
+          "BR-PI"
+        ],
+        "regiao": [
+          -48,
+          -11.5,
+          -37,
+          -1.5
+        ],
+        "rotulos": [],
+        "pontos": [
+          {
+            "lonlat": [
+              -41.7769,
+              -2.9047
+            ],
+            "texto": "Parnaíba"
+          },
+          {
+            "lonlat": [
+              -42.8019,
+              -5.0892
+            ],
+            "texto": "Teresina"
+          },
+          {
+            "lonlat": [
+              -42.1306,
+              -7.0247
+            ],
+            "texto": "Oeiras"
+          }
+        ]
+      }
+    },
+    {
+      "narracao": "Ali, o rio era a estrada: por ele, os barcos levavam e traziam mercadorias do litoral. E o nome da cidade nova homenageia a imperatriz Teresa Cristina: Teresina.",
+      "visual": "Wooden cargo boats with canvas sails loaded with sacks on a wide calm brown river lined with carnauba palms, 19th-century scene, soft morning light, no people visible"
+    },
+    {
+      "narracao": "Ou seja: a capital chegou perto do rio, mas nunca do mar. E você, trocaria a praia por dois rios?",
+      "visual": "A calm river at sunset with a sandy riverbank, palm trees and a small wooden pier, orange sky reflected on the water, peaceful, no people"
+    }
+  ],
+  "fontes": [
+    "https://en.wikipedia.org/wiki/Teresina",
+    "https://biblioteca.ibge.gov.br/visualizacao/dtb/piaui/teresina.pdf",
+    "https://biblioteca.ibge.gov.br/visualizacao/dtb/piaui/oeiras.pdf",
+    "https://en.wikipedia.org/wiki/Oeiras,_Piau%C3%AD",
+    "https://www.scielo.br/j/his/a/M6gfmTQqhnjCsvdHQJ4rdPp/?lang=pt",
+    "https://revistas.usp.br/ceru/article/view/232808",
+    "https://anpuh.org.br/uploads/anais-simposios/pdf/2019-01/1548856587_dd40da219f71b0ee45d7c324af0d4e03.pdf",
+    "https://cadernos.proarq.fau.ufrj.br/public/docs/Proarq18_Planejamento_AngelaSilva.pdf",
+    "https://www.correiobraziliense.com.br/cbradar/o-unico-delta-em-mar-aberto-das-americas-tem-73-ilhas-e-fica-no-litoral-do-piaui/",
+    "https://www.diariodolitoral.com.br/turismo/quase-do-mesmo-tamanho-rodovia-dos-imigrantes-estado-possui-menor-lito/",
+    "https://www.correiobraziliense.com.br/cbradar/a-cidade-verde-e-a-unica-capital-sem-praias-do-nordeste-foi-planejada-em-1852-entre-dois-rios-e-encanta-pela-beleza-natural/",
+    "https://www.diariodolitoral.com.br/diario-mais/a-unica-capital-do-nordeste-sem-praia-tem-dois-rios-no-lugar-do-mar/"
+  ]
+}

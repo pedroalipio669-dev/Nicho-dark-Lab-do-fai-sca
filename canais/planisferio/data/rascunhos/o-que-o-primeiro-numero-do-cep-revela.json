@@ -1,0 +1,292 @@
+{
+  "id": "o-que-o-primeiro-numero-do-cep-revela",
+  "idioma": "pt-BR",
+  "nicho": "geografia",
+  "formato": "explicacao",
+  "tipo_gancho": "curiosidade",
+  "titulo": "O que o primeiro número do seu CEP revela?",
+  "legenda": "O primeiro número do CEP divide o Brasil em dez regiões, e a contagem começa em São Paulo. Qual é o primeiro número do seu?",
+  "hashtags": [
+    "#geografia",
+    "#brasil",
+    "#cep",
+    "#curiosidades",
+    "#mapas"
+  ],
+  "capa": {
+    "texto": "O que o primeiro número do seu *CEP* revela?",
+    "cena": 1
+  },
+  "hipotese": "Final que pede um dado do próprio espectador (o primeiro número do CEP) gera mais comentários que os outros finais",
+  "cenas": [
+    {
+      "narracao": "O que o primeiro número do seu CEP revela?",
+      "visual": "Close-up of many white envelopes and small cardboard parcels moving on a conveyor belt in a large mail sorting center, warm industrial light, shallow depth of field"
+    },
+    {
+      "narracao": "O CEP tem oito números. E cada um aponta um pedaço do Brasil menor que o anterior.",
+      "visual": "Aerial view of a dense Brazilian city at dusk, tree-lined avenues and rooftops in a grid, city lights turning on"
+    },
+    {
+      "narracao": "O primeiro divide o país em dez regiões, numeradas de 0 a 9. E a contagem começa em São Paulo.",
+      "mapa": {
+        "destacar": [
+          "BR-SP"
+        ],
+        "divisas": true,
+        "rotulos": [
+          {
+            "texto": "0",
+            "lonlat": [
+              -46.3,
+              -23.9
+            ]
+          },
+          {
+            "texto": "1",
+            "lonlat": [
+              -50.0,
+              -21.6
+            ]
+          },
+          {
+            "texto": "2",
+            "lonlat": [
+              -41.4,
+              -21.2
+            ]
+          },
+          {
+            "texto": "3",
+            "lonlat": [
+              -44.7,
+              -18.3
+            ]
+          },
+          {
+            "texto": "4",
+            "lonlat": [
+              -41.5,
+              -12.3
+            ]
+          },
+          {
+            "texto": "5",
+            "lonlat": [
+              -37.3,
+              -7.6
+            ]
+          },
+          {
+            "texto": "6",
+            "lonlat": [
+              -58.0,
+              -4.5
+            ]
+          },
+          {
+            "texto": "7",
+            "lonlat": [
+              -53.5,
+              -13.0
+            ]
+          },
+          {
+            "texto": "8",
+            "lonlat": [
+              -51.0,
+              -25.8
+            ]
+          },
+          {
+            "texto": "9",
+            "lonlat": [
+              -53.5,
+              -29.7
+            ]
+          }
+        ],
+        "regiao": [
+          -75,
+          -34,
+          -34,
+          6
+        ]
+      }
+    },
+    {
+      "narracao": "O 0 é a Grande São Paulo. O 1 é o resto do estado. É o único estado com dois números só pra ele.",
+      "mapa": {
+        "destacar": [
+          "BR-SP"
+        ],
+        "divisas": true,
+        "rotulos": [
+          {
+            "texto": "0",
+            "lonlat": [
+              -46.6,
+              -23.6
+            ]
+          },
+          {
+            "texto": "1",
+            "lonlat": [
+              -49.6,
+              -22.1
+            ]
+          }
+        ],
+        "regiao": [
+          -54,
+          -26,
+          -43,
+          -19
+        ]
+      }
+    },
+    {
+      "narracao": "Daí a numeração gira no sentido anti-horário. O 2 é Rio de Janeiro e Espírito Santo. O 3, Minas Gerais. O 4, Bahia e Sergipe. E assim vai, até o 9, o Rio Grande do Sul.",
+      "mapa": {
+        "destacar": [
+          "BR-RJ",
+          "BR-ES",
+          "BR-MG",
+          "BR-BA",
+          "BR-SE"
+        ],
+        "divisas": true,
+        "rotulos": [
+          {
+            "texto": "0",
+            "lonlat": [
+              -46.3,
+              -23.9
+            ]
+          },
+          {
+            "texto": "1",
+            "lonlat": [
+              -50.0,
+              -21.6
+            ]
+          },
+          {
+            "texto": "2",
+            "lonlat": [
+              -41.4,
+              -21.2
+            ]
+          },
+          {
+            "texto": "3",
+            "lonlat": [
+              -44.7,
+              -18.3
+            ]
+          },
+          {
+            "texto": "4",
+            "lonlat": [
+              -41.5,
+              -12.3
+            ]
+          },
+          {
+            "texto": "5",
+            "lonlat": [
+              -37.3,
+              -7.6
+            ]
+          },
+          {
+            "texto": "6",
+            "lonlat": [
+              -58.0,
+              -4.5
+            ]
+          },
+          {
+            "texto": "7",
+            "lonlat": [
+              -53.5,
+              -13.0
+            ]
+          },
+          {
+            "texto": "8",
+            "lonlat": [
+              -51.0,
+              -25.8
+            ]
+          },
+          {
+            "texto": "9",
+            "lonlat": [
+              -53.5,
+              -29.7
+            ]
+          }
+        ],
+        "regiao": [
+          -75,
+          -34,
+          -34,
+          6
+        ]
+      }
+    },
+    {
+      "narracao": "A região com mais estados é a 6. Ela vai do Ceará ao Acre: são oito estados com o mesmo primeiro número.",
+      "mapa": {
+        "destacar": [
+          "BR-CE",
+          "BR-PI",
+          "BR-MA",
+          "BR-PA",
+          "BR-AM",
+          "BR-AC",
+          "BR-AP",
+          "BR-RR"
+        ],
+        "divisas": true,
+        "rotulos": [
+          {
+            "texto": "6",
+            "lonlat": [
+              -58.0,
+              -4.5
+            ]
+          }
+        ],
+        "regiao": [
+          -75,
+          -12,
+          -36,
+          6
+        ]
+      }
+    },
+    {
+      "narracao": "Os números seguintes vão fechando o cerco: sub-região, setor, subsetor... até chegar perto da sua casa.",
+      "visual": "Quiet residential street with colorful low houses and front gates, a bicycle with a canvas bag leaning on a wall, morning light, no people"
+    },
+    {
+      "narracao": "E os três depois do traço apontam a rua. Em cidade pequena, às vezes um CEP só vale pra cidade inteira.",
+      "visual": "Small country town seen from above, a white church on a central square surrounded by low houses and green hills, soft afternoon light"
+    },
+    {
+      "narracao": "Então, se o seu CEP começa com 9, você mora no Rio Grande do Sul. E o seu, começa com qual número?",
+      "visual": "Cozy sunny veranda of a simple Brazilian house, a colorful hammock hanging between two wooden posts, potted plants on terracotta floor tiles, plain painted wall, warm morning light"
+    }
+  ],
+  "fontes": [
+    "https://www.correios.com.br/enviar/precisa-de-ajuda/tudo-sobre-cep",
+    "https://en.wikipedia.org/wiki/C%C3%B3digo_de_Endere%C3%A7amento_Postal",
+    "https://www.ruacep.com.br/guias/postais/faixa-de-cep-por-estado/",
+    "https://ceps.io/faixas-de-cep/",
+    "https://melhorenvio.com.br/blog/frete-e-logistica/cep-correios",
+    "https://olhardigital.com.br/curiosidades/?p=24217",
+    "https://www.ruacep.com.br/guias/postais/tipos-de-cep/"
+  ]
+}

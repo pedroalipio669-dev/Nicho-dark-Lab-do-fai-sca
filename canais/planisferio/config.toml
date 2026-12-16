@@ -1,0 +1,108 @@
+# Configuração do canal dark. Edite os valores marcados com "a-definir"
+# depois da primeira pesquisa de nichos.
+
+[canal]
+nome = "Planisfério"             # @planisferio nas três redes (escolhido pelo dono em 2026-12-04)
+idioma = "pt-BR"                 # pt-BR | en-US | es-MX (decidido pelo dono em 2026-12-04)
+nicho = "geografia"              # id de um nicho de nichos.toml
+plataformas = ["youtube", "tiktok", "instagram"]
+videos_por_dia = 2
+# Duração alvo em segundos. O TikTok só paga (Creator Rewards) vídeos com 60 s ou mais;
+# o YouTube Shorts aceita até 3 min. Na pesquisa de Geografia em português (2026-12-04), 61% dos
+# Shorts do topo tinham 60 s ou mais. Deixe as métricas ajustarem.
+duracao_alvo_seg = [60, 90]
+
+[voz]
+provedor = "elevenlabs"
+voice_id = "0UZ29F1kNDvmelKG8QCM"  # "Raqib - Clear Documentary Presenter", voz do canal escolhida pelo dono em 2026-12-05
+# Plano da conta da chave do ambiente: "gratis" ou "pago". No grátis, a narração não tem uso comercial
+# (nada dela vai ao ar) e a voz da biblioteca não funciona pela API: a narração vem em MP3, gerada pelo
+# dono numa conta paga (produzir --audio). Com chave de conta paga, mude para "pago".
+plano = "gratis"
+modelo = "eleven_multilingual_v2"
+estabilidade = 0.45
+similaridade = 0.80
+estilo = 0.15
+
+[imagens]
+provedor = "cloudflare"          # cloudflare (cota grátis diária) | fal | openai (pagos)
+modelo_cloudflare = "@cf/black-forest-labs/flux-1-schnell"
+conta_cloudflare = "32c82af1f6c23ab49211396e31b43e6a"  # Account ID da Cloudflare (não é segredo; a chave fica no ambiente)
+modelo_fal = "fal-ai/flux/schnell"
+modelo_openai = "gpt-image-1"
+estilo_visual = "documentary photography, aerial and landscape views, vivid natural colors, golden hour light, highly detailed, sharp focus"
+
+[video]
+largura = 1080
+altura = 1920
+fps = 30
+fonte = "Inter Display Black"    # arquivo em assets/fontes
+tamanho_legenda = 88
+cor_legenda = "#FFFFFF"
+cor_destaque = "#FFD400"         # palavra sendo falada
+legenda_maiusculas = true
+margem_inferior_legenda = 600    # px a partir da base; fica acima dos botões das redes
+volume_musica = 0.16
+sobra_final_seg = 0.8            # silêncio no fim para o vídeo não cortar a última palavra
+capa_seg = 0.6                   # cartão com o título no fim do vídeo; vira a capa no TikTok e no Instagram (0 = sem)
+gancho_na_tela = true            # a pergunta (o texto da capa) escrita na tela durante a cena 1, no lugar da legenda (false = sem)
+
+[publicacao]
+servico = "buffer"               # buffer (plano grátis, 3 canais; escolhido em 2026-12-05) | upload-post (pago)
+fuso = "America/Sao_Paulo"
+horarios = ["12:00", "19:00"]
+divulgar_ia = true               # marca o conteúdo como gerado por IA em todas as redes
+categoria_youtube = "27"         # categoria dos vídeos no YouTube: 27 = Educação
+# No YouTube o vídeo sai público no horário, junto com TikTok e Instagram, sem passo à mão (pedido do
+# dono em 2026-12-16; de 2026-12-06 a 2026-12-16 subia privado meia hora antes). Só pelo Buffer.
+youtube_privacidade = "publico"  # publico | privado | nao-listado
+youtube_antecedencia_min = 0     # minutos antes do horário das outras redes (0 = junto)
+buffer_organizacao = "6b1369b259200caf1cf8ec3f"  # vazio = a única organização da conta do Buffer
+perfil = ""                      # só no Upload-Post: nome do perfil criado lá
+
+# Canais do Buffer deste canal (python -m studio canais mostra os ids). Fixos desde 2026-12-05, para os
+# vídeos do Planisfério nunca irem para a conta de outro canal do projeto ligada no mesmo Buffer.
+[publicacao.buffer_canais]
+youtube = "6b136a2a8541f09ecb4e29e1"
+tiktok = "6b136c3d8541f09ecb4e38f7"
+instagram = "6b136c248541f09ecb4e383c"
+
+[metricas]
+min_horas = 48                   # compara os vídeos pela primeira leitura depois de 48 h no ar
+windsor_conta_youtube = "161025"   # conta do YouTube do Planisfério no Windsor.ai (conectada pelo dono em 2026-12-06)
+retencao_pelo_upload_post = true # só com servico = "upload-post": retenção do YouTube pelo Upload-Post
+
+[pesquisa]
+janela_dias = 30                 # só vídeos publicados nesse período
+videos_por_busca = 25
+consultas_por_nicho = 1          # cada consulta custa 100 unidades da cota diária (10.000)
+cota_max = 9000
+canal_pequeno_max_inscritos = 10000
+canal_novo_max_dias = 180
+
+[pesquisa.pesos]
+demanda = 0.30                   # views por dia dos vídeos que estão bombando
+abertura = 0.25                  # canais pequenos e novos chegando ao topo
+viralidade = 0.15                # views em relação ao tamanho do canal
+diversidade = 0.10               # topo não dominado por poucos canais
+monetizacao = 0.20               # quanto o mercado paga por mil views
+
+# Estimativas de terceiros para Shorts (US$ por mil views). O YouTube não publica esses números;
+# servem só para comparar mercados. Fontes no README.
+[[pesquisa.mercados]]
+codigo = "pt-BR"
+idioma = "pt"
+regiao = "BR"
+rpm_shorts = 0.04
+
+[[pesquisa.mercados]]
+codigo = "en-US"
+idioma = "en"
+regiao = "US"
+rpm_shorts = 0.20
+
+[[pesquisa.mercados]]
+codigo = "es-MX"
+idioma = "es"
+regiao = "MX"
+rpm_shorts = 0.035

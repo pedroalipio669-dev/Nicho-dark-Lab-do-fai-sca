@@ -1,0 +1,106 @@
+{
+  "id": "por-que-ninguem-pode-pisar-nesta-ilha",
+  "idioma": "pt-BR",
+  "nicho": "geografia",
+  "formato": "historia",
+  "tipo_gancho": "segredo",
+  "titulo": "Por que ninguém pode pisar nesta ilha do Brasil?",
+  "legenda": "A uns 35 km da costa de São Paulo, só pesquisadores autorizados e a Marinha podem descer na Queimada Grande. Lá vive a jararaca-ilhoa, uma cobra que não existe em nenhum outro lugar do mundo. Com autorização, você desceria?",
+  "hashtags": [
+    "#geografia",
+    "#brasil",
+    "#queimadagrande",
+    "#ilhadascobras",
+    "#saopaulo"
+  ],
+  "capa": {
+    "texto": "Por que *ninguém pode pisar* nesta ilha do Brasil?",
+    "cena": 1
+  },
+  "hipotese": "História com \"Por que\" perto de 90 s, agora com natureza (um lugar proibido) no lugar de história política; os 2 melhores vídeos até aqui são histórias e os mais longos (93 e 95 s). Mede se a história longa segura também fora da política.",
+  "cenas": [
+    {
+      "narracao": "Por que ninguém pode pisar nesta ilha do Brasil?",
+      "visual": "Aerial view of a steep rocky island covered in dense green forest in the open Atlantic Ocean, a small white lighthouse on its top, waves breaking on dark rocks, soft afternoon light"
+    },
+    {
+      "narracao": "É a Queimada Grande, a uns 35 quilômetros da costa de São Paulo, entre Itanhaém e Peruíbe.",
+      "mapa": {
+        "destacar": [
+          "BR-SP"
+        ],
+        "rotulos": [],
+        "pontos": [
+          {
+            "lonlat": [
+              -46.633,
+              -23.55
+            ],
+            "texto": "São Paulo"
+          },
+          {
+            "lonlat": [
+              -46.675,
+              -24.486
+            ],
+            "texto": "Queimada Grande"
+          }
+        ],
+        "regiao": [
+          -48.6,
+          -25.4,
+          -44.8,
+          -22.8
+        ]
+      }
+    },
+    {
+      "narracao": "Tem o tamanho de uns 60 campos de futebol. E é o único lugar do mundo onde vive a jararaca-ilhoa.",
+      "visual": "Realistic pit viper with pale golden-tan scales, darker brown triangular blotches along the body and a broad flat triangular head, coiled on a mossy rock among fallen leaves in a coastal forest, sharp focus on the snake, soft green light"
+    },
+    {
+      "narracao": "No fim da última era do gelo, o mar subiu e cercou um morro do litoral. As jararacas que viviam lá ficaram presas.",
+      "visual": "Prehistoric coastline at dawn, sea water slowly flooding a low valley around a steep forested hill, turning it into an island, light mist over the water, wide shot"
+    },
+    {
+      "narracao": "Só que jararaca caça rato no chão. E na ilha não tinha rato. Então elas subiram nas árvores, atrás das aves que param ali durante a migração.",
+      "visual": "Small migratory songbird perched on a thin branch in a dense coastal forest, a realistic pit viper with pale golden-tan scales, darker brown triangular blotches along the body and a broad flat triangular head resting on a lower branch in the background, soft morning light, shallow depth of field"
+    },
+    {
+      "narracao": "Com o tempo, viraram outra espécie: mais clara, quase dourada, e com um veneno mais potente em aves do que em mamíferos.",
+      "visual": "Extreme macro close-up of golden-yellow snake scales with a darker pattern, glossy texture, soft natural light"
+    },
+    {
+      "narracao": "Dizem que lá tem uma cobra por metro quadrado. Isso daria mais de 400 mil. As estimativas dos pesquisadores ficam na casa dos milhares.",
+      "visual": "Rocky island slope covered with tall grass, scattered boulders and patches of low forest, wide view, overcast light, no animals visible"
+    },
+    {
+      "narracao": "E aqui está o segredo: a proibição não protege só as pessoas. Protege a cobra, que está criticamente ameaçada de extinção.",
+      "visual": "Realistic pit viper with pale golden-tan scales, darker brown triangular blotches along the body and a broad flat triangular head, partly hidden among tree roots and dry leaves on a forest floor, low angle, soft diffused light"
+    },
+    {
+      "narracao": "Entre 1990 e 2002, a população caiu pela metade, e uma das suspeitas é o tráfico. Hoje, só desembarcam lá pesquisadores autorizados e a Marinha, que cuida do farol.",
+      "visual": "Small white square concrete lighthouse on a rocky forested hilltop above the ocean at dusk, warm last light, calm sea, nobody around"
+    },
+    {
+      "narracao": "E você: se tivesse autorização, desceria nessa ilha?",
+      "visual": "Steep forested island silhouette on the horizon at sunset, seen from the deck of a small boat, calm ocean, golden sky"
+    }
+  ],
+  "fontes": [
+    "https://agencia.fapesp.br/livro-celebra-cem-anos-da-descricao-da-jararaca-ilhoa-com-alerta-sobre-conservacao-da-serpente-endemica/37723",
+    "https://agencia.fapesp.br/genoma-completo-da-jararaca-ilhoa-revela-como-evoluiram-os-genes-responsaveis-pelas-toxinas-do-veneno/57364",
+    "https://www.eurekalert.org/news-releases/1119646",
+    "https://agencia.fapesp.br/sumico-de-jararacas/9642",
+    "https://www2.camara.leg.br/legin/fed/decret/1980-1987/decreto-91887-5-novembro-1985-442090-publicacaooriginal-1-pe.html",
+    "https://www.nationalgeographicbrasil.com/animais/2023/03/ilha-das-cobras-o-que-voce-nao-sabia-sobre-a-ilha-tomada-por-serpentes-no-litoral-brasileiro",
+    "https://www.cnnbrasil.com.br/nacional/sudeste/sp/ilha-das-cobras-como-e-a-regiao-proibida-em-sp-onde-lancha-desapareceu/",
+    "https://www.em.com.br/emfoco/?p=254730",
+    "https://en.wikipedia.org/wiki/Golden_lancehead",
+    "https://en.wikipedia.org/wiki/Ilha_da_Queimada_Grande",
+    "https://reptile-database.reptarium.cz/Bothrops/insularis",
+    "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/pan/pan-herpetofauna-insular/1-ciclo/pan-herpetofauna-insular-livro.pdf",
+    "https://www.vademecumprevidenciario.com.br/legislacao/htm/dec_00084002015",
+    "https://www.lighthousedepot.com/database/uniquelighthouse.cfm?value=4975"
+  ]
+}

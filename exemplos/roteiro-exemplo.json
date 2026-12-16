@@ -1,0 +1,53 @@
+{
+  "id": "exemplo-farol-flannan",
+  "idioma": "pt-BR",
+  "nicho": "misterios",
+  "formato": "mito-vs-fato",
+  "tipo_gancho": "contradicao",
+  "titulo": "O mistério do farol de Flannan (e o diário que nunca existiu)",
+  "legenda": "Em 1900, três faroleiros sumiram de uma ilha na Escócia. O que a investigação encontrou, e o que é lenda da internet.",
+  "hashtags": [
+    "#misterio",
+    "#historia",
+    "#farol",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+  ],
+  "hipotese": "Um gancho de contradição ('o diário famoso é falso') segura mais que um gancho de pergunta?",
+  "cenas": [
+    {
+      "narracao": "Três faroleiros sumiram de uma ilha em 1900, e o diário famoso deles é falso.",
+      "visual": "A lonely stone lighthouse on the cliff of a small rocky island in the North Atlantic at dusk, heavy storm clouds"
+    },
+    {
+      "narracao": "Onze dias antes, um navio que passava por ali já tinha notado uma coisa estranha: o farol estava apagado.",
+      "visual": "A dark unlit lighthouse on a remote rocky island seen from the deck of a passing steamship at night, rough sea"
+    },
+    {
+      "narracao": "Em 26 de dezembro daquele ano, o navio Hesperus chegou às Ilhas Flannan, na Escócia, para trocar a equipe do farol.",
+      "visual": "A small early 1900s steamship approaching a rocky Scottish island through rough grey sea"
+    },
+    {
+      "narracao": "Ninguém apareceu no cais. Nenhuma bandeira. O faroleiro Joseph Moore subiu sozinho e encontrou o portão e a porta fechados, e as camas desfeitas.",
+      "visual": "An empty stone stairway climbing a sea cliff toward a lighthouse, mist, no people"
+    },
+    {
+      "narracao": "O relógio da cozinha estava parado. E uma das capas de chuva continuava pendurada, como se alguém tivesse saído às pressas.",
+      "visual": "Interior of an old lighthouse kitchen in 1900, a stopped wall clock and an oilskin raincoat hanging on a hook, dim lantern light"
+    },
+    {
+      "narracao": "Na internet circula um diário com anotações de tempestade, choro e medo. Esses trechos nunca existiram nos registros oficiais.",
+      "visual": "An old leather logbook lying open on a wooden table by candlelight, pages blurred and illegible"
+    },
+    {
+      "narracao": "A investigação da época encontrou o cais oeste destruído: grades de ferro retorcidas e uma pedra de mais de uma tonelada fora do lugar. A conclusão foi que uma onda gigante levou James Ducat, Thomas Marshall e Donald MacArthur.",
+      "visual": "A huge ocean wave crashing over a rocky landing with bent iron railings under a stormy sky"
+    },
+    {
+      "narracao": "Mas por que os três sairiam juntos, deixando o farol sozinho? Essa pergunta nunca teve resposta. Você teria saído?",
+      "visual": "A lighthouse beam cutting through thick fog at night over a dark sea, silhouette of the island"
+    }
+  ]
+}

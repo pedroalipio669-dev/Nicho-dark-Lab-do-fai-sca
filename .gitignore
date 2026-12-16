@@ -1,0 +1,15 @@
+# chaves
+.env
+
+# canal escolhido em cada cópia do projeto (python -m studio usar); cada conversa escolhe o seu
+.canal
+
+# vídeos e arquivos intermediários (grandes; ficam só na máquina que produziu)
+producao/
+
+# resposta bruta da API do YouTube (grande; o relatório e os resultados ficam no git)
+canais/*/data/pesquisa/*/bruto.json
+
+__pycache__/
+*.pyc
+.DS_Store

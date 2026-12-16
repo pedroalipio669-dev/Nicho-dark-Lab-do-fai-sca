@@ -1,0 +1,76 @@
+{
+  "id": "exemplo-ilhas-diomedes",
+  "idioma": "pt-BR",
+  "nicho": "geografia",
+  "formato": "explicacao",
+  "tipo_gancho": "choque",
+  "titulo": "Por que duas ilhas vizinhas vivem em dias diferentes?",
+  "legenda": "Entre a Rússia e o Alasca, duas ilhas quase se encostam, mas a Linha Internacional de Data passa no meio delas. Uma vive no amanhã, a outra no ontem.",
+  "hashtags": [
+    "#geografia",
+    "#curiosidades",
+    "#russia",
+    "#alasca"
+  ],
+  "fontes": [
+    "https://en.wikipedia.org/wiki/Diomede_Islands",
+    "https://en.wikipedia.org/wiki/Bering_Strait"
+  ],
+  "hipotese": "Abrir com um mapa de verdade e um choque ('dias diferentes') segura mais do que abrir com uma imagem bonita?",
+  "cenas": [
+    {
+      "narracao": "Essas ilhas ficam a menos de 4 quilômetros uma da outra, mas vivem em dias diferentes.",
+      "mapa": {
+        "destacar": ["RUS", "USA"],
+        "regiao": [-178, 62, -160, 69],
+        "pontos": [{"lonlat": [-169.0, 65.77], "texto": "Ilhas Diomedes"}]
+      }
+    },
+    {
+      "narracao": "Elas estão no Estreito de Bering, o pedaço de mar que separa a Ásia da América, com 82 quilômetros na parte mais estreita.",
+      "mapa": {
+        "projecao": "globo",
+        "pontos": [{"lonlat": [-168.9, 65.8], "texto": "Estreito de Bering"}]
+      }
+    },
+    {
+      "narracao": "A ilha maior é russa e se chama Diomedes Maior. A menor, Diomedes Menor, pertence aos Estados Unidos, no Alasca.",
+      "mapa": {
+        "destacar": ["RUS", "USA"],
+        "regiao": [-170.7, 65.1, -167.1, 66.5],
+        "pontos": [
+          {"lonlat": [-169.05, 65.78], "texto": "Diomedes Maior"},
+          {"lonlat": [-168.92, 65.75], "texto": "Diomedes Menor"}
+        ]
+      }
+    },
+    {
+      "narracao": "Entre as duas passam a fronteira dos dois países e a Linha Internacional de Data, onde o calendário vira de um dia para o outro.",
+      "visual": "Two rocky Arctic islands facing each other across a narrow channel of dark sea at twilight, seen from high above"
+    },
+    {
+      "narracao": "No inverno, quando é meio-dia de domingo na ilha russa, ainda são três da tarde de sábado na ilha americana.",
+      "visual": "Two antique wall clocks side by side on a weathered wooden wall, showing different times, frost on a nearby window, cold light"
+    },
+    {
+      "narracao": "Não é à toa que uma ganhou o apelido de Ilha do Amanhã, e a outra, de Ilha do Ontem.",
+      "visual": "Morning sun lighting the snowy cliffs of one rocky island while the neighboring island is still in deep blue shadow, Arctic sea"
+    },
+    {
+      "narracao": "E quando o mar entre elas congela, forma uma ponte de gelo. Daria para ir a pé de um país ao outro, mas a travessia é proibida.",
+      "visual": "A frozen sea covered by a vast flat ice field between two snowy rocky islands under a pale winter sky"
+    },
+    {
+      "narracao": "Na Guerra Fria, essa fronteira ganhou o nome de Cortina de Gelo, e os moradores nativos da ilha russa foram levados para o continente.",
+      "mapa": {
+        "destacar": ["RUS", "USA"],
+        "projecao": "globo",
+        "regiao": [-180, 50, -150, 80]
+      }
+    },
+    {
+      "narracao": "Hoje, as duas seguem ali, a menos de quatro quilômetros no mapa e a quase um dia inteiro no relógio. Você moraria no amanhã ou no ontem?",
+      "visual": "Two rocky islands at dusk seen from a small boat on a calm cold sea, last golden light on the cliffs"
+    }
+  ]
+}

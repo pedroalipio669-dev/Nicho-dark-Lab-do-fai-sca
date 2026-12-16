@@ -1,0 +1,105 @@
+{
+  "id": "por-que-o-mar-do-nordeste-e-azul",
+  "idioma": "pt-BR",
+  "nicho": "geografia",
+  "formato": "comparacao",
+  "tipo_gancho": "pergunta",
+  "titulo": "Por que o mar do Nordeste é azul-turquesa e o do Sul é mais escuro?",
+  "legenda": "É o mesmo Oceano Atlântico, mas a cor muda do Nordeste para o Sul. A diferença está no que a água carrega.",
+  "hashtags": [
+    "#geografia",
+    "#brasil",
+    "#nordeste",
+    "#praia",
+    "#oceano"
+  ],
+  "capa": {
+    "texto": "Por que o mar do Nordeste é *azul-turquesa?*",
+    "cena": 1
+  },
+  "hipotese": "Comparação entre duas regiões do Brasil, com \"Por que\" no título",
+  "cenas": [
+    {
+      "narracao": "Por que o mar do Nordeste é azul-turquesa e o do Sul é mais escuro?",
+      "visual": "Turquoise shallow sea over white sand with natural reef pools at low tide, coconut palms along the beach, tropical coast, aerial view, bright midday sun"
+    },
+    {
+      "narracao": "É o mesmo Oceano Atlântico. O que muda é o que a água carrega.",
+      "visual": "Long straight sandy beach with greenish-brown waves under an overcast sky, cold southern coast in winter, aerial view"
+    },
+    {
+      "narracao": "A água limpa absorve o vermelho e o amarelo da luz em poucos metros. O que sobra e volta pros nossos olhos é o azul.",
+      "visual": "Underwater view of clear blue sea water with sunbeams shining down onto a white sandy bottom"
+    },
+    {
+      "narracao": "No Nordeste, a água vem quente do Atlântico tropical e é pobre em nutrientes. Tem pouco plâncton, as algas microscópicas que deixam o mar verde.",
+      "visual": "Crystal clear turquoise water with a small wooden fishing boat floating, its shadow visible on the sandy bottom, aerial view, bright sun"
+    },
+    {
+      "narracao": "Com pouca coisa no caminho, a luz bate na areia clara do fundo e volta. Na água rasa, isso vira o azul-turquesa.",
+      "visual": "Shallow turquoise lagoon over bright white sand, gentle ripples, a few tiny people wading far away, aerial view, sunny day"
+    },
+    {
+      "narracao": "No Sul, a história é outra. Os rios despejam muito sedimento no mar, principalmente o Rio da Prata, entre a Argentina e o Uruguai.",
+      "visual": "Aerial view of a very wide muddy brown river estuary meeting the green sea, swirling plumes of sediment, cloudy sky"
+    },
+    {
+      "narracao": "A Lagoa dos Patos também solta água barrenta no mar. E, no inverno, a água do Prata sobe pela costa e pode chegar a Santa Catarina.",
+      "mapa": {
+        "destacar": [
+          "BR-RS",
+          "BR-SC"
+        ],
+        "divisas": true,
+        "pontos": [
+          {
+            "lonlat": [
+              -56.5,
+              -35.2
+            ],
+            "texto": "Rio da Prata"
+          },
+          {
+            "lonlat": [
+              -51.3,
+              -31.2
+            ],
+            "texto": "Lagoa dos Patos"
+          }
+        ],
+        "regiao": [
+          -60,
+          -37,
+          -46,
+          -25
+        ]
+      }
+    },
+    {
+      "narracao": "E as águas do Sul são mais ricas em nutrientes. O plâncton se multiplica, e o mar fica esverdeado.",
+      "visual": "Dark green ocean waves under a gray sky with seabirds flying low over the water, rugged southern Atlantic coast, moody light"
+    },
+    {
+      "narracao": "Ou seja: o mar mais escuro é o mais fértil. E o azul do Nordeste é tão bonito justamente porque a água é pobre em nutrientes.",
+      "visual": "A large school of small silver fish swirling in greenish sea water, seen from underwater, sunlight filtering from above"
+    },
+    {
+      "narracao": "E o mar mais perto de você, puxa mais pro azul ou pro verde?",
+      "visual": "Footprints on wet sand at the edge of the sea at sunset, small waves washing in, warm golden light"
+    }
+  ],
+  "fontes": [
+    "https://www.cnnbrasil.com.br/tecnologia/por-que-a-agua-muda-de-cor-veja-o-que-isso-revela-sobre-o-ambiente/",
+    "https://www.techno-science.net/pt/atualidades/um-mesmo-mar-varias-cores-por-que-27167",
+    "https://olhardigital.com.br/curiosidades/?p=44622",
+    "https://repositorio.ufpe.br/jspui/bitstream/123456789/24567/1/DISSERTA%c3%87%c3%83O%20Josiane%20Gomes%20Paulo.pdf",
+    "https://triatlas.w.uib.no/files/2024/02/TRIATLAS_factsheet_ecosystem_variability_regions_pt.pdf",
+    "https://seer.ufrgs.br/index.php/revistaihgrgs/article/download/57563/34545/235295",
+    "https://science.nasa.gov/earth/earth-observatory/port-of-rio-grande-152192",
+    "https://canaltech.com.br/meio-ambiente/enchente-no-rs-mancha-de-sedimentos-invade-o-oceano-290753/",
+    "https://revistapesquisa.fapesp.br/as-poderosas-aguas-dos-rios/",
+    "https://repositorio.ufsc.br/handle/123456789/198493",
+    "https://repositorio.furg.br/handle/1/4263",
+    "https://repositorio.ufc.br/handle/riufc/1192"
+  ]
+}

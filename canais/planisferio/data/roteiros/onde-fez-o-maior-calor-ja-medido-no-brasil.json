@@ -1,0 +1,157 @@
+{
+  "id": "onde-fez-o-maior-calor-ja-medido-no-brasil",
+  "idioma": "pt-BR",
+  "nicho": "geografia",
+  "formato": "pergunta-resposta",
+  "tipo_gancho": "desafio",
+  "titulo": "Onde fez o maior calor já medido no Brasil?",
+  "legenda": "Segundo o Inmet, o maior calor já medido no Brasil foi de 44,8 °C. E o recorde não é mais do Nordeste. Qual estado você chutou?",
+  "hashtags": [
+    "#geografia",
+    "#brasil",
+    "#calor",
+    "#clima",
+    "#quiz"
+  ],
+  "capa": {
+    "texto": "Onde fez o *maior calor* já medido no Brasil?",
+    "cena": 1
+  },
+  "hipotese": "Quiz de novo (o desafio teve nota +0,33 e a melhor retenção do Instagram), com tema do começo do verão e uma resposta que surpreende: o recorde saiu do Nordeste. Termina com uma pergunta de resposta fácil sobre o chute do espectador (\"qual estado você chutou?\"), para ver se o quiz puxa comentários quando a resposta é uma palavra.",
+  "cenas": [
+    {
+      "narracao": "Onde fez o maior calor já medido no Brasil?",
+      "visual": "Heat haze rising over a straight dry dirt road crossing a semi-arid landscape with sparse thorny shrubs and cacti, blazing sun high in a pale sky, wide shot"
+    },
+    {
+      "narracao": "Segundo o Inmet, o instituto oficial de meteorologia, foram 44,8 graus. Antes da resposta, chuta um estado.",
+      "visual": "A white louvered weather instrument shelter on a metal stand in a dry grassy field, harsh bright midday sun, heat shimmer, documentary photo"
+    },
+    {
+      "narracao": "Se você pensou no Nordeste, faz sentido. O recorde era de lá: 44,7 graus em Bom Jesus, no Piauí, em 2005.",
+      "mapa": {
+        "destacar": [
+          "BR-PI"
+        ],
+        "regiao": [
+          -50,
+          -14,
+          -36,
+          -1
+        ],
+        "pontos": [
+          {
+            "lonlat": [
+              -44.3586,
+              -9.0744
+            ],
+            "texto": "Bom Jesus"
+          }
+        ]
+      }
+    },
+    {
+      "narracao": "Mas esse recorde caiu. Por só um décimo de grau.",
+      "visual": "Sun blazing over a small town of low houses with clay tile roofs in a dry rocky valley, heat haze, late afternoon"
+    },
+    {
+      "narracao": "Em novembro de 2020, Nova Maringá, em Mato Grosso, chegou a 44,8. E em 19 de novembro de 2023, Araçuaí, em Minas Gerais, igualou a marca.",
+      "mapa": {
+        "destacar": [
+          "BR-MT",
+          "BR-MG"
+        ],
+        "regiao": [
+          -66,
+          -26,
+          -34,
+          -4
+        ],
+        "rotulos": [],
+        "pontos": [
+          {
+            "lonlat": [
+              -57.0739,
+              -13.0258
+            ],
+            "texto": "Nova Maringá"
+          },
+          {
+            "lonlat": [
+              -42.0633,
+              -16.8488
+            ],
+            "texto": "Araçuaí"
+          }
+        ]
+      }
+    },
+    {
+      "narracao": "Araçuaí fica no Vale do Jequitinhonha, a uns 300 metros de altitude. O clima é semiárido: chove pouco, e o ar é seco.",
+      "visual": "Aerial view of a wide sandy riverbed with a thin winding river through a dry valley with rocky hills and sparse dry vegetation, harsh sunlight"
+    },
+    {
+      "narracao": "Segundo o Inmet, naquele dia se somaram o ar muito seco, ventos quentes vindos do interior do país e o El Niño, no meio de uma onda de calor.",
+      "visual": "Hot dry wind blowing reddish dust across a parched savanna with leafless trees under a hazy orange sky, afternoon"
+    },
+    {
+      "narracao": "Ou seja: o recorde saiu do Nordeste. Hoje ele é dividido entre duas cidades do interior, uma no Centro-Oeste e outra no Sudeste.",
+      "mapa": {
+        "destacar": [
+          "BR-PI",
+          "BR-MT",
+          "BR-MG"
+        ],
+        "regiao": [
+          -68,
+          -28,
+          -30,
+          0
+        ],
+        "rotulos": [],
+        "pontos": [
+          {
+            "lonlat": [
+              -44.3586,
+              -9.0744
+            ],
+            "texto": "Bom Jesus"
+          },
+          {
+            "lonlat": [
+              -57.0739,
+              -13.0258
+            ],
+            "texto": "Nova Maringá"
+          },
+          {
+            "lonlat": [
+              -42.0633,
+              -16.8488
+            ],
+            "texto": "Araçuaí"
+          }
+        ]
+      }
+    },
+    {
+      "narracao": "E aí, qual estado você chutou?",
+      "visual": "Two people seen from behind resting on a wooden bench in the shade of a large tree in a dusty small-town square on a very hot afternoon"
+    }
+  ],
+  "fontes": [
+    "https://www.em.com.br/emfoco/?p=200529",
+    "https://jovempan.com.br/brasil/aracuai-mg-registra-448oc-e-tem-o-dia-mais-quente-do-brasil-diz-inmet/",
+    "https://www.folhape.com.br/noticias/aracuai-mg-registra-calor-de-448oc-e-iguala-dia-mais-quente-da/302606/",
+    "https://www.diariodocentrodomundo.com.br/inmet-registra-dia-mais-quente-na-historia-do-brasil-em-aracuai-mg-448oc/",
+    "https://www.climatempo.com.br/noticia/2020/11/06/brasil-tem-novo-recorde-historico-de-calor-6488",
+    "https://www.terra.com.br/noticias/climatempo/brasil-tem-novo-recorde-historico-de-calor,539a60945327d9f61cd981427377c37cuo1khkwn.html",
+    "https://diariodocomercio.com.br/mix/?p=18077",
+    "https://correiodoestado.com.br/mix/cidade-mineira-quebra-a-banca-sendo-eleita-a-mais-quente-do-brasil/",
+    "https://periodicos.unimontes.br/index.php/unicientifica/article/download/2501/2540/9315",
+    "https://www.tupi.fm/entretenimento/a-maior-temperatura-ja-medida-no-brasil-completa-tres-anos-nesta-quinta-44-8-c-em-aracuai-no-vale-do-jequitinhonha-segundo-o-inmet/",
+    "https://www.geografos.com.br/cidades-minas-gerais/aracuai.php",
+    "https://www.geografos.com.br/cidades-mato-grosso/nova-maringa.php",
+    "https://www.geografos.com.br/cidades-piaui/bom-jesus.php"
+  ]
+}

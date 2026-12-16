@@ -1,0 +1,136 @@
+{
+  "id": "por-que-o-ponto-mais-alto-do-brasil-perdeu-19-metros",
+  "idioma": "pt-BR",
+  "nicho": "geografia",
+  "formato": "linha-do-tempo",
+  "tipo_gancho": "numero",
+  "titulo": "Por que o ponto mais alto do Brasil perdeu 19 metros?",
+  "legenda": "O ponto mais alto do Brasil tinha 3.014 metros nos livros. Hoje tem 2.995, e nenhuma pedra saiu do lugar. 11 de dezembro é o Dia Internacional das Montanhas: qual número você aprendeu na escola?",
+  "hashtags": [
+    "#geografia",
+    "#brasil",
+    "#picodaneblina",
+    "#amazonas",
+    "#montanhas"
+  ],
+  "capa": {
+    "texto": "Por que o ponto mais alto do Brasil perdeu *19 metros*?",
+    "cena": 1
+  },
+  "hipotese": "Título \"Por que\" com um número (gancho de número, ainda não usado no canal) em linha do tempo; também é o 2º vídeo do teste de final que pede um dado do espectador (qual altura ele aprendeu na escola)",
+  "cenas": [
+    {
+      "narracao": "Por que o ponto mais alto do Brasil perdeu 19 metros?",
+      "visual": "Steep rocky mountain summit rising above a sea of white clouds over the Amazon rainforest at sunrise, aerial view, soft golden light"
+    },
+    {
+      "narracao": "Ele é o Pico da Neblina, no norte do Amazonas, na fronteira com a Venezuela. E quase sempre está coberto de nuvens.",
+      "mapa": {
+        "destacar": [
+          "BR-AM"
+        ],
+        "rotulos": [
+          {
+            "texto": "Amazonas",
+            "lugar": "BR-AM"
+          },
+          {
+            "texto": "Venezuela",
+            "lugar": "VEN"
+          }
+        ],
+        "pontos": [
+          {
+            "lonlat": [
+              -66.01,
+              0.8
+            ],
+            "texto": "Pico da Neblina"
+          }
+        ],
+        "regiao": [
+          -75,
+          -11,
+          -55,
+          9
+        ]
+      }
+    },
+    {
+      "narracao": "E, até os anos 1960, o mais alto do Brasil era outro: o Pico da Bandeira, entre Minas e o Espírito Santo, uns 100 metros mais baixo.",
+      "mapa": {
+        "destacar": [
+          "BRA"
+        ],
+        "divisas": true,
+        "rotulos": [],
+        "pontos": [
+          {
+            "lonlat": [
+              -66.01,
+              0.8
+            ],
+            "texto": "Pico da Neblina"
+          },
+          {
+            "lonlat": [
+              -41.8,
+              -20.44
+            ],
+            "texto": "Pico da Bandeira"
+          }
+        ],
+        "regiao": [
+          -75,
+          -34,
+          -34,
+          6
+        ]
+      }
+    },
+    {
+      "narracao": "Aí uma comissão de fronteira mediu o Neblina com barômetro, que calcula a altura pela pressão do ar. Deu 3.014 metros.",
+      "visual": "Old canvas tents of a 1960s expedition camp on a misty mountain ridge above the rainforest, thin campfire smoke, soft morning light, nobody around"
+    },
+    {
+      "narracao": "Esse número ficou uns 40 anos nos livros. Até que, em 2004, o IBGE levou GPS lá pra cima: 2.994 metros. 20 a menos.",
+      "visual": "Modern geodetic GPS receiver antenna on a tripod on a rocky mountain summit above the clouds, clear blue sky, crisp light"
+    },
+    {
+      "narracao": "A montanha não encolheu. Mudou o jeito de medir: o GPS é muito mais preciso.",
+      "visual": "Close-up of weathered dark granite rock with moss and small plants on a misty mountain top, soft diffused light"
+    },
+    {
+      "narracao": "Em 2016, o IBGE refez a conta com um modelo mais preciso do nível do mar, e o pico ganhou um metro e meio: 2.995 metros.",
+      "visual": "Calm sea surface stretching to the horizon at dawn, perfectly still water, soft pastel light, wide shot"
+    },
+    {
+      "narracao": "Ou seja: ele perdeu 19 metros só no papel. Nenhuma pedra saiu do lugar.",
+      "visual": "Rocky mountain summit poking above a sea of clouds at golden hour, wide shot from a distance, dramatic sky"
+    },
+    {
+      "narracao": "Desde 2022, dá pra subir de novo, com guias Yanomami, que chamam o pico de Yaripo.",
+      "visual": "Narrow muddy trail climbing through dense misty rainforest toward a mountain ridge, ropes along the path, no people, soft green light"
+    },
+    {
+      "narracao": "E você: aprendeu na escola 3.014 ou 2.995?",
+      "visual": "Wooden school desk by a sunny window with colored pencils and a closed notebook, warm afternoon light"
+    }
+  ],
+  "fontes": [
+    "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/15275-geociencias-ibge-reve-as-altitudes-de-sete-pontos-culminantes",
+    "https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/10917-four-brazilian-peaks-have-their-altitude-changed.html",
+    "https://anuario.ibge.gov.br/images/aeb/2024/s1/2_pdf/s1t3201.pdf",
+    "https://catracalivre.com.br/noticias/pico-neblina-amazonas-ponto-alto-brasil-quase-3/",
+    "https://en.wikipedia.org/wiki/List_of_mountains_in_Brazil",
+    "https://en.wikipedia.org/wiki/Pico_da_Neblina",
+    "https://en.wikipedia.org/wiki/Cerro_de_la_Neblina",
+    "https://www.britannica.com/place/Bandeira-Peak",
+    "https://en.wikipedia.org/wiki/Pico_da_Bandeira",
+    "https://www.nsctotal.com.br/?p=7979996",
+    "https://www.nationalgeographicbrasil.com/meio-ambiente/2022/05/pico-da-neblina-yanomamis-levam-turistas-de-volta-ao-cume-mais-alto-do-brasil",
+    "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/icmbio-em-foco/pdf/icmbioemfoco614.pdf",
+    "https://www.fao.org/international-mountain-day/en/",
+    "https://news.un.org/pt/story/2022/12/1806597"
+  ]
+}

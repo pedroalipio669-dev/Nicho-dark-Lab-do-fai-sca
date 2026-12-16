@@ -1,0 +1,175 @@
+{
+  "id": "por-que-a-maior-fronteira-da-franca-e-com-o-brasil",
+  "idioma": "pt-BR",
+  "nicho": "geografia",
+  "formato": "explicacao",
+  "tipo_gancho": "choque",
+  "titulo": "Por que a maior fronteira da França é com o Brasil?",
+  "legenda": "A França tem mais fronteira com o Brasil do que com qualquer vizinho na Europa. Tudo por causa de um pedaço da França na América do Sul.",
+  "hashtags": [
+    "#geografia",
+    "#brasil",
+    "#franca",
+    "#amapa",
+    "#guianafrancesa"
+  ],
+  "capa": {
+    "texto": "Por que a maior fronteira da França é com o *Brasil?*",
+    "cena": 2
+  },
+  "hipotese": "Um fato que contraria o senso comum, com o Brasil no centro, prende até a explicação",
+  "cenas": [
+    {
+      "narracao": "Por que a maior fronteira da França é com o Brasil?",
+      "mapa": {
+        "destacar": [
+          "FRA",
+          "BRA"
+        ],
+        "regiao": [
+          -75,
+          -35,
+          15,
+          55
+        ],
+        "rotulos": [
+          {
+            "texto": "França",
+            "lonlat": [
+              2.3,
+              46.6
+            ]
+          },
+          {
+            "texto": "Brasil",
+            "lonlat": [
+              -52,
+              -10
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "narracao": "Não é com a Espanha, nem com a Alemanha. São uns 730 quilômetros de fronteira com o Brasil, mais do que com qualquer vizinho europeu.",
+      "mapa": {
+        "destacar": [
+          "FRA",
+          "BRA"
+        ],
+        "regiao": [
+          -58,
+          -1,
+          -47,
+          7
+        ],
+        "rotulos": [
+          {
+            "texto": "Guiana Francesa",
+            "lonlat": [
+              -53.2,
+              4.0
+            ]
+          },
+          {
+            "texto": "Amapá",
+            "lonlat": [
+              -51.6,
+              1.2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "narracao": "O segredo está logo acima do Amapá: a Guiana Francesa. Ela não é um país. É um pedaço da França na América do Sul.",
+      "visual": "A small tropical riverside town with colorful wooden houses, tin roofs and tall palm trees at the edge of dense rainforest, aerial view at golden hour"
+    },
+    {
+      "narracao": "Desde 1946, ela é parte da França, como qualquer região do país. Usa o euro e faz parte da União Europeia.",
+      "visual": "A sunny tropical town square with pastel colonial buildings with wooden shutters, palm trees and a small bandstand, quiet morning"
+    },
+    {
+      "narracao": "Ou seja: lá no Amapá, o Brasil faz fronteira com a União Europeia.",
+      "visual": "A wide brown river dividing two banks of dense green rainforest, a small wooden boat crossing in the middle, aerial view"
+    },
+    {
+      "narracao": "Boa parte dessa divisa corre pelo rio Oiapoque. Sim, o do ditado \"do Oiapoque ao Chuí\". Que, aliás, nem é o extremo norte do Brasil: esse fica em Roraima.",
+      "visual": "A long wooden canoe with an outboard motor on a calm wide river at sunrise, mist over the rainforest on both banks"
+    },
+    {
+      "narracao": "E essa fronteira quase foi outra. No século 19, a França queria levá-la bem mais para o sul, até o rio Araguari.",
+      "mapa": {
+        "destacar": [
+          "FRA",
+          "BR-AP"
+        ],
+        "divisas": true,
+        "regiao": [
+          -55,
+          -1.5,
+          -48,
+          5
+        ],
+        "rotulos": [
+          {
+            "texto": "Guiana Francesa",
+            "lonlat": [
+              -53.4,
+              3.0
+            ]
+          },
+          {
+            "texto": "Amapá",
+            "lonlat": [
+              -52.3,
+              0.8
+            ]
+          }
+        ],
+        "pontos": [
+          {
+            "lonlat": [
+              -51.83,
+              3.84
+            ],
+            "texto": "Rio Oiapoque"
+          },
+          {
+            "lonlat": [
+              -49.92,
+              1.25
+            ],
+            "texto": "Rio Araguari"
+          }
+        ]
+      }
+    },
+    {
+      "narracao": "A disputa só acabou em 1900. Os dois países deixaram a Suíça decidir. E o Brasil, defendido pelo Barão do Rio Branco, ganhou.",
+      "visual": "Old parchment documents tied with a red ribbon, a quill pen and a brass inkwell on a dark wooden desk in a 1900s European office, warm window light"
+    },
+    {
+      "narracao": "Hoje, uma ponte liga a cidade de Oiapoque à francesa Saint-Georges. Ficou pronta anos antes, mas só abriu em 2017.",
+      "visual": "A modern cable-stayed bridge with two tall white towers over a wide river surrounded by rainforest, aerial view, light morning mist"
+    },
+    {
+      "narracao": "E aí, você sabia que o Brasil é vizinho da França? Conta aqui.",
+      "visual": "A rainforest river at dusk with the lights of a small town on one bank and a few lights on the other bank, calm water reflecting the sky"
+    }
+  ],
+  "fontes": [
+    "https://www.senat.fr/rap/r22-846/r22-84621.html",
+    "https://en.wikipedia.org/wiki/Brazil%E2%80%93France_border",
+    "https://en.wikipedia.org/wiki/Borders_of_France",
+    "https://www.cia.gov/the-world-factbook/field/land-boundaries",
+    "https://en.wikipedia.org/wiki/French_Guiana",
+    "https://www.britannica.com/place/French-Guiana/Government-and-society",
+    "https://en.wikipedia.org/wiki/Amap%C3%A1_Question",
+    "https://funag.gov.br/biblioteca-nova/produto/mobi/247/16",
+    "https://periodicos.uff.br/cantareira/article/download/27891/16299/96366",
+    "https://en.wikipedia.org/wiki/Franco-Brazilian_Binational_Bridge",
+    "https://educa.ibge.gov.br/criancas/voce-sabia/23101-pontos-extremos.html",
+    "https://en.wikipedia.org/wiki/Araguari_River,_Amap%C3%A1"
+  ]
+}

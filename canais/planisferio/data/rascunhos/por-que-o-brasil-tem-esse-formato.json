@@ -1,0 +1,392 @@
+{
+  "id": "por-que-o-brasil-tem-esse-formato",
+  "idioma": "pt-BR",
+  "nicho": "geografia",
+  "formato": "linha-do-tempo",
+  "tipo_gancho": "pergunta",
+  "titulo": "Por que o Brasil tem esse formato?",
+  "legenda": "Em 1494, uma linha deixava para Portugal só uma faixa do Brasil de hoje: Manaus, Cuiabá e Porto Alegre ficariam do lado da Espanha. Se essa linha valesse até hoje, de que lado ficaria a sua cidade?",
+  "hashtags": [
+    "#geografia",
+    "#brasil",
+    "#historia",
+    "#tordesilhas",
+    "#mapa"
+  ],
+  "capa": {
+    "texto": "Por que o Brasil tem *esse formato?*",
+    "cena": 1
+  },
+  "hipotese": "Linha do tempo com \"Por que\", perto de 85 s e com mapas na maior parte das cenas (a linha de Tordesilhas desenhada com pontos); 4º vídeo do teste de final que pede um dado do espectador (de que lado da linha fica a cidade dele)",
+  "cenas": [
+    {
+      "narracao": "Por que o Brasil tem esse formato?",
+      "mapa": {
+        "destacar": [
+          "BRA"
+        ],
+        "rotulos": []
+      }
+    },
+    {
+      "narracao": "Em 1494, Portugal e Espanha dividiram as terras já descobertas e as que ainda iam descobrir com uma linha imaginária: o Tratado de Tordesilhas.",
+      "visual": "Two old wooden caravels with white sails crossing the open Atlantic Ocean at sunrise, 1490s, calm sea, warm golden light, wide shot"
+    },
+    {
+      "narracao": "Aqui, ela passava mais ou menos por Belém, no Pará, e por Laguna, em Santa Catarina. Só o que ficava a leste era de Portugal.",
+      "mapa": {
+        "destacar": [
+          "BRA"
+        ],
+        "rotulos": [],
+        "pontos": [
+          {
+            "lonlat": [
+              -48.5,
+              -1.46
+            ],
+            "texto": "Belém"
+          },
+          {
+            "lonlat": [
+              -48.523,
+              -3.712
+            ]
+          },
+          {
+            "lonlat": [
+              -48.547,
+              -5.963
+            ]
+          },
+          {
+            "lonlat": [
+              -48.57,
+              -8.215
+            ]
+          },
+          {
+            "lonlat": [
+              -48.593,
+              -10.467
+            ]
+          },
+          {
+            "lonlat": [
+              -48.617,
+              -12.718
+            ]
+          },
+          {
+            "lonlat": [
+              -48.64,
+              -14.97
+            ]
+          },
+          {
+            "lonlat": [
+              -48.663,
+              -17.222
+            ]
+          },
+          {
+            "lonlat": [
+              -48.687,
+              -19.473
+            ]
+          },
+          {
+            "lonlat": [
+              -48.71,
+              -21.725
+            ]
+          },
+          {
+            "lonlat": [
+              -48.733,
+              -23.977
+            ]
+          },
+          {
+            "lonlat": [
+              -48.757,
+              -26.228
+            ]
+          },
+          {
+            "lonlat": [
+              -48.78,
+              -28.48
+            ],
+            "texto": "Laguna"
+          }
+        ]
+      }
+    },
+    {
+      "narracao": "Manaus, Cuiabá e Porto Alegre, por exemplo, ficariam do lado da Espanha.",
+      "mapa": {
+        "destacar": [
+          "BRA"
+        ],
+        "rotulos": [],
+        "pontos": [
+          {
+            "lonlat": [
+              -48.5,
+              -1.46
+            ]
+          },
+          {
+            "lonlat": [
+              -48.523,
+              -3.712
+            ]
+          },
+          {
+            "lonlat": [
+              -48.547,
+              -5.963
+            ]
+          },
+          {
+            "lonlat": [
+              -48.57,
+              -8.215
+            ]
+          },
+          {
+            "lonlat": [
+              -48.593,
+              -10.467
+            ]
+          },
+          {
+            "lonlat": [
+              -48.617,
+              -12.718
+            ]
+          },
+          {
+            "lonlat": [
+              -48.64,
+              -14.97
+            ]
+          },
+          {
+            "lonlat": [
+              -48.663,
+              -17.222
+            ]
+          },
+          {
+            "lonlat": [
+              -48.687,
+              -19.473
+            ]
+          },
+          {
+            "lonlat": [
+              -48.71,
+              -21.725
+            ]
+          },
+          {
+            "lonlat": [
+              -48.733,
+              -23.977
+            ]
+          },
+          {
+            "lonlat": [
+              -48.757,
+              -26.228
+            ]
+          },
+          {
+            "lonlat": [
+              -48.78,
+              -28.48
+            ]
+          },
+          {
+            "lonlat": [
+              -60.02,
+              -3.1
+            ],
+            "texto": "Manaus"
+          },
+          {
+            "lonlat": [
+              -56.1,
+              -15.6
+            ],
+            "texto": "Cuiabá"
+          },
+          {
+            "lonlat": [
+              -51.23,
+              -30.03
+            ],
+            "texto": "Porto Alegre"
+          }
+        ]
+      }
+    },
+    {
+      "narracao": "Só que, entre 1580 e 1640, Portugal e Espanha tiveram o mesmo rei. A linha perdeu o sentido, e colonos e missionários avançaram para o oeste.",
+      "visual": "Several empty wooden dugout canoes pulled up on the muddy bank of a wide rainforest river at dawn, colonial era, mist over the water, nobody around"
+    },
+    {
+      "narracao": "Em 1750, o Tratado de Madri trocou a linha por uma regra: cada lado fica com a terra que já ocupa. Quem defendeu a ideia foi um diplomata nascido em Santos, Alexandre de Gusmão.",
+      "visual": "Antique wooden desk with a feather quill, a brass inkwell and a red wax seal beside a rolled blank parchment, 18th century, warm candlelight, dark background"
+    },
+    {
+      "narracao": "Com isso, o Brasil ganhou um desenho muito parecido com o de hoje. Mas ainda faltava um pedaço.",
+      "mapa": {
+        "destacar": [
+          "BRA",
+          "BR-AC"
+        ],
+        "rotulos": []
+      }
+    },
+    {
+      "narracao": "O Acre era da Bolívia, mas estava cheio de seringueiros brasileiros. Em 1903, pelo Tratado de Petrópolis, ele virou brasileiro.",
+      "mapa": {
+        "destacar": [
+          "BRA",
+          "BR-AC",
+          "BOL"
+        ],
+        "rotulos": [
+          {
+            "texto": "Acre",
+            "lugar": "BR-AC"
+          },
+          {
+            "texto": "Bolívia",
+            "lugar": "BOL"
+          }
+        ],
+        "regiao": [
+          -75,
+          -24,
+          -50,
+          -4
+        ]
+      }
+    },
+    {
+      "narracao": "Em troca, o Brasil pagou 2 milhões de libras esterlinas, deu terras em Mato Grosso e prometeu uma ferrovia no meio da floresta.",
+      "visual": "Old steam locomotive pulling wooden wagons on a narrow railway through dense Amazon rainforest, early 1900s, light mist and steam, soft green light"
+    },
+    {
+      "narracao": "E você: se a linha de Tordesilhas valesse até hoje, de que lado ficaria a sua cidade?",
+      "mapa": {
+        "divisas": true,
+        "rotulos": [],
+        "pontos": [
+          {
+            "lonlat": [
+              -48.5,
+              -1.46
+            ]
+          },
+          {
+            "lonlat": [
+              -48.523,
+              -3.712
+            ]
+          },
+          {
+            "lonlat": [
+              -48.547,
+              -5.963
+            ]
+          },
+          {
+            "lonlat": [
+              -48.57,
+              -8.215
+            ]
+          },
+          {
+            "lonlat": [
+              -48.593,
+              -10.467
+            ]
+          },
+          {
+            "lonlat": [
+              -48.617,
+              -12.718
+            ]
+          },
+          {
+            "lonlat": [
+              -48.64,
+              -14.97
+            ]
+          },
+          {
+            "lonlat": [
+              -48.663,
+              -17.222
+            ]
+          },
+          {
+            "lonlat": [
+              -48.687,
+              -19.473
+            ]
+          },
+          {
+            "lonlat": [
+              -48.71,
+              -21.725
+            ]
+          },
+          {
+            "lonlat": [
+              -48.733,
+              -23.977
+            ]
+          },
+          {
+            "lonlat": [
+              -48.757,
+              -26.228
+            ]
+          },
+          {
+            "lonlat": [
+              -48.78,
+              -28.48
+            ]
+          }
+        ],
+        "regiao": [
+          -74,
+          -34,
+          -34,
+          6
+        ]
+      }
+    }
+  ],
+  "fontes": [
+    "https://www.nsctotal.com.br/?p=7881925",
+    "https://www.todamateria.com.br/tratado-de-tordesilhas/",
+    "https://en.unesco.org/memoryoftheworld/registry/613",
+    "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas",
+    "https://funag.gov.br/biblioteca-nova/produto/loc_pdf/1025/1/cadernos_do_ipri_-_numero_17_._1994_._a_repercussao_do_tratado_de_tordesilhas_na_formacao_do_brasil",
+    "https://www.historiadomundo.com.br/amp/idade-moderna/tratado-de-madrid.htm",
+    "https://www.todamateria.com.br/tratado-de-madri/",
+    "https://en.wikipedia.org/wiki/Treaty_of_Madrid_(13_January_1750)",
+    "https://en.wikipedia.org/wiki/Alexandre_de_Gusm%C3%A3o",
+    "https://treaties.un.org/doc/Publication/UNTS/Volume%20888/volume-888-II-698-Other.pdf",
+    "https://www.infopedia.pt/artigos/$tratado-de-petropolis",
+    "https://en.wikipedia.org/wiki/Treaty_of_Petr%C3%B3polis"
+  ]
+}

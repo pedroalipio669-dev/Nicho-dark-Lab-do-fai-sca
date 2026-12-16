@@ -1,0 +1,144 @@
+{
+  "id": "onde-atravessar-a-rua-e-mudar-de-pais",
+  "idioma": "pt-BR",
+  "nicho": "geografia",
+  "formato": "pov",
+  "tipo_gancho": "curiosidade",
+  "titulo": "Onde atravessar a rua é mudar de país?",
+  "legenda": "Em Santana do Livramento, no Rio Grande do Sul, atravessar a rua é mudar de país. A cidade vizinha é Rivera, no Uruguai, e entre as duas não tem rio, muro nem cerca.",
+  "hashtags": [
+    "#geografia",
+    "#brasil",
+    "#uruguai",
+    "#riograndedosul",
+    "#fronteira"
+  ],
+  "capa": {
+    "texto": "Onde atravessar a rua é *mudar de país?*",
+    "cena": 1
+  },
+  "hipotese": "Teste: formato POV, em 2ª pessoa. Retém tanto quanto pergunta-resposta?",
+  "cenas": [
+    {
+      "narracao": "Onde atravessar a rua é mudar de país?",
+      "visual": "A wide avenue with a long grassy median lined with tall trees in a small southern South American town, low houses on both sides, a few people crossing, aerial view, warm late afternoon light"
+    },
+    {
+      "narracao": "Imagina que você mora em Santana do Livramento, no Rio Grande do Sul. A cidade vizinha, colada na sua, é Rivera. Só que Rivera fica no Uruguai.",
+      "mapa": {
+        "destacar": [
+          "BRA",
+          "URY"
+        ],
+        "regiao": [
+          -60,
+          -35.5,
+          -50,
+          -28
+        ],
+        "rotulos": [
+          {
+            "texto": "Brasil",
+            "lonlat": [
+              -53.0,
+              -29.0
+            ]
+          },
+          {
+            "texto": "Uruguai",
+            "lonlat": [
+              -56.0,
+              -33.0
+            ]
+          }
+        ],
+        "pontos": [
+          {
+            "lonlat": [
+              -55.53,
+              -30.89
+            ],
+            "texto": "Livramento e Rivera"
+          }
+        ]
+      }
+    },
+    {
+      "narracao": "Entre as duas, não tem rio, muro nem cerca. Você passa de um país para o outro a pé, várias vezes por dia, sem mostrar documento.",
+      "visual": "Two people seen from behind walking side by side across a quiet tree-lined street in a small town, golden morning light, long shadows"
+    },
+    {
+      "narracao": "No centro, tem uma praça com metade em cada país: o Parque Internacional, de 1943. É considerada a única praça binacional do mundo.",
+      "visual": "A large city park with a wide paved promenade, a round fountain, green lawns and a tall stone obelisk, families strolling seen from afar, sunny afternoon"
+    },
+    {
+      "narracao": "Por isso, as duas cidades ganharam um apelido: a Fronteira da Paz.",
+      "visual": "A wide green park at sunset with people sitting on the grass and colorful kites in the sky, peaceful mood, seen from a distance"
+    },
+    {
+      "narracao": "E se você quiser estudar ou trabalhar do outro lado? Tem um documento só pra isso: o documento especial de fronteiriço.",
+      "visual": "A young student seen from behind walking with a backpack along a tree-lined sidewalk on a sunny morning, small town houses"
+    },
+    {
+      "narracao": "Ele vem de um acordo de 2002 entre os dois países. Mas só vale ali, na cidade vizinha.",
+      "visual": "A long straight rural road crossing green rolling grasslands under a huge sky with white clouds, a lone car far away"
+    },
+    {
+      "narracao": "E no extremo sul, no Chuí, a divisa é uma avenida. De um lado, se fala português e se paga em real. Do outro, espanhol e peso.",
+      "mapa": {
+        "destacar": [
+          "BRA",
+          "URY"
+        ],
+        "regiao": [
+          -55.5,
+          -35,
+          -51.5,
+          -31.5
+        ],
+        "rotulos": [
+          {
+            "texto": "Brasil",
+            "lonlat": [
+              -53.0,
+              -31.6
+            ]
+          },
+          {
+            "texto": "Uruguai",
+            "lonlat": [
+              -55.0,
+              -33.6
+            ]
+          }
+        ],
+        "pontos": [
+          {
+            "lonlat": [
+              -53.46,
+              -33.69
+            ],
+            "texto": "Chuí e Chuy"
+          }
+        ]
+      }
+    },
+    {
+      "narracao": "E você, moraria numa cidade com um pé em cada país?",
+      "visual": "Aerial view at dusk of a small town with streetlights turning on along one long avenue, green countryside around, calm sky"
+    }
+  ],
+  "fontes": [
+    "https://en.wikipedia.org/wiki/Frontera_de_la_Paz",
+    "https://en.wikipedia.org/wiki/Rivera",
+    "https://en.wikipedia.org/wiki/Santana_do_Livramento",
+    "https://santanadolivramento.rs.gov.br/noticia/impressao?id=906",
+    "https://santanadolivramento.rs.gov.br/noticia/impressao?id=8729",
+    "https://olhardigital.com.br/curiosidades/?p=15323",
+    "https://billiken.lat/interesante/internacional-la-unica-plaza-que-es-atravesada-por-la-frontera-entre-uruguay-y-brasil/",
+    "https://www2.camara.leg.br/legin/fed/decret/2004/decreto-5105-14-junho-2004-532639-publicacaooriginal-14929-pe.html",
+    "https://www.gub.uy/tramites/residencia-legal-documento-especial-fronterizo",
+    "https://en.wikipedia.org/wiki/Chuy",
+    "https://barrysborderpoints.com/country-visits/uruguay/chuy-chui/"
+  ]
+}

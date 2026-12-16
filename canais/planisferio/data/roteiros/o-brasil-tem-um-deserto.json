@@ -1,0 +1,102 @@
+{
+  "id": "o-brasil-tem-um-deserto",
+  "idioma": "pt-BR",
+  "nicho": "geografia",
+  "formato": "mito-vs-fato",
+  "tipo_gancho": "contradicao",
+  "titulo": "O Brasil tem um deserto?",
+  "legenda": "Parece o Saara, mas chove ali o dobro de Londres. E a chuva vira milhares de lagoas no meio das dunas.",
+  "hashtags": [
+    "#geografia",
+    "#brasil",
+    "#lencoismaranhenses",
+    "#maranhao"
+  ],
+  "capa": {
+    "texto": "O Brasil tem um *deserto?*",
+    "cena": 6
+  },
+  "hipotese": "Mito contra fato, aberto com pergunta, segura o público até a revelação",
+  "cenas": [
+    {
+      "narracao": "O Brasil tem um deserto?",
+      "visual": "Endless white sand dunes rolling to the horizon under a deep blue sky, a single tiny hiker walking on a dune crest, seen from high above"
+    },
+    {
+      "narracao": "No Maranhão, tem um mar de dunas brancas, algumas com 30 metros de altura. O parque inteiro é do tamanho da cidade de São Paulo.",
+      "mapa": {
+        "destacar": [
+          "BRA",
+          "BR-MA"
+        ],
+        "regiao": [
+          -75,
+          -34,
+          -32,
+          6
+        ],
+        "rotulos": [
+          {
+            "texto": "Maranhão",
+            "lugar": "BR-MA"
+          }
+        ],
+        "pontos": [
+          {
+            "lonlat": [
+              -43.12,
+              -2.53
+            ],
+            "texto": "Lençóis Maranhenses"
+          }
+        ]
+      }
+    },
+    {
+      "narracao": "De cima, parece o Saara. Mas os Lençóis Maranhenses não são um deserto. E a prova cai do céu.",
+      "visual": "Aerial view of huge white sand dunes with sharp crests and long shadows in late afternoon light, vast and empty"
+    },
+    {
+      "narracao": "Deserto é onde chove menos de 250 milímetros por ano. Ali caem uns 1.250. Cinco vezes mais, o dobro de Londres.",
+      "visual": "Dark heavy rain clouds over bright white sand dunes, a curtain of rain falling in the distance, dramatic light"
+    },
+    {
+      "narracao": "A chuva vem no primeiro semestre. E embaixo da areia tem uma camada de rocha e argila que não deixa a água escoar.",
+      "visual": "Rainwater collecting in a hollow between two white sand dunes, shallow clear water over sand, close aerial view, soft overcast light"
+    },
+    {
+      "narracao": "Aí surgem milhares de lagoas de água doce, azuis e verdes, entre as dunas.",
+      "visual": "Hundreds of turquoise and emerald freshwater lagoons scattered between bright white sand dunes, aerial view, bright sunny day"
+    },
+    {
+      "narracao": "E tem até peixe. A traíra passa a seca enterrada na lama e volta quando a água volta.",
+      "visual": "Top-down view of a single dark olive freshwater fish with a long mottled body swimming over white sand in a clear shallow lagoon, the whole fish in the center of the frame pointing toward the top, sunlight ripples on the sand"
+    },
+    {
+      "narracao": "No segundo semestre, a chuva quase para e as lagoas vão baixando. Em dezembro, como agora, quase todas já secaram.",
+      "visual": "A small shrinking pond surrounded by dry white sand dunes at sunset, cracked damp sand at its edges, warm golden light"
+    },
+    {
+      "narracao": "E o vento empurra as dunas até 25 metros por ano. A paisagem nunca é igual de um ano para o outro.",
+      "visual": "Strong wind blowing fine white sand off the sharp crest of a tall dune, sand streaming in the air, low sun, close aerial view"
+    },
+    {
+      "narracao": "Em 2024, a UNESCO declarou o parque Patrimônio Mundial.",
+      "visual": "Wide view of white dunes and blue lagoons at golden hour with a few tiny people walking in a line along a dune crest"
+    },
+    {
+      "narracao": "E aí, qual outro lugar do Brasil parece de outro planeta? Conta aqui.",
+      "visual": "Surreal landscape of white dunes and blue lagoons under a pink and orange twilight sky, first stars appearing, seen from above"
+    }
+  ],
+  "fontes": [
+    "https://science.nasa.gov/earth/earth-observatory/the-paradox-of-lencois-maranhenses-national-park/",
+    "https://whc.unesco.org/en/list/1611",
+    "https://whc.unesco.org/en/decisions/8598",
+    "https://worldheritageoutlook.iucn.org/node/2588",
+    "https://pubs.usgs.gov/gip/deserts/what",
+    "https://www.nationalgeographic.com/magazine/article/brazil-dunes",
+    "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+    "https://www.ibge.gov.br/cidades-e-estados.html?c=3550308"
+  ]
+}

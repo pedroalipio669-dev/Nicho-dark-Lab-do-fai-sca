@@ -1,0 +1,99 @@
+{
+  "id": "por-que-os-rios-negro-e-solimoes-nao-se-misturam",
+  "idioma": "pt-BR",
+  "nicho": "geografia",
+  "formato": "explicacao",
+  "tipo_gancho": "curiosidade",
+  "titulo": "Por que os rios Negro e Solimões não se misturam?",
+  "legenda": "Perto de Manaus, um rio escuro e um rio cor de barro correm lado a lado por uns 6 quilômetros sem se misturar. A cor, a temperatura e a velocidade explicam. Negro ou Solimões: em qual você daria um mergulho?",
+  "hashtags": [
+    "#geografia",
+    "#amazonia",
+    "#manaus",
+    "#rionegro",
+    "#encontrodasaguas"
+  ],
+  "capa": {
+    "texto": "Por que os rios Negro e Solimões *não se misturam*?",
+    "cena": 1
+  },
+  "hipotese": "\"Por que\" sobre uma paisagem famosa do Brasil, com contraste forte de cores na água, como o \"mar\" (o maior do Instagram). A explicação vem em três diferenças (cor, temperatura e velocidade). Final de escolha fácil (\"Negro ou Solimões?\"), como o \"azul ou verde?\" do \"mar\".",
+  "cenas": [
+    {
+      "narracao": "Por que os rios Negro e Solimões não se misturam?",
+      "visual": "Aerial view of two huge rivers meeting in the Amazon rainforest, one with black water and one with light brown muddy water, flowing side by side with a sharp dividing line between the colors, bright daylight"
+    },
+    {
+      "narracao": "Perto de Manaus, o escuro Rio Negro encontra o Solimões, cor de barro. Por uns 6 quilômetros, os dois correm lado a lado, cada um com a sua cor.",
+      "mapa": {
+        "destacar": [
+          "BR-AM"
+        ],
+        "regiao": [
+          -76,
+          -12,
+          -50,
+          4
+        ],
+        "rotulos": [
+          {
+            "texto": "Amazonas",
+            "lugar": "BR-AM"
+          }
+        ],
+        "pontos": [
+          {
+            "lonlat": [
+              -60.025,
+              -3.1019
+            ],
+            "texto": "Manaus"
+          }
+        ]
+      }
+    },
+    {
+      "narracao": "A cor do Negro vem da floresta: folhas e galhos apodrecem na água e soltam substâncias escuras, como um chá. Por isso ele é ácido e quase não tem barro.",
+      "visual": "Close-up of dark tea-colored clear water in a flooded rainforest, fallen leaves and twigs floating and sinking, tree trunks rising from the water, dappled green light"
+    },
+    {
+      "narracao": "Já o Solimões vem dos Andes, no Peru, e desce carregando terra das montanhas. Daí a cor de café com leite.",
+      "visual": "A fast muddy light-brown river rushing through a deep green valley at the foot of tall Andes mountains, low clouds on the peaks, wide shot"
+    },
+    {
+      "narracao": "E não é só a cor. O Negro é mais quente, perto de 28 graus. O Solimões é mais frio, perto de 22.",
+      "visual": "A small wooden boat floating right on the line where black river water meets light brown river water, seen from directly above, calm surface, bright sun"
+    },
+    {
+      "narracao": "O Negro também é lento, uns 2 quilômetros por hora. O Solimões corre de 4 a 6. E, cheio de barro, ele é mais pesado.",
+      "visual": "Close-up of a fast light-brown river current with swirls, foam and a floating branch carried downstream, strong motion, daylight"
+    },
+    {
+      "narracao": "Água mais quente, lenta e leve de um lado. Mais fria, rápida e pesada do outro. Elas até se tocam, mas demoram a se misturar.",
+      "visual": "Close-up from above of swirling eddies where dark water and light brown water touch, marbled patterns along the boundary, sunlight on the surface"
+    },
+    {
+      "narracao": "Depois de alguns quilômetros, a correnteza vence e as duas águas viram uma só. Dali em diante, no Brasil, o rio passa a se chamar Amazonas.",
+      "visual": "A vast light-brown river stretching to the horizon between low walls of dense rainforest, scattered clouds reflected on the water, wide aerial view"
+    },
+    {
+      "narracao": "Em 2010, o Iphan aprovou o tombamento do Encontro das Águas como patrimônio do Brasil.",
+      "visual": "A white tourist riverboat with a covered deck cruising on dark river water next to brown water, rainforest on the far bank, late afternoon light, people too small to see"
+    },
+    {
+      "narracao": "E você: daria um mergulho no Negro ou no Solimões?",
+      "visual": "A river beach with white sand and dark tea-colored water at golden hour, rainforest on the opposite bank, calm and inviting, no people"
+    }
+  ],
+  "fontes": [
+    "https://en.wikipedia.org/wiki/Meeting_of_Waters",
+    "https://portalamazonia.com/amazonia/portal-amazonia-responde-por-que-as-aguas-do-rio-negro-e-do-rio-solimoes-nao-se-misturam/",
+    "https://portalamazonia.com/amazonia-de-a-a-z/encontro-das-aguas-manaus/",
+    "https://www.nationalgeographicbrasil.com/meio-ambiente/2023/11/os-3-fatos-que-voce-nao-sabia-sobre-o-rio-negro",
+    "https://ppbio.inpa.gov.br/sites/default/files/a-vida-escondida-floresta-final-web_0.pdf",
+    "https://earthobservatory.nasa.gov/images/79111/meeting-of-the-waters",
+    "https://museudavida.fiocruz.br/images/Publicacoes_Educacao/PDFs/ExpoRios/ApresentacaoEncontroRios.pdf",
+    "https://www.em.com.br/emfoco/2026/07/23/dois-rios-correm-lado-a-lado-diante-de-manaus-sem-se-misturar-de-imediato-e-a-diferenca-esta-na-temperatura-velocidade-e-densidade/",
+    "https://www.confea.org.br/node/109909"
+  ]
+}

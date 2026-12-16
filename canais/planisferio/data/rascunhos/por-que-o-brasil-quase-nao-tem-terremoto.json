@@ -1,0 +1,109 @@
+{
+  "id": "por-que-o-brasil-quase-nao-tem-terremoto",
+  "idioma": "pt-BR",
+  "nicho": "geografia",
+  "formato": "explicacao",
+  "tipo_gancho": "numero",
+  "titulo": "Por que o Brasil quase não tem terremoto?",
+  "legenda": "Em 2024, um terremoto de magnitude 6,6 atingiu o Acre, e quase ninguém sentiu: ele foi a uns 600 km de profundidade. Entenda por que o Brasil quase não treme.",
+  "hashtags": [
+    "#geografia",
+    "#brasil",
+    "#terremoto",
+    "#acre"
+  ],
+  "capa": {
+    "texto": "Por que o Brasil quase não tem *terremoto*?",
+    "cena": 4
+  },
+  "hipotese": "Gancho de número logo depois do título (o tremor de 6,6 a 600 km de profundidade, na cena 2) num \"Por que\" sobre o Brasil: rende como o \"perdeu 19 metros\" (+0,27)? O título fica na pergunta clássica, então o número vem na 2ª cena, e não no título. Final que fecha o ciclo, sem pergunta ao espectador, para variar os finais. Uns 85 s: mais um dado para o teste de duração.",
+  "cenas": [
+    {
+      "narracao": "Por que o Brasil quase não tem terremoto?",
+      "visual": "A clear glass of water standing on a wooden table near a sunny window in a quiet Brazilian home, the water surface perfectly still and calm, soft morning light, shallow depth of field"
+    },
+    {
+      "narracao": "Tem, só que quase ninguém sente. Em 2024, um de magnitude 6,6 atingiu a região de Tarauacá, no Acre.",
+      "mapa": {
+        "destacar": [
+          "BRA",
+          "BR-AC"
+        ],
+        "rotulos": [],
+        "pontos": [
+          {
+            "lonlat": [
+              -70.766,
+              -8.161
+            ],
+            "texto": "Tarauacá"
+          }
+        ],
+        "regiao": [
+          -76,
+          -20,
+          -44,
+          4
+        ]
+      }
+    },
+    {
+      "narracao": "E não causou estrago nenhum, porque aconteceu a uns 600 quilômetros de profundidade.",
+      "visual": "A small riverside town in the Brazilian Amazon, colorful painted wooden houses on stilts along a calm muddy river, small aluminum motorboats moored at wooden docks, green forest behind, late afternoon light, wide shot, no people"
+    },
+    {
+      "narracao": "A casca da Terra é um quebra-cabeça de placas que se movem. Os terremotos fortes acontecem nas bordas, onde uma empurra a outra.",
+      "visual": "Aerial view of a long straight fault line cutting across a dry grassy plain, the ground offset along a narrow ridge that runs to the horizon, early morning low sun with long shadows"
+    },
+    {
+      "narracao": "O Brasil fica no meio da placa Sul-Americana, longe das bordas. Uma delas passa no Pacífico, na frente do Chile e do Peru.",
+      "mapa": {
+        "destacar": [
+          "BRA",
+          "PER",
+          "CHL"
+        ],
+        "regiao": [
+          -84,
+          -56,
+          -32,
+          8
+        ]
+      }
+    },
+    {
+      "narracao": "Ali, a placa de Nazca, um pedaço do fundo do Pacífico, mergulha por baixo do continente. Por isso o Chile treme tanto.",
+      "visual": "Snow-capped Andes mountains rising steeply behind the rocky Pacific coast of northern Chile, waves breaking on the shore, clear blue sky, wide shot"
+    },
+    {
+      "narracao": "Em 1960, ele teve o maior terremoto já medido no mundo: 9,5. Soltou mais de 20 mil vezes a energia do tremor do Acre.",
+      "visual": "Close-up of a drum seismograph needle drawing large violent zigzag waves across blank white paper, the needle blurred by fast motion, dramatic side light, dark background"
+    },
+    {
+      "narracao": "E a placa que mergulha segue descendo para o leste. Debaixo do Acre, ela já está a uns 600 quilômetros de profundidade. É dela que vêm os maiores tremores do Brasil.",
+      "visual": "Endless Amazon rainforest canopy at sunrise seen from high above in the far west of Brazil, low mist between the trees, calm golden light, wide aerial shot"
+    },
+    {
+      "narracao": "No resto do país, os tremores vêm de rachaduras antigas na rocha, que às vezes cedem com o aperto da placa. Quase todos são fracos.",
+      "visual": "A long ancient crack running through a weathered granite rock outcrop in the dry Brazilian sertão, grey thorny caatinga shrubs around it, low warm sunlight"
+    },
+    {
+      "narracao": "Então o Brasil treme, sim. Só que de leve, ou fundo demais pra gente sentir.",
+      "visual": "A Brazilian city skyline at dusk, apartment buildings with lights turning on, still palm trees in the foreground, calm purple and orange sky"
+    }
+  ],
+  "fontes": [
+    "https://www.nationalgeographicbrasil.com/meio-ambiente/2023/09/por-que-no-brasil-nao-tem-grandes-terremotos",
+    "https://www.correiobraziliense.com.br/cbradar/brasil-registra-tremores-terra-esta-longe-encontro-placas/",
+    "https://revistapesquisa.fapesp.br/os-profundos-tremores-do-acre/",
+    "https://canaltech.com.br/meio-ambiente/terremoto-de-magnitude-65-atingiu-o-acre-na-noite-desta-terca-feira-7-218439/",
+    "https://canaltech.com.br/meio-ambiente/por-que-ninguem-sentiu-o-terremoto-de-66-graus-no-brasil-276873/",
+    "https://agenciabrasil.ebc.com.br/en/geral/noticia/2024-01/northern-region-records-largest-earthquake-brazilian-history",
+    "https://www.jornalopcao.com.br/brasil/maior-terremoto-da-historia-do-brasil-atinge-regiao-norte-570947/",
+    "https://jornalopcao.com.br/ultimas-noticias/cientistas-pesquisam-a-causa-de-terremotos-profundos-na-amazonia-636560/",
+    "https://www.usgs.gov/media/images/10-largest-earthquakes-ever-recorded",
+    "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+    "https://seismo.berkeley.edu/blog/2015/05/22/today-in-earthquake-history-chile-1960.html",
+    "https://en.wikipedia.org/wiki/Tarauac%C3%A1"
+  ]
+}
