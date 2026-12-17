@@ -3,8 +3,8 @@
 
 [canal]
 nome = "Lab do Faísca"           # nome do canal nas redes (escolhido pelo dono em 2026-12-16)
-idioma = "a-definir"             # pt-BR | en-US | es-MX (a pesquisa recomenda um)
-nicho = "a-definir"              # id de um nicho de nichos.toml
+idioma = "pt-BR"                 # pt-BR | en-US | es-MX (o dono escolheu em 2026-12-17: o canal já existe em português)
+nicho = "ciencia"                # id de um nicho de nichos.toml; o canal explica como as coisas funcionam no dia a dia
 plataformas = ["youtube", "tiktok", "instagram"]
 videos_por_dia = 2
 # Duração alvo em segundos. O TikTok só paga (Creator Rewards) vídeos com 60 s ou mais;
@@ -30,7 +30,8 @@ conta_cloudflare = "32c82af1f6c23ab49211396e31b43e6a"  # Account ID da Cloudflar
 modelo_fal = "fal-ai/flux/schnell"
 modelo_openai = "gpt-image-1"
 # Estilo das imagens de todos os vídeos do canal: ajuste ao nicho depois da pesquisa.
-estilo_visual = "documentary photography, natural colors, soft cinematic light, highly detailed, sharp focus"
+# Desde 2026-12-17: imagens em tela cheia no estilo desenho, com o mascote Faísca por cima (escolha do dono).
+estilo_visual = "flat 2D cartoon illustration, clean bold outlines, bright saturated colors, simple shapes, soft cel shading, friendly educational explainer style"
 
 [video]
 largura = 1080

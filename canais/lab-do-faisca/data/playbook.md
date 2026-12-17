@@ -12,12 +12,14 @@ aprendizado (skill `canal-desempenho`).
   Windsor, o YouTube deste canal é a conta 116874
 - **Publicação:** pelo Buffer, numa conta grátis só deste canal, criada com outro e-mail e separada da
   do Planisfério. A chave fica no ambiente Projeto psi (veja "Histórico de decisões")
-- **Identidade visual:** nos 26 vídeos, desenho em estilo infográfico com o mascote Faísca (cientista de
-  jaleco) no canto de baixo. Foto de perfil e banner na pasta `marca/` deste canal, a trazer
-- **Idioma:** a confirmar com o dono. Os 26 vídeos são em português do Brasil, e 97% das
-  visualizações vêm do Brasil
-- **Nicho:** a confirmar com o dono. Os 26 vídeos explicam como as coisas funcionam: carro, casa,
-  máquinas, corpo
+- **Identidade visual:** desde 2026-12-17, imagens em tela cheia no estilo desenho, com o mascote Faísca
+  (cientista de jaleco) por cima, à esquerda, acima das legendas. A imagem dele, em PNG com fundo
+  transparente, vai em `marca/faisca.png` (falta o dono mandar). Nos 26 vídeos anteriores: desenho em
+  estilo infográfico, com o Faísca no canto de baixo. Foto de perfil e banner na pasta `marca/`, a trazer
+- **Idioma:** português do Brasil (97% das visualizações dos 26 vídeos vêm do Brasil)
+- **Nicho:** como as coisas funcionam no dia a dia: carro, casa, máquinas, corpo. Melhor ainda quando há
+  dinheiro ou segurança em jogo (veja "Fórmulas que funcionam"). No programa, `ciencia`, o nicho de
+  `nichos.toml` mais perto
 - **Público:** a definir (quem é e o que quer sentir ao ver o vídeo)
 - **Voz do canal:** a definir (tom do narrador e voz da ElevenLabs)
 
@@ -103,5 +105,7 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
 | 2026-12-16 | Quatro preferências do Planisfério valem aqui: título em pergunta, capa com o título, narração gravada pelo dono e YouTube público no horário | escolha do dono, ao criar o canal (veja "Preferências do dono") |
 | 2026-12-16 | Publicação por uma conta grátis do Buffer só deste canal, criada com outro e-mail. As chaves do canal ficam no ambiente Projeto psi, não no nicho-dark | escolha do dono: sem custo, e as contas dos dois canais nunca se misturam. O nicho-dark guarda a chave do Buffer do Planisfério |
 | 2026-12-16 | `[publicacao.buffer_canais]` com "a-definir" nas três redes: o `publicar` recusa até as contas deste canal estarem ligadas no Buffer dele e os ids gravados (`python -m studio canais` mostra os ids) | segurança enquanto as contas não existem: com os ids vazios, uma conversa aberta por engano no nicho-dark publicaria nas contas do Planisfério |
+| 2026-12-17 | Seguir o canal que já existe (@labdofaisca), em português do Brasil, no nicho "como as coisas funcionam" (`ciencia` no programa), em vez de começar outro do zero | escolha do dono, depois da análise dos 26 vídeos: ele já tem público e está perto dos melhores nichos da pesquisa em português (curiosidades em 1º e ciência em 3º) |
+| 2026-12-17 | Visual: imagens em tela cheia no estilo desenho, com o Faísca por cima, à esquerda e acima das legendas | escolha do dono. Nos 26 vídeos, quase metade das visualizações passava direto no começo, com a tela cheia de texto pequeno, e o Faísca ficava no canto coberto pelos botões das redes |
 | 2026-12-17 | `windsor_conta_youtube = "116874"` no `config.toml` | o Windsor.ai tem duas contas do YouTube (esta e a do Planisfério); sem o id, as métricas podem vir da conta errada |
 | 2026-12-16 | A pasta do Planisfério sai deste repositório; o Planisfério continua no Nicho-dark-Planisferio. Os testes passam a usar um canal de exemplo em `tests/canais/` (cópia da configuração dele, sem os ids das contas), e o manual (CLAUDE.md, README e a skill de pesquisa) passa a falar do Lab do Faísca e do ambiente Projeto psi | escolha do dono: nada do Planisfério é mexido ou publicado daqui por engano |
