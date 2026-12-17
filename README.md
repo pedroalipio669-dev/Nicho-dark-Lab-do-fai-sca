@@ -144,7 +144,8 @@ depois, numa conversa normal, porque os vídeos ficam no disco.
 
 ## Vários canais
 
-Cada canal tem a própria pasta em `canais/` (o primeiro é `canais/planisferio/`), com o `config.toml`,
+Cada canal tem a própria pasta em `canais/` (neste repositório, `canais/lab-do-faisca/`; o Planisfério,
+o primeiro canal, tem um repositório só dele), com o `config.toml`,
 os dados (playbook, pautas, roteiros, vídeos e métricas) e a marca. O programa, os nichos e as chaves
 são de todos. Use **uma conversa para cada canal**: o Claude escolhe o canal da conversa no começo
 (`python -m studio usar <canal>`) e só mexe nele.
@@ -208,7 +209,7 @@ canal-dark/
 ├── .claude/skills/        canal-pesquisa, canal-roteiro, canal-producao, canal-desempenho
 │                          e 7 skills de referência sobre vídeos curtos (viral-*)
 ├── canais/
-│   └── planisferio/       um canal (cada canal tem a sua pasta)
+│   └── lab-do-faisca/     um canal (cada canal tem a sua pasta)
 │       ├── config.toml    canal, voz, imagens, vídeo, publicação, métricas e pesquisa
 │       ├── marca/         foto de perfil e banner
 │       └── data/

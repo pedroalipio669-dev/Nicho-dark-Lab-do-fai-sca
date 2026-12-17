@@ -1,5 +1,5 @@
-# Configuração do canal dark. Edite os valores marcados com "a-definir"
-# depois da primeira pesquisa de nichos.
+# Canal de exemplo dos testes: cópia da configuração do Planisfério (pt-BR, geografia), que tem o seu
+# próprio repositório (Nicho-dark-Planisferio). Os ids das contas foram tirados; os testes não usam rede.
 
 [canal]
 nome = "Planisfério"             # @planisferio nas três redes (escolhido pelo dono em 2026-12-04)
@@ -57,19 +57,19 @@ categoria_youtube = "27"         # categoria dos vídeos no YouTube: 27 = Educa�
 # dono em 2026-12-16; de 2026-12-06 a 2026-12-16 subia privado meia hora antes). Só pelo Buffer.
 youtube_privacidade = "publico"  # publico | privado | nao-listado
 youtube_antecedencia_min = 0     # minutos antes do horário das outras redes (0 = junto)
-buffer_organizacao = "6b1369b259200caf1cf8ec3f"  # vazio = a única organização da conta do Buffer
+buffer_organizacao = ""          # vazio = a única organização da conta do Buffer
 perfil = ""                      # só no Upload-Post: nome do perfil criado lá
 
 # Canais do Buffer deste canal (python -m studio canais mostra os ids). Fixos desde 2026-12-05, para os
 # vídeos do Planisfério nunca irem para a conta de outro canal do projeto ligada no mesmo Buffer.
 [publicacao.buffer_canais]
-youtube = "6b136a2a8541f09ecb4e29e1"
-tiktok = "6b136c3d8541f09ecb4e38f7"
-instagram = "6b136c248541f09ecb4e383c"
+youtube = ""
+tiktok = ""
+instagram = ""
 
 [metricas]
 min_horas = 48                   # compara os vídeos pela primeira leitura depois de 48 h no ar
-windsor_conta_youtube = "161025"   # conta do YouTube do Planisfério no Windsor.ai (conectada pelo dono em 2026-12-06)
+windsor_conta_youtube = ""       # id da conta do canal no Windsor.ai (vazio = única conta conectada)
 retencao_pelo_upload_post = true # só com servico = "upload-post": retenção do YouTube pelo Upload-Post
 
 [pesquisa]

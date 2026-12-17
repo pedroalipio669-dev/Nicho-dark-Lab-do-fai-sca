@@ -34,7 +34,8 @@ Fale com o dono em português do Brasil, em frases curtas e sem jargão.
 
 ## Vários canais
 
-Cada canal tem a própria pasta, `canais/<canal>/` (hoje: `planisferio`, o Planisfério). O programa, os
+Cada canal tem a própria pasta, `canais/<canal>/` (hoje: `lab-do-faisca`, o Lab do Faísca; o Planisfério
+tem um repositório só dele, o Nicho-dark-Planisferio). O programa, os
 nichos, as fontes, os mapas e as chaves são de todos; o resto é de cada canal.
 
 - **Um canal por conversa.** No começo de cada conversa, rode `python -m studio usar`: ele lista os
@@ -43,7 +44,7 @@ nichos, as fontes, os mapas e as chaves são de todos; o resto é de cada canal.
   comandos do `studio` trabalham só nesse canal.
 - Nas skills e abaixo, `<canal>` é o canal desta conversa.
 - Tarefa agendada (ex.: rotina diária automática) leva o canal no texto: "rode a rotina diária do
-  canal planisferio".
+  canal lab-do-faisca".
 - **Nada passa de um canal para outro:** playbook, pautas, roteiros, aprovações e contas são de cada
   canal. O `validar` e o `produzir` recusam roteiro de outro canal.
 
@@ -94,7 +95,7 @@ rotina, e logo depois de aprovar, publicar ou reprovar um vídeo, envie para o `
 ```
 git add -- canais/<canal>/data canais/<canal>/config.toml
 git diff --cached --name-only        # confira: só a pasta data/ e o config.toml deste canal
-git commit -m "Planisfério, rotina diária 2026-12-05: 2 vídeos para aprovação, métricas de 6 vídeos"
+git commit -m "Lab do Faísca, rotina diária 2026-12-05: 2 vídeos para aprovação, métricas de 6 vídeos"
 git push origin main
 ```
 
@@ -117,7 +118,8 @@ Quando o dono pedir um canal novo (de preferência numa conversa só para ele):
 3. Enquanto `idioma` ou `nicho` estiverem como `"a-definir"` no `config.toml` do canal, não escreva
    roteiros (o `produzir` recusa): rode a `canal-pesquisa` para recomendar idioma e nicho e espere o
    dono decidir. Combine com ele também o nome, a voz e quantos vídeos por dia.
-4. **Publicação.** O plano grátis do Buffer liga só 3 contas, e o Planisfério já usa as 3. Para o canal
+4. **Publicação.** O plano grátis do Buffer liga só 3 contas: as do Lab do Faísca ficam numa conta do
+   Buffer só dele, separada da do Planisfério (decisão do dono em 2026-12-16). Para o canal
    novo, o dono escolhe: assinar um plano pago do Buffer (as contas de todos os canais no mesmo Buffer)
    ou criar outra conta grátis do Buffer. No mesmo Buffer, preencha `[publicacao.buffer_canais]` de cada
    canal com os ids que `python -m studio canais` mostra; sem eles, o `publicar` recusa. Outra conta do
@@ -142,9 +144,10 @@ pedir o valor no chat.
 | `BUFFER_API_KEY` | publicação e métricas das três redes (plano grátis do Buffer) | `api.buffer.com` e `uploads.buffer.com` (um formulário para cada, a mesma chave), `Authorization: Bearer` |
 | `UPLOAD_POST_API_KEY` | só se `[publicacao].servico` for `"upload-post"` | `api.upload-post.com`, `Authorization` com prefixo `Apikey` |
 
-Na nuvem, as sessões deste projeto rodam no ambiente **nicho-dark** (criado em 2026-12-05): as chaves
-ficam salvas nele, e a rede dele só libera os endereços que o projeto usa. Se uma sessão estiver no
-ambiente Default, avise o dono para abrir a conversa no nicho-dark. A chave do YouTube o dono salva à
+Na nuvem, as sessões deste repositório rodam no ambiente **Projeto psi** (escolhido pelo dono em
+2026-12-16): as chaves do Lab do Faísca ficam salvas nele. O ambiente nicho-dark é do Planisfério e guarda
+a chave do Buffer dele: se uma sessão deste repositório estiver no nicho-dark, no Default ou em outro
+ambiente, avise o dono para abrir a conversa no Projeto psi. A chave do YouTube o dono salva à
 mão: menu do ambiente no topo da conversa → Editar → Network secrets (ou API credentials) → novo
 segredo com o endereço e o cabeçalho da tabela. Depois de salvar a chave do Buffer,
 `python -m studio canais` confere se as três redes estão ligadas.

@@ -38,8 +38,8 @@ formatos mais virais do nicho do canal** para as pautas da semana (pedido do don
    mkdir -p ~/.config/last30days && chmod 700 ~/.config/last30days
    [ -s ~/.config/last30days/.env ] || printf 'SETUP_COMPLETE=true\nBROWSER_CONSENT=false\nFROM_BROWSER=off\n' > ~/.config/last30days/.env
    ```
-2. TikTok e Instagram vêm pela ScrapeCreators. A chave está guardada no ambiente nicho-dark desde
-   2026-12-08 (endereço `api.scrapecreators.com`, cabeçalho `x-api-key`) e nunca vai para arquivo:
+2. TikTok e Instagram vêm pela ScrapeCreators. A chave fica guardada no ambiente do canal, o Projeto psi
+   (endereço `api.scrapecreators.com`, cabeçalho `x-api-key`), e nunca vai para arquivo:
    cada comando da skill leva `SCRAPECREATORS_API_KEY=via-ambiente`, que o ambiente troca pela chave
    de verdade (localmente, ela vem do `.env` do projeto). Acrescente ao arquivo acima
    `INCLUDE_SOURCES=tiktok,instagram,youtube_comments,tiktok_comments,instagram_comments`.

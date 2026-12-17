@@ -14,7 +14,8 @@ import tomllib
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-CANAIS = RAIZ / "canais"
+# CANAL_CANAIS aponta para outra pasta de canais (os testes usam um canal de exemplo em tests/canais)
+CANAIS = Path(os.environ.get("CANAL_CANAIS", RAIZ / "canais"))
 MODELO_CANAL = RAIZ / "exemplos" / "canal-novo"
 # canal escolhido nesta cópia do projeto; fica fora do git, então cada conversa escolhe o seu
 ARQ_CANAL = RAIZ / ".canal"
