@@ -211,7 +211,7 @@ canal-dark/
 ├── canais/
 │   └── lab-do-faisca/     um canal (cada canal tem a sua pasta)
 │       ├── config.toml    canal, voz, imagens, vídeo, publicação, métricas e pesquisa
-│       ├── marca/         foto de perfil e banner
+│       ├── marca/         foto de perfil, banner e mascote (se o canal tiver)
 │       └── data/
 │           ├── playbook.md    o que funciona, o que evitar, decisões
 │           ├── pautas.md      temas da semana

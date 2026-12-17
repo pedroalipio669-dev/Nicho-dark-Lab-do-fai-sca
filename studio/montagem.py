@@ -6,6 +6,8 @@ import random
 import subprocess
 from pathlib import Path
 
+from PIL import Image
+
 from .config import ASSETS
 from .util import ErroAPI
 
@@ -78,6 +80,50 @@ def quadro(video: Path, destino: Path, segundo: float = 1.0) -> Path:
     return destino
 
 
+def mascote_posicionado(imagens: list[Path], cfg_video: dict, pasta: Path) -> list[tuple[Path, int, int]]:
+    """Cada pose do mascote na altura certa, com a posição do canto de cima à esquerda no vídeo.
+
+    O mascote fica de pé logo acima da faixa das legendas (cabem duas linhas embaixo dele), do lado
+    escolhido: longe dos botões das redes, que ficam à direita, da metade da tela para baixo, e do título e
+    do nome do canal, que ficam no rodapé.
+    """
+    m = cfg_video.get("mascote") or {}
+    lado = m.get("lado", "esquerda")
+    if lado not in ("esquerda", "direita"):
+        raise ErroAPI(f"[video.mascote] lado = \"{lado}\" no config.toml: use \"esquerda\" ou \"direita\".")
+    w, h = cfg_video["largura"], cfg_video["altura"]
+    alto = max(round(h * float(m.get("altura", 0.24))), 2)
+    if m.get("base") is not None:  # fração da altura do vídeo onde ficam os pés
+        base = round(h * float(m["base"]))
+    else:
+        base = h - cfg_video.get("margem_inferior_legenda", 600) - round(2.6 * cfg_video.get("tamanho_legenda", 88))
+    margem = round(w * 0.03)
+    saida = []
+    for i, arq in enumerate(imagens):
+        with Image.open(arq) as img:
+            pose = img.convert("RGBA")
+        largura = max(round(pose.width * alto / pose.height), 2)
+        pose = pose.resize((largura, alto), Image.LANCZOS)
+        destino = pasta / f"mascote_{i}.png"
+        pose.save(destino)
+        x = w - margem - largura if lado == "direita" else margem
+        saida.append((destino, x, base - alto))
+    return saida
+
+
+def avisos_do_mascote(imagens: list[Path]) -> list[str]:
+    """Avisa quando uma pose não tem fundo transparente: o mascote apareceria dentro de um retângulo."""
+    avisos = []
+    for arq in imagens:
+        with Image.open(arq) as img:
+            rgba = img.convert("RGBA")
+        w, h = rgba.size
+        if min(rgba.getpixel(p)[3] for p in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1))) == 255:
+            avisos.append(f"A imagem do mascote {Path(arq).name} não tem fundo transparente: ele aparece dentro de "
+                          "um retângulo. Peça ao dono a versão em PNG com fundo transparente.")
+    return avisos
+
+
 def juntar(clipes: list[Path], destino: Path) -> None:
     lista = destino.with_suffix(".txt")
     lista.write_text("".join(f"file '{c.resolve()}'\n" for c in clipes), encoding="utf-8")
@@ -105,10 +151,14 @@ def mixar_audio(narracao: Path, musica: Path | None, destino: Path, cfg_video: d
 
 def montar(pasta: Path, midias: list[Path], tipos: list[str], tempos: list[tuple[float, float]],
            narracao: Path, musica: Path | None, legendas: Path, cfg_video: dict, destino: Path,
-           semente: str = "", gancho: tuple[Path, float] | None = None) -> Path:
+           semente: str = "", gancho: tuple[Path, float] | None = None,
+           mascote: list[Path] | None = None) -> Path:
     """Junta as cenas, a narração, a música e as legendas em `destino`.
 
     `gancho`: (imagem PNG transparente, fim em segundos), posta por cima do vídeo desde o primeiro quadro.
+    `mascote`: as poses do mascote do canal (PNG transparentes), por cima das cenas e por baixo das legendas,
+    uma pose por cena, em rodízio. Ele entra quando o gancho sai (ou no primeiro quadro) e some no cartão da
+    capa, que vira a capa no TikTok e no Instagram.
     """
     tmp = pasta / "tmp"
     tmp.mkdir(exist_ok=True)
@@ -129,13 +179,33 @@ def montar(pasta: Path, midias: list[Path], tipos: list[str], tempos: list[tuple
     mixar_audio(narracao, musica, tmp / "audio.m4a", cfg_video, total)
     fontes = os.path.relpath(ASSETS / "fontes", pasta).replace("\\", "/")
     legenda = f"ass={legendas.name}:fontsdir={fontes}"
+    entradas = ["-i", "tmp/visual.mp4", "-i", "tmp/audio.m4a"]
+    camadas, atual, n, inicio_mascote = [], "[0:v]", 2, 0.0
     if gancho:
         imagem, fim = gancho
-        entradas = ["-i", "tmp/visual.mp4", "-i", "tmp/audio.m4a", "-loop", "1", "-framerate", cfg_video["fps"],
-                    "-t", f"{fim:.3f}", "-i", os.path.relpath(imagem, pasta)]
-        filtro = ["-filter_complex", f"[0:v][2:v]overlay=0:0:eof_action=pass,{legenda}[v]", "-map", "[v]"]
+        entradas += ["-loop", "1", "-framerate", cfg_video["fps"], "-t", f"{fim:.3f}", "-i",
+                     os.path.relpath(imagem, pasta)]
+        camadas.append(f"{atual}[{n}:v]overlay=0:0:eof_action=pass[gancho]")
+        atual, n, inicio_mascote = "[gancho]", n + 1, fim
+    if mascote:
+        cenas = [(max(ini, inicio_mascote), fim) for (ini, fim), tipo in zip(tempos, tipos) if tipo != "capa"]
+        poses = mascote_posicionado(mascote, cfg_video, tmp)
+        # sobe e desce de leve (0,6% da altura, a cada 2,4 s), para não parecer colado na imagem
+        balanca = (cfg_video.get("mascote") or {}).get("balanco", True)
+        amplitude = max(round(cfg_video["altura"] * 0.006), 1)
+        for j, (arq, x, y) in enumerate(poses):
+            janelas = [(a, b) for k, (a, b) in enumerate(cenas) if k % len(poses) == j and b > a]
+            if not janelas:
+                continue
+            quando = "+".join(f"gte(t,{a:.3f})*lt(t,{b:.3f})" for a, b in janelas)
+            altura_y = f"{y}+{amplitude}*sin(2*PI*t/2.4)" if balanca else f"{y}"
+            entradas += ["-loop", "1", "-framerate", cfg_video["fps"], "-t", f"{total:.3f}", "-i",
+                         os.path.relpath(arq, pasta)]
+            camadas.append(f"{atual}[{n}:v]overlay=x={x}:y='{altura_y}':enable='{quando}':eof_action=pass[mascote{j}]")
+            atual, n = f"[mascote{j}]", n + 1
+    if camadas:  # as legendas vão por cima de tudo
+        filtro = ["-filter_complex", ";".join(camadas + [f"{atual}{legenda}[v]"]), "-map", "[v]"]
     else:
-        entradas = ["-i", "tmp/visual.mp4", "-i", "tmp/audio.m4a"]
         filtro = ["-vf", legenda, "-map", "0:v"]
     rodar(["ffmpeg", "-y", "-loglevel", "error", *entradas, *filtro, "-map", "1:a",
            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-profile:v", "high", "-pix_fmt", "yuv420p",

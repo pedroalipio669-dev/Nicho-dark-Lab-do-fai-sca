@@ -47,6 +47,15 @@ sobra_final_seg = 0.8            # silêncio no fim para o vídeo não cortar a 
 capa_seg = 0.6                   # cartão com o título no fim do vídeo; vira a capa no TikTok e no Instagram (0 = sem)
 gancho_na_tela = false           # true: a pergunta (o texto da capa) escrita na tela durante a cena 1, no lugar da legenda
 
+# Mascote do canal por cima das cenas (opcional): PNG com fundo transparente na pasta marca/ do canal. Com
+# mais de uma imagem, ele muda de pose a cada cena. Fica de pé acima das legendas, do lado escolhido, longe
+# dos botões e do título das redes; entra quando o gancho sai e some no cartão da capa.
+# [video.mascote]
+# imagens = ["marca/mascote.png"]
+# altura = 0.24                  # fração da altura do vídeo
+# lado = "esquerda"              # esquerda | direita (à direita, fica mais perto dos botões das redes)
+# balanco = true                 # sobe e desce de leve, para não parecer colado na imagem
+
 [publicacao]
 servico = "buffer"               # buffer (plano grátis, 3 canais) | upload-post (pago)
 fuso = "America/Sao_Paulo"

@@ -69,6 +69,18 @@ def _resolver(caminho: str, base: Path) -> Path:
     raise ErroAPI(f"Arquivo não encontrado: {caminho}")
 
 
+def mascote_do_canal(cfg: dict, base: Path) -> list[Path]:
+    """As poses do mascote do canal (`[video.mascote]` no config.toml), ou [] se o canal não tem mascote."""
+    poses = []
+    for arq in (cfg["video"].get("mascote") or {}).get("imagens") or []:
+        try:
+            poses.append(_resolver(arq, base))
+        except ErroAPI:
+            raise ErroAPI(f"O mascote do canal ([video.mascote] no config.toml) não foi encontrado: {arq}, na "
+                          f"pasta canais/{CANAL}/. Peça ao dono a imagem em PNG com fundo transparente.") from None
+    return poses
+
+
 def escrever_revisao(roteiro: dict, pasta: Path, duracao: float, avisos: list[str],
                      texto_capa: str | None = None, texto_gancho: str | None = None) -> Path:
     linhas = [
@@ -114,9 +126,11 @@ def produzir(caminho: str | Path, cfg: dict, *, audio: str | None = None, tempos
     if atual and atual.get("status") in ("agendado", "publicado"):
         raise ErroAPI(f"O vídeo '{atual['id']}' já está {atual['status']}. Para trocar um vídeo agendado, rode "
                       f"python -m studio cancelar {atual['id']} antes; para um vídeo novo, use outro id.")
+    poses_mascote = mascote_do_canal(cfg, caminho.parent)  # sem a imagem do mascote, para antes de gastar
     erros, avisos = rot.validar(roteiro, cfg, historico(roteiro.get("id")))
     if erros and not forcar:
         raise ErroValidacao("O roteiro não passou na validação:\n- " + "\n- ".join(erros))
+    avisos = avisos + montagem.avisos_do_mascote(poses_mascote)
     if not audio and cfg["voz"].get("plano") == "gratis":
         raise ErroAPI("A chave da ElevenLabs do ambiente é de uma conta grátis: a narração dela não tem uso "
                       "comercial e não pode ir ao ar. Peça ao dono o MP3 da narração (gerado na conta paga dele) "
@@ -214,7 +228,8 @@ def produzir(caminho: str | Path, cfg: dict, *, audio: str | None = None, tempos
     trilha = None if sem_musica else (Path(musica).resolve() if musica else escolher_musica(vid))
     final = montagem.montar(pasta, midias, tipos, tempos_cenas, narr, trilha, ass, cfg["video"],
                             pasta / "final.mp4", semente=vid,
-                            gancho=(arq_gancho, fim_gancho) if arq_gancho else None)
+                            gancho=(arq_gancho, fim_gancho) if arq_gancho else None,
+                            mascote=poses_mascote or None)
     duracao = montagem.duracao(final)
     # o meio do cartão: o quadro que o TikTok e o Instagram vão usar como capa
     capa_ms = round((duracao - capa_seg / 2) * 1000) if arq_capa else None
@@ -240,6 +255,7 @@ def produzir(caminho: str | Path, cfg: dict, *, audio: str | None = None, tempos
         "musica": trilha.name if trilha else None,
         "capa_ms": capa_ms,
         "gancho_na_tela": bool(arq_gancho),
+        "mascote": bool(poses_mascote),
         "avisos": avisos,
     })
     salvar(reg)

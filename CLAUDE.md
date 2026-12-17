@@ -61,7 +61,7 @@ nichos, as fontes, os mapas e as chaves são de todos; o resto é de cada canal.
 | `canais/<canal>/data/metricas.csv` | leituras de métricas por vídeo e rede |
 | `canais/<canal>/data/pesquisa/<data>/relatorio.md` | resultado de cada pesquisa de nichos |
 | `canais/<canal>/data/aprendizados/<data>.md` | relatório do que funciona, por característica |
-| `canais/<canal>/marca/` | foto de perfil e banner do canal |
+| `canais/<canal>/marca/` | foto de perfil e banner do canal e, se ele tiver, o mascote que aparece nos vídeos (`[video.mascote]` no config) |
 | `canais/<canal>/musica/` | opcional: músicas só deste canal (sem ela, valem as de `assets/musica`) |
 | `producao/<canal>/<id>/` | `final.mp4`, `capa.png`, `revisao.md` e arquivos intermediários (fora do git) |
 | `nichos.toml` | nichos que a pesquisa compara, com buscas em pt, en e es |

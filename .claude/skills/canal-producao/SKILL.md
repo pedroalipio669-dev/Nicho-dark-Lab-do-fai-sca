@@ -40,6 +40,8 @@ Com chave de conta paga no ambiente (`plano = "pago"`), `produzir` sem `--audio`
      ver se as imagens combinam com a narração e não têm texto, rostos ou mãos deformados, e se os
      mapas mostram o lugar certo, com os nomes legíveis.
    - a capa (`producao/<canal>/<id>/capa.png`): texto inteiro, legível, com o destaque nas palavras certas.
+   - se o canal tem mascote (`[video.mascote]` no config), que ele não cobre o assunto da imagem nem a
+     legenda; se cobrir, peça no `visual` da cena o assunto bem no centro ou diminua a `altura` dele.
    Para refazer uma imagem, mude o `visual` daquela cena no rascunho e rode `produzir` de novo: só ela
    é gerada outra vez. Para corrigir um mapa, mude o `mapa` da cena (confira com
    `python -m studio mapa <rascunho> --cena N`) e produza de novo.
