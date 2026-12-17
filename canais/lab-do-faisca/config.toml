@@ -31,7 +31,9 @@ modelo_fal = "fal-ai/flux/schnell"
 modelo_openai = "gpt-image-1"
 # Estilo das imagens de todos os vídeos do canal: ajuste ao nicho depois da pesquisa.
 # Desde 2026-12-17: imagens em tela cheia no estilo desenho, com o mascote Faísca por cima (escolha do dono).
-estilo_visual = "flat 2D cartoon illustration, clean bold outlines, bright saturated colors, simple shapes, soft cel shading, friendly educational explainer style"
+# O fim ("full-bleed... no black bars") evita as faixas pretas em cima e embaixo que o Flux desenha às vezes
+# nesse estilo (visto em 2026-12-17).
+estilo_visual = "flat 2D cartoon illustration, clean bold outlines, bright saturated colors, simple shapes, soft cel shading, friendly educational explainer style, full-bleed illustration filling the entire square frame edge to edge, no borders, no black bars"
 
 [video]
 largura = 1080
