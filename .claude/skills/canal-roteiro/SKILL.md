@@ -41,6 +41,11 @@ O estilo do canal (`[imagens].estilo_visual`) e a regra "sem texto" são acresce
 Não peça rostos de pessoas reais, marcas, logotipos nem texto na imagem. Em cenas históricas,
 descreva a época ("1900s", "Victorian era") e os objetos, não pessoas famosas.
 
+O gerador de imagens desenha letras e números errados em qualquer objeto que costuma ter texto (placa,
+multa, painel, tela, documento, rótulo, embalagem, mostrador): troque por objetos sem escrita (no
+lugar da multa, a luz de uma viatura; no lugar do painel, o ponteiro sozinho ou moedas saindo do
+escapamento).
+
 No lugar de `visual`, dá para usar `"imagem": "caminho/arquivo.png"` ou `"video": "caminho/clipe.mp4"`
 com material próprio ou licenciado.
 
@@ -90,6 +95,8 @@ Todo vídeo fecha com um cartão de 0,6 s com o título em letras grandes sobre 
 - Em amarelo: as palavras entre `*asteriscos*` em `capa.texto`. Sem marca, o número e a palavra
   seguinte ("4 fusos") ou, sem número, a última palavra. Destaque o que dá curiosidade.
 - Até 55 caracteres: título maior que isso deixa a letra pequena; ponha uma versão curta em `capa.texto`.
+- Com `[video.mascote].pose_capa` no config (no Lab do Faísca, apontando), o mascote aparece na capa no
+  mesmo lugar do vídeo e o título sobe para o espaço acima dele: quanto mais curto, maior a letra.
 
 **Gancho na tela** (com `[video].gancho_na_tela = true` no config do canal): o mesmo texto da capa aparece
 escrito, inteiro, durante toda a cena 1, desde o primeiro quadro, no lugar da legenda. Quem vê sem som
@@ -98,6 +105,26 @@ mais curta), com o destaque na palavra que dá curiosidade. O texto ocupa mais o
 da tela. Se a cena 1 for um mapa, os nomes do mapa desviam do texto e podem sumir nessa cena: use um mapa que
 se entende sem nomes, ou uma imagem, e olhe a `abertura.png` que o comando `mapa` salva para ver se o lugar
 destacado não ficou escondido atrás da pergunta.
+
+## Mascote e balão de fala
+
+Nos canais com mascote (`[video.mascote]` no config) e legenda em balão (`[video].legenda_estilo = "balao"`),
+como o Lab do Faísca, o mascote fica embaixo, num canto, e a narração aparece num balão que sai dele,
+uma frase (ou meia frase) por vez.
+
+- `pose` (opcional, em cada cena): a pose do mascote, ou uma lista de poses que dividem a cena em partes
+  iguais (`["surpreso", "joinha"]`). Os nomes são os dos arquivos de `[video.mascote].imagens`; no Lab
+  do Faísca: apontando, explicando, surpreso, joinha, pensando, acenando, nervoso, olhala. Sem `pose`,
+  o `studio` escolhe: apontando no gancho, pensando na cena que termina em pergunta, surpreso na
+  resposta, explicando e apontando no meio, acenando no fim. Escolha pelo que a fala sente: susto,
+  surpreso; dúvida, pensando; dica certa, joinha; "olha isso", olhala; perigo ou erro, nervoso.
+- `destaques` (opcional, em cada cena): palavras da narração daquela cena que ganham cor no balão. Em
+  lista, na cor padrão do canal (`["gasta mais"]`), ou com a cor de cada uma
+  (`{"gasta mais": "vermelho", "engatado": "verde"}`). Cores em `[video.balao.cores]`: vermelho para o
+  que dá errado, verde para o certo, azul para números e regras, laranja para o assunto, roxo e cinza.
+  Uma ou duas por cena, só no que importa. O `validar` avisa se a palavra não está na narração da cena.
+- O mascote e o balão cobrem o terço de baixo da tela, do lado do mascote: no `visual`, ponha o assunto
+  no meio ou em cima ("subject in the upper half of the frame").
 
 ## Formato do arquivo
 
@@ -116,6 +143,7 @@ Salve em `canais/<canal>/data/rascunhos/<id>.json`. O id usa letras minúsculas,
 | `fontes` | URLs conferidas; obrigatório, exceto com `"ficcao": true` |
 | `hipotese` | o que este vídeo testa, quando for um dos 30% de teste |
 | `capa` | opcional: `{"texto": "Por que o Brasil tem *4 fusos*?", "cena": 2}` (veja "Capa") |
+| `pose`, `destaques` | opcionais, em cada cena, nos canais com mascote e balão (veja "Mascote e balão de fala") |
 
 ## Validar
 

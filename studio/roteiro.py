@@ -52,6 +52,50 @@ def similaridade(a: str, b: str, n: int = 3) -> float:
     return len(A & B) / len(A | B)
 
 
+def validar_poses_e_destaques(cenas: list[dict], cfg_video: dict) -> tuple[list[str], list[str]]:
+    """Confere `pose` (a pose do mascote na cena) e `destaques` (as palavras em cor no balão de fala)."""
+    from . import balao
+    erros, avisos = [], []
+    nomes = [Path(a).stem for a in ((cfg_video.get("mascote") or {}).get("imagens") or [])]
+    em_balao = cfg_video.get("legenda_estilo", "faixa") == "balao"
+    for i, c in enumerate(cenas, 1):
+        pose = c.get("pose")
+        if pose is not None:
+            lista = [pose] if isinstance(pose, str) else pose
+            if not isinstance(lista, list) or not lista or not all(isinstance(p, str) and p for p in lista):
+                erros.append(f'Cena {i}: "pose" deve ser o nome de uma pose do mascote ou uma lista de nomes, '
+                             'ex.: "surpreso" ou ["pensando", "surpreso"].')
+            elif not nomes:
+                avisos.append(f"Cena {i}: o canal não tem mascote ([video.mascote] no config.toml); a pose fica "
+                              "de fora.")
+            elif [p for p in lista if p not in nomes]:
+                erros.append(f"Cena {i}: a pose {', '.join(p for p in lista if p not in nomes)} não existe. "
+                             f"Poses do mascote: {', '.join(nomes)}.")
+        destaques = c.get("destaques")
+        if destaques is None:
+            continue
+        if isinstance(destaques, dict) and all(isinstance(k, str) and isinstance(v, str) for k, v in destaques.items()):
+            itens = list(destaques.items())
+        elif isinstance(destaques, list) and all(isinstance(x, str) for x in destaques):
+            itens = [(x, None) for x in destaques]
+        else:
+            erros.append(f'Cena {i}: "destaques" deve ser uma lista de trechos da narração, ex.: ["banguela"], ou '
+                         'um objeto com a cor de cada um, ex.: {"gasta mais": "vermelho"}.')
+            continue
+        if not em_balao:
+            avisos.append(f"Cena {i}: os destaques só aparecem com legenda_estilo = \"balao\" no config.toml.")
+        narracao_cena = [balao.normal(p) for p in str(c.get("narracao", "")).split()]
+        for trecho, nome in itens:
+            if nome is not None and not balao.cor_valida(nome, cfg_video):
+                erros.append(f'Cena {i}: a cor "{nome}" do destaque "{trecho}" não existe. Cores: '
+                             f"{', '.join(balao.cores(cfg_video))} (ou #RRGGBB).")
+            toks = [balao.normal(p) for p in str(trecho).split() if balao.normal(p)]
+            n = len(toks)
+            if not n or not any(narracao_cena[j:j + n] == toks for j in range(len(narracao_cena) - n + 1)):
+                avisos.append(f'Cena {i}: o destaque "{trecho}" não aparece igual na narração da cena e fica sem cor.')
+    return erros, avisos
+
+
 def validar(roteiro: dict, cfg: dict, historico: list[dict] = ()) -> tuple[list[str], list[str]]:
     """Devolve (erros, avisos). Erros impedem a produção; avisos são recomendações.
 
@@ -85,6 +129,9 @@ def validar(roteiro: dict, cfg: dict, historico: list[dict] = ()) -> tuple[list[
         elif c.get("visual") and not (c.get("imagem") or c.get("video")) and PEDE_MAPA.search(str(c["visual"])):
             erros.append(f"A cena {i} pede mapa, bandeira ou fronteira ao gerador de imagens, que erra esses "
                          "desenhos. Para mapa, use o campo 'mapa'; para o resto, descreva outra cena.")
+    erros_cena, avisos_cena = validar_poses_e_destaques(cenas, cfg.get("video", {}))
+    erros += erros_cena
+    avisos += avisos_cena
     capa = roteiro.get("capa")
     if capa is not None:
         if not isinstance(capa, dict):

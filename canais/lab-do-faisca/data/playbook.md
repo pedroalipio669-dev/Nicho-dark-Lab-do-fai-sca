@@ -12,16 +12,22 @@ aprendizado (skill `canal-desempenho`).
   Windsor, o YouTube deste canal é a conta 116874
 - **Publicação:** pelo Buffer, numa conta grátis só deste canal, criada com outro e-mail e separada da
   do Planisfério. A chave fica no ambiente Projeto psi (veja "Histórico de decisões")
-- **Identidade visual:** desde 2026-12-17, imagens em tela cheia no estilo desenho, com o mascote Faísca
-  (cientista de jaleco) por cima, à esquerda, acima das legendas. A imagem dele, em PNG com fundo
-  transparente, vai em `marca/faisca.png` (falta o dono mandar). Nos 26 vídeos anteriores: desenho em
-  estilo infográfico, com o Faísca no canto de baixo. Foto de perfil e banner na pasta `marca/`, a trazer
+- **Identidade visual:** desde 2026-12-17, o design do kit do dono (só o visual; a produção é a deste
+  projeto). Imagens em tela cheia no estilo desenho. O Faísca (cientista de jaleco) fica embaixo à
+  direita, com o corpo saindo pela borda de baixo, balança de leve e muda de pose com a fala (8 poses em
+  `marca/faisca/`: apontando, explicando, surpreso, joinha, pensando, acenando, nervoso, olhala). A
+  narração aparece num balão de fala branco que sai dele, com as palavras-chave em cor (`destaques` do
+  roteiro), e há uma faixa escura embaixo. Capa: título em Luckiest Guy, branco e amarelo, contorno
+  escuro, com o Faísca apontando. Letras: Fredoka no balão e Luckiest Guy na capa. Nos 26 vídeos
+  anteriores: desenho em estilo infográfico, com o Faísca no canto de baixo. Foto de perfil e banner na
+  pasta `marca/`, a trazer
 - **Idioma:** português do Brasil (97% das visualizações dos 26 vídeos vêm do Brasil)
 - **Nicho:** como as coisas funcionam no dia a dia: carro, casa, máquinas, corpo. Melhor ainda quando há
   dinheiro ou segurança em jogo (veja "Fórmulas que funcionam"). No programa, `ciencia`, o nicho de
   `nichos.toml` mais perto
 - **Público:** a definir (quem é e o que quer sentir ao ver o vídeo)
-- **Voz do canal:** a definir (tom do narrador e voz da ElevenLabs)
+- **Voz do canal:** a definir (tom do narrador e voz da ElevenLabs). O kit de design do dono cita a voz
+  "John Fernandes (Energetic, Clear)" da ElevenLabs nos vídeos de antes: confirmar com ele
 
 ## Fórmulas que funcionam
 
@@ -46,11 +52,20 @@ Do canal (26 Shorts de 18/11 a 09/12, feitos antes deste projeto; números em
   depois da pergunta, entregar já um fato concreto. (8 curvas de retenção, 2026-12-17.)
 - **Primeiro quadro cheio de texto pequeno:** quase metade das visualizações não passa dos primeiros
   segundos (53% passaram; mediana de 42% nos 5 últimos). (26 vídeos, 2026-12-17.)
-- **Mascote, balão de fala ou texto importante no canto de baixo, à direita:** é onde as redes põem os
-  botões e o título. A conferir no celular. (Visto nas prévias de 6 vídeos, 2026-12-17.)
 - **Vídeo marcado como português de Portugal:** os 26 saíram com título e descrição em `pt-PT` e sem
   idioma do vídeo; o público é do Brasil. Nos padrões de envio do YouTube Studio, usar português do
   Brasil. (2026-12-17.)
+
+Das prévias feitas neste projeto:
+
+- **Rosto do Faísca, balão ou texto importante atrás dos botões e do título das redes** (a coluna da
+  direita e a faixa do título, embaixo): no design do kit, o Faísca fica embaixo à direita, com o rosto e
+  o balão acima do título e só o corpo passando por baixo dos botões. A conferir no celular no primeiro
+  vídeo. (Prévias de 6 vídeos e do design do kit, 2026-12-17.)
+- **Objetos que costumam ter escrita no `visual`** (multa, placa, painel, tela, documento, mostrador): o
+  Flux desenha letras e números errados mesmo com "sem texto" no prompt (na prévia do design, "TRAFFIC
+  FINE", "Empy" e números soltos num mostrador). Trocar por objetos sem escrita: a luz de uma viatura no
+  lugar da multa, moedas saindo do escapamento no lugar do painel. (1 prévia, 2026-12-17.)
 
 Lições sobre as ferramentas, aprendidas no Planisfério (valem para qualquer canal; nada sobre os temas e
 formatos dele):
@@ -111,5 +126,6 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
 | 2026-12-16 | `[publicacao.buffer_canais]` com "a-definir" nas três redes: o `publicar` recusa até as contas deste canal estarem ligadas no Buffer dele e os ids gravados (`python -m studio canais` mostra os ids) | segurança enquanto as contas não existem: com os ids vazios, uma conversa aberta por engano no nicho-dark publicaria nas contas do Planisfério |
 | 2026-12-17 | Seguir o canal que já existe (@labdofaisca), em português do Brasil, no nicho "como as coisas funcionam" (`ciencia` no programa), em vez de começar outro do zero | escolha do dono, depois da análise dos 26 vídeos: ele já tem público e está perto dos melhores nichos da pesquisa em português (curiosidades em 1º e ciência em 3º) |
 | 2026-12-17 | Visual: imagens em tela cheia no estilo desenho, com o Faísca por cima, à esquerda e acima das legendas | escolha do dono. Nos 26 vídeos, quase metade das visualizações passava direto no começo, com a tela cheia de texto pequeno, e o Faísca ficava no canto coberto pelos botões das redes |
+| 2026-12-17 | Design do canal tirado do kit do dono: Faísca embaixo à direita, com 8 poses, balanço e pulinho a cada troca; legenda em balão de fala com destaques coloridos; faixa escura embaixo; capa em Luckiest Guy com o Faísca apontando. Só o visual: roteiro, narração do dono, imagens, montagem, aprovação e Buffer continuam os deste projeto, e as regras de formato do kit (1 vídeo por dia, 40 a 45 s de fala, enquete) não entraram | pedido do dono ("pegue apenas o modelo do design do canal"). Substitui o Faísca à esquerda, acima das legendas, da decisão anterior |
 | 2026-12-17 | `windsor_conta_youtube = "116874"` no `config.toml` | o Windsor.ai tem duas contas do YouTube (esta e a do Planisfério); sem o id, as métricas podem vir da conta errada |
 | 2026-12-16 | A pasta do Planisfério sai deste repositório; o Planisfério continua no Nicho-dark-Planisferio. Os testes passam a usar um canal de exemplo em `tests/canais/` (cópia da configuração dele, sem os ids das contas), e o manual (CLAUDE.md, README e a skill de pesquisa) passa a falar do Lab do Faísca e do ambiente Projeto psi | escolha do dono: nada do Planisfério é mexido ou publicado daqui por engano |

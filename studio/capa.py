@@ -4,7 +4,10 @@ A capa entra como cartão nos últimos instantes do vídeo (`[video].capa_seg`),
 TikTok e o Instagram usarem esse quadro como capa. No YouTube, o Buffer não troca a capa: o dono pode
 subir o `capa.png` no YouTube Studio.
 
-O texto fica no meio da imagem, onde sobrevive ao recorte das grades de perfil (3:4 e 1:1).
+O texto fica no meio da imagem, onde sobrevive ao recorte das grades de perfil (3:4 e 1:1). Com o
+mascote na capa (`[video.mascote].pose_capa`), ele fica no mesmo lugar do vídeo e o texto sobe para não
+cobri-lo. A letra é a de `fonte_titulo` (no Lab do Faísca, a Luckiest Guy do kit de design), com o
+contorno em `cor_contorno` e, com `sombra_titulo = "dura"`, a sombra deslocada sem desfoque do kit.
 """
 from __future__ import annotations
 
@@ -13,6 +16,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+from .config import ASSETS
 from .mapas import FONTE
 
 MAX_LINHAS = 5
@@ -31,12 +35,18 @@ def partes(texto: str) -> list[tuple[str, bool]]:
     ("4 fusos") ou, se não houver número, a última palavra (e a penúltima, se não for curta).
     """
     if "*" in texto:
-        saida, dentro = [], False
+        saida, dentro, colado = [], False, False
         for pedaco in re.split(r"(\*)", texto):
             if pedaco == "*":
                 dentro = not dentro
-            else:
-                saida += [(p, dentro) for p in pedaco.split()]
+                continue
+            novas = [(p, dentro) for p in pedaco.split()]
+            # "*economiza*?": a pontuação colada na marca fica junto da palavra (e não sozinha numa linha)
+            if novas and saida and colado and not (pedaco[:1].isspace() or pedaco[:1].isalnum()):
+                saida[-1] = (saida[-1][0] + novas[0][0], saida[-1][1])
+                novas = novas[1:]
+            saida += novas
+            colado = bool(pedaco) and not pedaco[-1:].isspace()
         return saida
     palavras = texto.split()
     if not palavras:
@@ -134,6 +144,12 @@ def _fundo(fundo: Path, w: int, h: int) -> Image.Image:
     return img
 
 
+def fonte_titulo(cfg_video: dict) -> Path:
+    """O arquivo da letra da capa e do gancho: `fonte_titulo` (em assets/fontes) ou a Inter Display Black."""
+    nome = cfg_video.get("fonte_titulo")
+    return ASSETS / "fontes" / nome if nome else FONTE
+
+
 def _palavras(texto: str, cfg_video: dict) -> list[tuple[str, bool]]:
     if cfg_video.get("legenda_maiusculas", True):
         texto = texto.upper()
@@ -141,7 +157,8 @@ def _palavras(texto: str, cfg_video: dict) -> list[tuple[str, bool]]:
 
 
 def _compor(palavras: list[tuple[str, bool]], texto: str, w: int, largura_max: float, altura_max: float,
-            tam_max: int, tam_min: int, max_linhas: int) -> tuple[int, ImageFont.FreeTypeFont, list]:
+            tam_max: int, tam_min: int, max_linhas: int, arquivo_fonte: Path = FONTE
+            ) -> tuple[int, ImageFont.FreeTypeFont, list]:
     """(tamanho, fonte, linhas): a maior letra em que o texto cabe; até 15% menor, se assim as linhas
     quebram melhor."""
     passo_tamanho = max(w // 270, 1)
@@ -149,7 +166,7 @@ def _compor(palavras: list[tuple[str, bool]], texto: str, w: int, largura_max: f
     for tamanho in range(tam_max, tam_min, -passo_tamanho):
         if cabem and tamanho < cabem[0][0] * 0.85:
             break
-        fonte = ImageFont.truetype(str(FONTE), tamanho)
+        fonte = ImageFont.truetype(str(arquivo_fonte), tamanho)
         linhas = quebrar(palavras, fonte, largura_max)
         if linhas is None:
             continue
@@ -168,37 +185,71 @@ def _camada(linhas: list, fonte: ImageFont.FreeTypeFont, tamanho: int, cfg_video
     w, h = cfg_video["largura"], cfg_video["altura"]
     cor = cfg_video.get("cor_legenda", "#FFFFFF")
     destaque = cfg_video.get("cor_destaque", "#FFD400")
+    cor_contorno = cfg_video.get("cor_contorno", "#000000")
+    dura = cfg_video.get("sombra_titulo") == "dura"
     texto_img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     sombra = Image.new("L", (w, h), 0)
     dt, ds = ImageDraw.Draw(texto_img), ImageDraw.Draw(sombra)
     espaco = fonte.getlength(" ")
     contorno = max(round(tamanho * 0.06), 2)
     passo = round(tamanho * 1.08)
+    posicoes = []
     for k, linha in enumerate(linhas):
         largura = sum(fonte.getlength(p) for p, _ in linha) + espaco * (len(linha) - 1)
         x, y = (w - largura) / 2, k * passo + contorno
         for p, d in linha:
-            dt.text((x, y), p, font=fonte, fill=destaque if d else cor, stroke_width=contorno, stroke_fill="#000000")
-            ds.text((x, y + tamanho * 0.06), p, font=fonte, fill=210, stroke_width=contorno, stroke_fill=210)
+            posicoes.append((x, y, p, d))
             x += fonte.getlength(p) + espaco
+    if dura:  # a sombra do kit: o texto em cor de contorno, deslocado para baixo, sem desfoque
+        dx, dy = tamanho * 0.02, tamanho * 0.06
+        for x, y, p, _ in posicoes:
+            dt.text((x + dx, y + dy), p, font=fonte, fill=cor_contorno, stroke_width=contorno + 1,
+                    stroke_fill=cor_contorno)
+    for x, y, p, d in posicoes:
+        dt.text((x, y), p, font=fonte, fill=destaque if d else cor, stroke_width=contorno, stroke_fill=cor_contorno)
+        if not dura:
+            ds.text((x, y + tamanho * 0.06), p, font=fonte, fill=210, stroke_width=contorno, stroke_fill=210)
     return texto_img, sombra
 
 
-def desenhar(fundo: Path, texto: str, cfg_video: dict, destino: Path) -> Path:
-    """Desenha a capa (do tamanho do vídeo) e salva em `destino`."""
+def _mascote(arquivo: Path, cfg_video: dict) -> tuple[Image.Image, tuple[int, int], int]:
+    """A pose do mascote na escala e no lugar do vídeo: (imagem, canto no vídeo, onde o desenho começa)."""
+    from . import camada  # aqui dentro: a camada não depende da capa, e assim a capa não pesa no resto
+    pose = camada.carregar_pose(arquivo, cfg_video)
+    k, x, y = camada.geometria_mascote(pose.size, cfg_video)
+    pose = pose.resize((max(round(pose.width * k), 1), max(round(pose.height * k), 1)), Image.LANCZOS)
+    topo_desenho = (pose.getchannel("A").point(lambda a: 255 if a > 40 else 0).getbbox() or (0, 0, 0, 0))[1]
+    return pose, (round(x), round(y)), round(y) + topo_desenho
+
+
+def desenhar(fundo: Path, texto: str, cfg_video: dict, destino: Path, mascote: Path | None = None) -> Path:
+    """Desenha a capa (do tamanho do vídeo) e salva em `destino`; `mascote`: a pose que aparece nela."""
     w, h = cfg_video["largura"], cfg_video["altura"]
     palavras = _palavras(texto, cfg_video)
     if not palavras:
         raise ValueError("A capa está sem texto.")
-    tamanho, fonte, linhas = _compor(palavras, texto, w, w * 0.83, w * 0.86, round(w * 0.15), round(w * 0.06),
-                                     MAX_LINHAS)
+    centro, altura_max = h / 2, w * 0.86
+    pose = _mascote(mascote, cfg_video) if mascote else None
+    if pose:  # o texto fica entre o recorte quadrado das grades (de 22% da altura para baixo) e o mascote
+        limite = pose[2] - h * 0.02
+        if centro + altura_max / 2 > limite:
+            altura_max = min(altura_max, limite - h * 0.219)
+            centro = (h * 0.219 + limite) / 2
+    tamanho, fonte, linhas = _compor(palavras, texto, w, w * 0.83, altura_max, round(w * 0.15), round(w * 0.06),
+                                     MAX_LINHAS, fonte_titulo(cfg_video))
     texto_img, sombra = _camada(linhas, fonte, tamanho, cfg_video)
     caixa = texto_img.getbbox()
-    deslocamento = round(h / 2 - (caixa[1] + caixa[3]) / 2)
+    deslocamento = round(centro - (caixa[1] + caixa[3]) / 2)
     img = _fundo(fundo, w, h)
     sombra = sombra.filter(ImageFilter.GaussianBlur(tamanho * 0.12))
     img.paste((0, 0, 0), (0, deslocamento), sombra)
     img.paste(texto_img, (0, deslocamento), texto_img)
+    if pose:
+        figura, (x, y), _ = pose
+        quadro = img.convert("RGBA")
+        camada_mascote = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        camada_mascote.paste(figura, (x, y))  # o que passa da borda do vídeo é cortado
+        img = Image.alpha_composite(quadro, camada_mascote).convert("RGB")
     destino.parent.mkdir(parents=True, exist_ok=True)
     img.save(destino)
     return destino
@@ -223,7 +274,7 @@ def _gancho(texto: str, cfg_video: dict) -> Image.Image:
     if not palavras:
         raise ValueError("O gancho está sem texto.")
     tamanho, fonte, linhas = _compor(palavras, texto, w, w * 0.76, h * 0.27, round(w * 0.105),
-                                     round(w * 0.055), GANCHO_LINHAS)
+                                     round(w * 0.055), GANCHO_LINHAS, fonte_titulo(cfg_video))
     texto_img, sombra = _camada(linhas, fonte, tamanho, cfg_video)
     caixa = texto_img.getbbox()
     dy = round(h * GANCHO_CENTRO - (caixa[1] + caixa[3]) / 2)

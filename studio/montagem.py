@@ -4,6 +4,7 @@ from __future__ import annotations
 import os
 import random
 import subprocess
+import tempfile
 from pathlib import Path
 
 from PIL import Image
@@ -80,37 +81,6 @@ def quadro(video: Path, destino: Path, segundo: float = 1.0) -> Path:
     return destino
 
 
-def mascote_posicionado(imagens: list[Path], cfg_video: dict, pasta: Path) -> list[tuple[Path, int, int]]:
-    """Cada pose do mascote na altura certa, com a posição do canto de cima à esquerda no vídeo.
-
-    O mascote fica de pé logo acima da faixa das legendas (cabem duas linhas embaixo dele), do lado
-    escolhido: longe dos botões das redes, que ficam à direita, da metade da tela para baixo, e do título e
-    do nome do canal, que ficam no rodapé.
-    """
-    m = cfg_video.get("mascote") or {}
-    lado = m.get("lado", "esquerda")
-    if lado not in ("esquerda", "direita"):
-        raise ErroAPI(f"[video.mascote] lado = \"{lado}\" no config.toml: use \"esquerda\" ou \"direita\".")
-    w, h = cfg_video["largura"], cfg_video["altura"]
-    alto = max(round(h * float(m.get("altura", 0.24))), 2)
-    if m.get("base") is not None:  # fração da altura do vídeo onde ficam os pés
-        base = round(h * float(m["base"]))
-    else:
-        base = h - cfg_video.get("margem_inferior_legenda", 600) - round(2.6 * cfg_video.get("tamanho_legenda", 88))
-    margem = round(w * 0.03)
-    saida = []
-    for i, arq in enumerate(imagens):
-        with Image.open(arq) as img:
-            pose = img.convert("RGBA")
-        largura = max(round(pose.width * alto / pose.height), 2)
-        pose = pose.resize((largura, alto), Image.LANCZOS)
-        destino = pasta / f"mascote_{i}.png"
-        pose.save(destino)
-        x = w - margem - largura if lado == "direita" else margem
-        saida.append((destino, x, base - alto))
-    return saida
-
-
 def avisos_do_mascote(imagens: list[Path]) -> list[str]:
     """Avisa quando uma pose não tem fundo transparente: o mascote apareceria dentro de um retângulo."""
     avisos = []
@@ -149,16 +119,36 @@ def mixar_audio(narracao: Path, musica: Path | None, destino: Path, cfg_video: d
            "-t", f"{total:.3f}", "-ar", "48000", "-ac", "2", "-c:a", "aac", "-b:a", "192k", destino])
 
 
+def rodar_com_camada(cmd: list, camada, cwd: Path) -> None:
+    """Roda o ffmpeg mandando os quadros da camada pela entrada padrão, enquanto ele monta o vídeo."""
+    with tempfile.TemporaryFile() as erros:
+        proc = subprocess.Popen([str(c) for c in cmd], cwd=cwd, stdin=subprocess.PIPE,
+                                stdout=subprocess.DEVNULL, stderr=erros)
+        try:
+            for quadro in camada.quadros():
+                proc.stdin.write(quadro)
+        except BrokenPipeError:  # o ffmpeg parou de ler: o código de saída diz se foi erro
+            pass
+        finally:
+            try:
+                proc.stdin.close()
+            except BrokenPipeError:
+                pass
+            proc.wait()
+        if proc.returncode != 0:
+            erros.seek(0)
+            raise ErroAPI(f"ffmpeg falhou:\n{erros.read().decode('utf-8', 'replace')[-1500:]}")
+
+
 def montar(pasta: Path, midias: list[Path], tipos: list[str], tempos: list[tuple[float, float]],
-           narracao: Path, musica: Path | None, legendas: Path, cfg_video: dict, destino: Path,
-           semente: str = "", gancho: tuple[Path, float] | None = None,
-           mascote: list[Path] | None = None) -> Path:
+           narracao: Path, musica: Path | None, legendas: Path | None, cfg_video: dict, destino: Path,
+           semente: str = "", gancho: tuple[Path, float] | None = None, camada=None) -> Path:
     """Junta as cenas, a narração, a música e as legendas em `destino`.
 
     `gancho`: (imagem PNG transparente, fim em segundos), posta por cima do vídeo desde o primeiro quadro.
-    `mascote`: as poses do mascote do canal (PNG transparentes), por cima das cenas e por baixo das legendas,
-    uma pose por cena, em rodízio. Ele entra quando o gancho sai (ou no primeiro quadro) e some no cartão da
-    capa, que vira a capa no TikTok e no Instagram.
+    `camada`: a camada do canal (`camada.Camada`: faixa escura, balões de fala e mascote), desenhada quadro
+    a quadro por cima das cenas. `legendas`: o arquivo .ass das legendas em faixa, por cima de tudo (None
+    quando as legendas vão nos balões da camada).
     """
     tmp = pasta / "tmp"
     tmp.mkdir(exist_ok=True)
@@ -178,39 +168,33 @@ def montar(pasta: Path, midias: list[Path], tipos: list[str], tempos: list[tuple
     juntar(clipes, tmp / "visual.mp4")
     mixar_audio(narracao, musica, tmp / "audio.m4a", cfg_video, total)
     fontes = os.path.relpath(ASSETS / "fontes", pasta).replace("\\", "/")
-    legenda = f"ass={legendas.name}:fontsdir={fontes}"
     entradas = ["-i", "tmp/visual.mp4", "-i", "tmp/audio.m4a"]
-    camadas, atual, n, inicio_mascote = [], "[0:v]", 2, 0.0
+    camadas, atual, n = [], "[0:v]", 2
     if gancho:
         imagem, fim = gancho
         entradas += ["-loop", "1", "-framerate", cfg_video["fps"], "-t", f"{fim:.3f}", "-i",
                      os.path.relpath(imagem, pasta)]
         camadas.append(f"{atual}[{n}:v]overlay=0:0:eof_action=pass[gancho]")
-        atual, n, inicio_mascote = "[gancho]", n + 1, fim
-    if mascote:
-        cenas = [(max(ini, inicio_mascote), fim) for (ini, fim), tipo in zip(tempos, tipos) if tipo != "capa"]
-        poses = mascote_posicionado(mascote, cfg_video, tmp)
-        # sobe e desce de leve (0,6% da altura, a cada 2,4 s), para não parecer colado na imagem
-        balanca = (cfg_video.get("mascote") or {}).get("balanco", True)
-        amplitude = max(round(cfg_video["altura"] * 0.006), 1)
-        for j, (arq, x, y) in enumerate(poses):
-            janelas = [(a, b) for k, (a, b) in enumerate(cenas) if k % len(poses) == j and b > a]
-            if not janelas:
-                continue
-            quando = "+".join(f"gte(t,{a:.3f})*lt(t,{b:.3f})" for a, b in janelas)
-            altura_y = f"{y}+{amplitude}*sin(2*PI*t/2.4)" if balanca else f"{y}"
-            entradas += ["-loop", "1", "-framerate", cfg_video["fps"], "-t", f"{total:.3f}", "-i",
-                         os.path.relpath(arq, pasta)]
-            camadas.append(f"{atual}[{n}:v]overlay=x={x}:y='{altura_y}':enable='{quando}':eof_action=pass[mascote{j}]")
-            atual, n = f"[mascote{j}]", n + 1
-    if camadas:  # as legendas vão por cima de tudo
-        filtro = ["-filter_complex", ";".join(camadas + [f"{atual}{legenda}[v]"]), "-map", "[v]"]
-    else:
-        filtro = ["-vf", legenda, "-map", "0:v"]
-    rodar(["ffmpeg", "-y", "-loglevel", "error", *entradas, *filtro, "-map", "1:a",
+        atual, n = "[gancho]", n + 1
+    if camada is not None and camada.vazia():
+        camada = None
+    if camada is not None:  # os quadros chegam pela entrada padrão, desenhados enquanto o ffmpeg monta
+        entradas += ["-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{camada.w}x{camada.altura}",
+                     "-framerate", cfg_video["fps"], "-i", "pipe:0"]
+        camadas.append(f"{atual}[{n}:v]overlay=0:{camada.y0}:eof_action=pass[camada]")
+        atual, n = "[camada]", n + 1
+    if legendas:  # as legendas em faixa vão por cima de tudo
+        camadas.append(f"{atual}ass={legendas.name}:fontsdir={fontes}[legendas]")
+        atual = "[legendas]"
+    filtro = ["-filter_complex", ";".join(camadas), "-map", atual] if camadas else ["-map", "0:v"]
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", *entradas, *filtro, "-map", "1:a",
            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-profile:v", "high", "-pix_fmt", "yuv420p",
            # teto de 8 Mb/s (o que o YouTube recomenda para 1080p): um vídeo de 90 s fica abaixo de 100 MB,
            # o máximo de um envio ao Buffer
            "-maxrate", "8M", "-bufsize", "16M",
-           "-r", cfg_video["fps"], "-c:a", "copy", "-shortest", "-movflags", "+faststart", destino.name], cwd=pasta)
+           "-r", cfg_video["fps"], "-c:a", "copy", "-shortest", "-movflags", "+faststart", destino.name]
+    if camada is not None:
+        rodar_com_camada(cmd, camada, pasta)
+    else:
+        rodar(cmd, cwd=pasta)
     return destino

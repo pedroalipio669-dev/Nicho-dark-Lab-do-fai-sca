@@ -7,13 +7,14 @@ import random
 import shutil
 from pathlib import Path
 
-from . import capa, imagens, legendas, mapas, montagem, roteiro as rot, sincronia, voz
+from . import balao, camada, capa, imagens, legendas, mapas, montagem, roteiro as rot, sincronia, voz
 from .config import ASSETS, CANAIS, CANAL, DADOS, PASTA_CANAL, PRODUCAO, RAIZ
 from .util import ErroAPI, agora_iso, buscar, ler_registro, salvar, sha1_arquivo
 
 ROTEIROS = DADOS / "roteiros"
 EXT_MUSICA = {".mp3", ".m4a", ".wav", ".ogg", ".aac"}
 MUSICAS = (PASTA_CANAL / "musica", ASSETS / "musica")  # as do canal, se ele tiver; senão, as de todos
+ESTILOS_LEGENDA = ("faixa", "balao")
 
 
 class ErroValidacao(ErroAPI):
@@ -81,8 +82,21 @@ def mascote_do_canal(cfg: dict, base: Path) -> list[Path]:
     return poses
 
 
+def poses_por_nome(arquivos: list[Path]) -> dict[str, Path]:
+    """{nome da pose: arquivo}: o nome é o do arquivo, sem a extensão (ex.: surpreso)."""
+    return {camada.nome_da_pose(a): a for a in arquivos}
+
+
+def estilo_legenda(cfg: dict) -> str:
+    estilo = cfg["video"].get("legenda_estilo", "faixa")
+    if estilo not in ESTILOS_LEGENDA:
+        raise ErroAPI(f"[video] legenda_estilo = \"{estilo}\" no config.toml: use \"faixa\" ou \"balao\".")
+    return estilo
+
+
 def escrever_revisao(roteiro: dict, pasta: Path, duracao: float, avisos: list[str],
-                     texto_capa: str | None = None, texto_gancho: str | None = None) -> Path:
+                     texto_capa: str | None = None, texto_gancho: str | None = None,
+                     poses: list[list[str]] | None = None) -> Path:
     linhas = [
         f"# Revisão: {roteiro['id']}",
         "",
@@ -107,7 +121,8 @@ def escrever_revisao(roteiro: dict, pasta: Path, duracao: float, avisos: list[st
     for i, c in enumerate(roteiro["cenas"], 1):
         visual = c.get("video") or c.get("imagem") or (
             mapas.descrever(c["mapa"]) if c.get("mapa") is not None else c.get("visual"))
-        linhas.append(f"{i}. {c['narracao']}  \n   _Visual: {visual}_")
+        pose = f" · Mascote: {', '.join(poses[i - 1])}" if poses and poses[i - 1] else ""
+        linhas.append(f"{i}. {c['narracao']}  \n   _Visual: {visual}{pose}_")
     linhas += ["", "---", f"Para aprovar, responda **aprovado {roteiro['id']}**. Para mudar algo, diga o quê."]
     arq = pasta / "revisao.md"
     arq.write_text("\n".join(linhas) + "\n", encoding="utf-8")
@@ -127,6 +142,12 @@ def produzir(caminho: str | Path, cfg: dict, *, audio: str | None = None, tempos
         raise ErroAPI(f"O vídeo '{atual['id']}' já está {atual['status']}. Para trocar um vídeo agendado, rode "
                       f"python -m studio cancelar {atual['id']} antes; para um vídeo novo, use outro id.")
     poses_mascote = mascote_do_canal(cfg, caminho.parent)  # sem a imagem do mascote, para antes de gastar
+    poses = poses_por_nome(poses_mascote)
+    pose_capa = (cfg["video"].get("mascote") or {}).get("pose_capa")
+    if pose_capa and pose_capa not in poses:
+        raise ErroAPI(f"[video.mascote] pose_capa = \"{pose_capa}\" no config.toml não é uma das poses do mascote "
+                      f"({', '.join(poses) or 'nenhuma'}).")
+    estilo = estilo_legenda(cfg)
     erros, avisos = rot.validar(roteiro, cfg, historico(roteiro.get("id")))
     if erros and not forcar:
         raise ErroValidacao("O roteiro não passou na validação:\n- " + "\n- ".join(erros))
@@ -213,7 +234,8 @@ def produzir(caminho: str | Path, cfg: dict, *, audio: str | None = None, tempos
         tempos_cenas = montagem.tempos_das_cenas(palavras, por_cena, ini_capa) + [(ini_capa, total)]
         n = int((roteiro.get("capa") or {}).get("cena", 1))
         fundo = midias[n - 1] if tipos[n - 1] != "video" else montagem.quadro(midias[n - 1], pasta / "capa_fundo.png")
-        arq_capa = capa.desenhar(fundo, capa.texto(roteiro), cfg["video"], pasta / "capa.png")
+        arq_capa = capa.desenhar(fundo, capa.texto(roteiro), cfg["video"], pasta / "capa.png",
+                                 mascote=poses.get(pose_capa) if pose_capa else None)
         midias, tipos = midias + [arq_capa], tipos + ["capa"]
     else:
         tempos_cenas = montagem.tempos_das_cenas(palavras, por_cena, total)
@@ -221,22 +243,37 @@ def produzir(caminho: str | Path, cfg: dict, *, audio: str | None = None, tempos
     if texto_gancho:  # do primeiro quadro até o fim da cena 1
         fim_gancho = tempos_cenas[0][1]
         arq_gancho = capa.desenhar_gancho(texto_gancho, cfg["video"], pasta / "gancho.png")
-    ass = pasta / "legendas.ass"
-    legendas.gerar_ass(palavras, cfg["video"], ass, desde=fim_gancho)
+    ass, baloes = None, []
+    fim_cenas = tempos_cenas[len(roteiro["cenas"]) - 1][1]  # sem o cartão da capa
+    if estilo == "balao":  # a frase inteira num balão de fala que sai do mascote
+        lado = camada.lado(cfg["video"])
+        trechos = balao.trechos([p for p in palavras if p["inicio"] >= fim_gancho], cfg["video"],
+                                balao.destaques(roteiro))
+        for tr, janela in zip(trechos, balao.janelas(trechos, fim_cenas)):
+            baloes.append((*balao.desenhar(tr["linhas"], cfg["video"], lado), *janela))
+    else:
+        ass = pasta / "legendas.ass"
+        legendas.gerar_ass(palavras, cfg["video"], ass, desde=fim_gancho)
+    # o mascote: uma pose por cena (a do roteiro ou a escolha automática), animado na camada do canal;
+    # com o gancho na tela, ele entra quando o gancho sai
+    poses_cenas = camada.poses_das_cenas(roteiro["cenas"], list(poses))
+    linha_poses = camada.linha_do_tempo(poses_cenas, tempos_cenas[:len(roteiro["cenas"])], desde=fim_gancho)
+    camada_canal = camada.Camada(cfg["video"], tempos_cenas[-1][1], poses, linha_poses, baloes,
+                                 esconder=(tempos_cenas[-1][0], tempos_cenas[-1][1]) if arq_capa else None)
 
     # 4. Montagem
     trilha = None if sem_musica else (Path(musica).resolve() if musica else escolher_musica(vid))
     final = montagem.montar(pasta, midias, tipos, tempos_cenas, narr, trilha, ass, cfg["video"],
                             pasta / "final.mp4", semente=vid,
                             gancho=(arq_gancho, fim_gancho) if arq_gancho else None,
-                            mascote=poses_mascote or None)
+                            camada=camada_canal)
     duracao = montagem.duracao(final)
     # o meio do cartão: o quadro que o TikTok e o Instagram vão usar como capa
     capa_ms = round((duracao - capa_seg / 2) * 1000) if arq_capa else None
 
     # 5. Revisão e registro
     revisao = escrever_revisao(roteiro, pasta, duracao, avisos, capa.texto(roteiro) if arq_capa else None,
-                               texto_gancho)
+                               texto_gancho, poses_cenas if poses else None)
     reg = buscar(vid) or {"id": vid, "criado_em": agora_iso()}
     reg.update({
         "status": "aguardando_aprovacao",
@@ -256,6 +293,7 @@ def produzir(caminho: str | Path, cfg: dict, *, audio: str | None = None, tempos
         "capa_ms": capa_ms,
         "gancho_na_tela": bool(arq_gancho),
         "mascote": bool(poses_mascote),
+        "legenda_estilo": estilo,
         "avisos": avisos,
     })
     salvar(reg)

@@ -38,6 +38,14 @@ class TestTexto(unittest.TestCase):
         self.assertEqual(_destacadas("Brasil"), ["Brasil"])
         self.assertEqual(capa.partes(""), [])
 
+    def test_pontuacao_colada_no_destaque(self):
+        # "*economiza*?": a interrogação fica junto da palavra (e não sozinha numa linha)
+        self.assertEqual(capa.partes("Banguela na serra *economiza*?"),
+                         [("Banguela", False), ("na", False), ("serra", False), ("economiza?", True)])
+        self.assertEqual(capa.partes("Por que *4 fusos*, afinal?")[3:], [("fusos,", True), ("afinal?", False)])
+        self.assertEqual(capa.partes("*Sim* ?"), [("Sim", True), ("?", False)])  # com espaço, fica como escrito
+        self.assertEqual(capa.partes("o*Brasil*"), [("o", False), ("Brasil", True)])
+
     def test_texto_da_capa(self):
         self.assertEqual(capa.texto({"titulo": " Título "}), "Título")
         self.assertEqual(capa.texto({"titulo": "Título", "capa": {"texto": "Curto"}}), "Curto")
@@ -102,6 +110,30 @@ class TestDesenho(unittest.TestCase):
         # nenhuma letra encosta nas bordas
         bordas = [img.crop((0, 0, 8, 960)), img.crop((532, 0, 540, 960))]
         self.assertTrue(all(max(max(px) for px in _pixels(b)) < 200 for b in bordas))
+
+    def test_capa_com_mascote_e_letra_do_canal(self):
+        v = dict(CFG_VIDEO, fonte_titulo="LuckiestGuy-Regular.ttf", cor_contorno="#1E1B2E", sombra_titulo="dura",
+                 mascote={"altura": 0.4473, "lado": "direita", "margem": -0.0676, "base": 1.0707})
+        pose = self.pasta / "pose.png"
+        figura = Image.new("RGBA", (100, 200), (0, 0, 0, 0))
+        figura.paste((255, 0, 255, 255), (10, 10, 90, 190))
+        figura.save(pose)
+        destino = capa.desenhar(self.fundo, "Banguela na serra *economiza*?", v, self.pasta / "mascote.png",
+                                mascote=pose)
+        img = Image.open(destino).convert("RGB")
+        # o mascote fica no mesmo lugar do vídeo: à direita, com o corpo saindo pela borda de baixo
+        self.assertEqual(img.getpixel((469, 840)), (255, 0, 255))
+        self.assertNotEqual(img.getpixel((370, 840)), (255, 0, 255))  # a borda transparente da pose
+        # o texto sobe para não cobrir o mascote (o desenho dele começa em y 620) e fica no recorte quadrado
+        amarelos, brancos = self._amarelos_e_brancos(img, (0, 960))
+        self.assertGreater(amarelos, 800)  # "ECONOMIZA?"
+        self.assertGreater(brancos, 1500)
+        self.assertEqual(sum(self._amarelos_e_brancos(img, (612, 960))), 0)
+        self.assertEqual(sum(self._amarelos_e_brancos(img, (0, 205))), 0)
+        # a letra do canal, com o contorno e a sombra dura na cor do canal
+        self.assertEqual(capa.fonte_titulo(v), config.ASSETS / "fontes" / "LuckiestGuy-Regular.ttf")
+        self.assertTrue(capa.fonte_titulo(v).exists())
+        self.assertGreater(sum(1 for px in _pixels(img) if px == (30, 27, 46)), 2000)
 
 
 class TestGancho(unittest.TestCase):

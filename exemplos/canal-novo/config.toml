@@ -46,15 +46,45 @@ volume_musica = 0.16
 sobra_final_seg = 0.8            # silêncio no fim para o vídeo não cortar a última palavra
 capa_seg = 0.6                   # cartão com o título no fim do vídeo; vira a capa no TikTok e no Instagram (0 = sem)
 gancho_na_tela = false           # true: a pergunta (o texto da capa) escrita na tela durante a cena 1, no lugar da legenda
+# legenda_estilo = "balao"       # faixa (padrão): poucas palavras por vez | balao: a frase num balão de fala do mascote
+# fonte_titulo = "LuckiestGuy-Regular.ttf"  # letra da capa e do gancho (sem ela, a Inter Display Black)
+# cor_contorno = "#1E1B2E"       # contorno das letras da capa e do gancho (sem ela, preto)
+# sombra_titulo = "dura"         # dura: sombra deslocada, sem desfoque | suave (padrão)
+# faixa_escura = 0.42            # faixa escura embaixo, para ler o título das redes (0 = sem)
 
-# Mascote do canal por cima das cenas (opcional): PNG com fundo transparente na pasta marca/ do canal. Com
-# mais de uma imagem, ele muda de pose a cada cena. Fica de pé acima das legendas, do lado escolhido, longe
-# dos botões e do título das redes; entra quando o gancho sai e some no cartão da capa.
+# Mascote do canal por cima das cenas (opcional): PNG com fundo transparente na pasta marca/ do canal. O
+# nome de cada arquivo é o nome da pose (o roteiro escolhe com "pose"); sem pose no roteiro, uma por cena.
+# Fica de pé acima das legendas, do lado escolhido, longe dos botões e do título das redes; balança de
+# leve, dá um pulinho a cada troca de pose, entra quando o gancho sai e some no cartão da capa.
 # [video.mascote]
-# imagens = ["marca/mascote.png"]
+# imagens = ["marca/mascote/acenando.png", "marca/mascote/pensando.png"]
 # altura = 0.24                  # fração da altura do vídeo
 # lado = "esquerda"              # esquerda | direita (à direita, fica mais perto dos botões das redes)
+# margem = 0.03                  # distância da borda, em fração da largura (negativa: passa da borda)
+# base = 1.0                     # onde fica a base da imagem, em fração da altura (sem ela: acima das legendas)
 # balanco = true                 # sobe e desce de leve, para não parecer colado na imagem
+# pulinho = true                 # cresce um pouco e volta a cada troca de pose
+# pose_capa = "acenando"         # a pose que aparece na capa (sem ela, a capa fica sem o mascote)
+
+# Balão de fala (com legenda_estilo = "balao"): medidas em pixels de um vídeo de 1080x1920, com o mascote à
+# direita (à esquerda, o balão espelha). Fontes em assets/fontes; licenças em licencas/.
+# [video.balao]
+# fonte = "Fredoka-Variable.ttf"
+# tamanho = 42                   # letra; diminui até tamanho_min para a linha mais larga caber
+# tamanho_min = 30
+# largura_max = 578
+# borda = 612                    # borda do balão do lado do mascote
+# base = 1440
+# ponta = [735, 1515]            # ponta do rabinho, perto do rosto do mascote
+# cor_texto = "#1E1B2E"
+# destaque = "laranja"           # cor dos destaques do roteiro que vêm sem cor
+# [video.balao.cores]            # cores dos "destaques" de cada cena (estas são as padrão)
+# vermelho = "#FD5332"
+# verde = "#18A05F"
+# azul = "#2C98ED"
+# roxo = "#7A5AFD"
+# laranja = "#F08400"
+# cinza = "#54627C"
 
 [publicacao]
 servico = "buffer"               # buffer (plano grátis, 3 canais) | upload-post (pago)

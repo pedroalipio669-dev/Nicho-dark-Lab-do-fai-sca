@@ -7,7 +7,7 @@ import unittest
 
 from PIL import Image
 
-from studio import config, montagem, producao, util
+from studio import camada, config, montagem, producao, util
 from tests import sintetico
 
 TEM_FFMPEG = shutil.which("ffmpeg") and shutil.which("ffprobe")
@@ -47,25 +47,25 @@ class TestAvisos(unittest.TestCase):
         self.assertIn("opaca.png", avisos[0])
 
     def test_posicao(self):
-        pasta = config.DADOS.parent / "mascote-posicao"
-        pasta.mkdir(parents=True, exist_ok=True)
-        pose = _pose(pasta / "pose.png", MAGENTA)
         v = {"largura": 1080, "altura": 1920, "tamanho_legenda": 88, "margem_inferior_legenda": 600,
              "mascote": {"altura": 0.24}}
-        (arq, x, y), = montagem.mascote_posicionado([pose], v, pasta)
-        with Image.open(arq) as img:
-            largura, alto = img.size
-        self.assertEqual(alto, 461)
-        self.assertEqual(largura, 230)  # a proporção da pose não muda
-        self.assertEqual(x, 32)  # à esquerda, longe dos botões das redes
+        k, x, y = camada.geometria_mascote((100, 200), v)
+        self.assertAlmostEqual(200 * k, 460.8)  # a proporção da pose não muda
+        self.assertAlmostEqual(x, 32.4)  # à esquerda, longe dos botões das redes
         # os pés ficam acima de duas linhas de legenda (o pé da legenda fica 600 px acima da base do vídeo)
-        self.assertEqual(y + alto, 1920 - 600 - 229)
+        self.assertAlmostEqual(y + 200 * k, 1920 - 600 - 229)
         v["mascote"]["lado"] = "direita"
-        (_, x, _), = montagem.mascote_posicionado([pose], v, pasta)
-        self.assertEqual(x, 1080 - 32 - 230)
+        _, x, _ = camada.geometria_mascote((100, 200), v)
+        self.assertAlmostEqual(x, 1080 - 32.4 - 100 * k)
+        # como no kit do Lab do Faísca: a imagem passa da borda direita e o corpo sai pela borda de baixo
+        v["mascote"].update(altura=0.4473, margem=-0.0676, base=1.0707)
+        k, x, y = camada.geometria_mascote((729, 817), v)
+        self.assertAlmostEqual(k, 1.0512, places=3)
+        self.assertAlmostEqual(x, 386.7, places=0)
+        self.assertAlmostEqual(y, 1196.8, places=0)
         v["mascote"]["lado"] = "centro"
         with self.assertRaises(util.ErroAPI):
-            montagem.mascote_posicionado([pose], v, pasta)
+            camada.geometria_mascote((100, 200), v)
 
 
 class TestSemImagem(unittest.TestCase):

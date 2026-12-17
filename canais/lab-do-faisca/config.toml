@@ -39,10 +39,18 @@ estilo_visual = "flat 2D cartoon illustration, clean bold outlines, bright satur
 largura = 1080
 altura = 1920
 fps = 30
-fonte = "Inter Display Black"    # arquivo em assets/fontes
+# Design do canal desde 2026-12-17, tirado do kit de design do dono (só o visual; a produção é a deste
+# projeto): legenda num balão de fala que sai do Faísca, letras Fredoka (balão) e Luckiest Guy (capa),
+# contorno e sombra dura em #1E1B2E e uma faixa escura embaixo.
+legenda_estilo = "balao"         # balao: a frase inteira num balão de fala do mascote | faixa: poucas palavras por vez
+fonte = "Inter Display Black"    # legendas em faixa (arquivo em assets/fontes)
+fonte_titulo = "LuckiestGuy-Regular.ttf"  # letra da capa e do gancho (arquivo em assets/fontes)
 tamanho_legenda = 88
-cor_legenda = "#FFFFFF"
-cor_destaque = "#FFD400"         # palavra sendo falada
+cor_legenda = "#FFFFFF"          # letras da capa e do gancho
+cor_destaque = "#FFD84A"         # palavras em destaque na capa e no gancho (amarelo do kit)
+cor_contorno = "#1E1B2E"         # contorno das letras da capa e do gancho
+sombra_titulo = "dura"           # dura: sombra deslocada sem desfoque, como no kit | suave
+faixa_escura = 0.42              # faixa escura embaixo, de 78% da altura até a base, para ler o título das redes (0 = sem)
 legenda_maiusculas = true
 margem_inferior_legenda = 600    # px a partir da base; fica acima dos botões das redes
 volume_musica = 0.16
@@ -50,14 +58,48 @@ sobra_final_seg = 0.8            # silêncio no fim para o vídeo não cortar a 
 capa_seg = 0.6                   # cartão com o título no fim do vídeo; vira a capa no TikTok e no Instagram (0 = sem)
 gancho_na_tela = false           # true: a pergunta (o texto da capa) escrita na tela durante a cena 1, no lugar da legenda
 
-# O Faísca por cima das cenas (escolha do dono em 2026-12-17): PNG com fundo transparente. Com mais de uma
-# imagem, ele muda de pose a cada cena. Fica de pé acima das legendas, à esquerda, longe dos botões e do
-# título das redes; some no cartão da capa.
+# O balão de fala, como no kit: termina em x 612 e y 1440 (acima do título que as redes escrevem por
+# cima do vídeo), com o rabinho apontando para o rosto do Faísca. Medidas em pixels de um vídeo de
+# 1080x1920, com o Faísca à direita (com ele à esquerda, o balão espelha).
+[video.balao]
+fonte = "Fredoka-Variable.ttf"   # arquivo em assets/fontes (peso 600 no texto, 700 nos destaques)
+tamanho = 42                     # letra; diminui até tamanho_min para a linha mais larga caber
+tamanho_min = 30
+largura_max = 578
+borda = 612                      # borda do balão do lado do Faísca
+base = 1440
+ponta = [735, 1515]              # ponta do rabinho
+cor_texto = "#1E1B2E"            # texto, contorno e sombra
+destaque = "laranja"             # cor dos destaques do roteiro que vêm sem cor
+
+# Cores dos destaques de cada cena do roteiro ("destaques"), as do kit.
+[video.balao.cores]
+vermelho = "#FD5332"             # o que dá errado: não, multa, gasta mais
+verde = "#18A05F"                # o certo: sim, engatado
+azul = "#2C98ED"                 # números e regras: 4 pontos, infração média
+roxo = "#7A5AFD"
+laranja = "#F08400"              # o assunto do vídeo
+cinza = "#54627C"
+
+# O Faísca por cima das cenas, como no kit: embaixo à direita, com o corpo saindo pela borda de baixo,
+# balançando de leve e dando um pulinho a cada troca de pose. A pose de cada cena vem do roteiro ("pose");
+# sem ela: apontando na abertura, pensando na pergunta, surpreso na resposta, explicando e apontando no
+# meio e acenando no fim. Some no cartão da capa, que tem o Faísca dela. Imagens em marca/faisca/
+# (recortadas dos sprites do kit, com o contorno branco e a sombra dos vídeos).
 [video.mascote]
-imagens = ["marca/faisca.png"]
-altura = 0.24                    # fração da altura do vídeo
-lado = "esquerda"                # esquerda | direita (à direita, fica mais perto dos botões das redes)
-balanco = true                   # sobe e desce de leve, para não parecer colado na imagem
+imagens = [
+  "marca/faisca/com_contorno/apontando.png", "marca/faisca/com_contorno/explicando.png",
+  "marca/faisca/com_contorno/surpreso.png", "marca/faisca/com_contorno/joinha.png",
+  "marca/faisca/com_contorno/pensando.png", "marca/faisca/com_contorno/acenando.png",
+  "marca/faisca/com_contorno/nervoso.png", "marca/faisca/com_contorno/olhala.png",
+]
+altura = 0.4473                  # a imagem (com a margem transparente) tem 44,73% da altura do vídeo, como no kit
+lado = "direita"                 # direita (como no kit) | esquerda (tudo espelha)
+margem = -0.0676                 # a margem transparente da imagem passa da borda direita
+base = 1.0707                    # a base da imagem fica abaixo do vídeo: o corpo sai pela borda de baixo
+balanco = true                   # sobe e desce 3,7 px a cada 1,36 s
+pulinho = true                   # cresce 7% e volta a cada troca de pose
+pose_capa = "apontando"          # a pose na capa: apontando para o título
 
 [publicacao]
 servico = "buffer"               # buffer (plano grátis, 3 canais) | upload-post (pago)

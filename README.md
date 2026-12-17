@@ -22,7 +22,7 @@ depois da sua aprovação e usa as métricas para corrigir os vídeos seguintes.
 | Pesquisa de nichos | automático | YouTube Data API: Shorts mais vistos dos últimos 30 dias em pt-BR, en-US e es-MX, com nota por demanda, abertura para canais pequenos, viralidade e quanto o mercado paga |
 | Tendências | Claude | busca na web por temas, hashtags e sons em alta no TikTok e no Reels |
 | Roteiros | Claude | formato JSON com gancho, cenas, fontes e prompts de imagem; o `studio` valida duração, gancho e fontes e barra roteiros parecidos demais com os anteriores |
-| Produção | automático | narração (ElevenLabs), imagens (Cloudflare, fal.ai ou OpenAI), mapas desenhados com contornos reais (Natural Earth), legendas palavra por palavra, movimento de câmera, música com abaixamento automático na fala, áudio a -14 LUFS, 1080×1920 |
+| Produção | automático | narração (ElevenLabs), imagens (Cloudflare, fal.ai ou OpenAI), mapas desenhados com contornos reais (Natural Earth), legendas palavra por palavra (ou em balão de fala, com o mascote do canal animado), movimento de câmera, música com abaixamento automático na fala, áudio a -14 LUFS, 1080×1920 |
 | **Aprovação** | **você** | o Claude manda o vídeo e a ficha de revisão; nada vai ao ar sem "aprovado &lt;id&gt;" |
 | Publicação | automático | o Buffer (plano grátis) agenda nas três redes no próximo horário livre, com o rótulo de IA ligado. Opcional: no YouTube, o vídeo sobe privado alguns minutos antes, para você deixá-lo público à mão (`youtube_privacidade` e `youtube_antecedencia_min` no `config.toml` do canal) |
 | Métricas | automático | views, curtidas, comentários, compartilhamentos, salvamentos e tempo assistido (Buffer); retenção do YouTube (Windsor.ai) |
@@ -222,7 +222,7 @@ canal-dark/
 │           ├── pesquisa/      relatórios de nichos
 │           └── aprendizados/  relatórios de aprendizado
 ├── producao/<canal>/      vídeos e arquivos intermediários (fora do git)
-├── assets/                fonte das legendas, músicas e contornos dos mapas (de todos os canais)
+├── assets/                fontes das legendas e da capa, músicas e contornos dos mapas (de todos os canais)
 ├── ferramentas/           dados_mapas.py: baixa e prepara os contornos (só para atualizar)
 ├── exemplos/              roteiros de exemplo (roteiro-geografia.json tem mapas) e canal-novo/,
 │                          o modelo de pasta de um canal novo
@@ -246,6 +246,8 @@ canal-dark/
 
 - Skills `viral-*`: [vyralcontent/content-skills](https://github.com/vyralcontent/content-skills), licença MIT (`licencas/vyralcontent-MIT.txt`).
 - Fonte das legendas: Inter Display, SIL Open Font License 1.1 (`licencas/Inter-OFL.txt`).
+- Fontes do Lab do Faísca: Fredoka (balão de fala), SIL Open Font License 1.1 (`licencas/Fredoka-OFL.txt`),
+  e Luckiest Guy (capa), Apache License 2.0 (`licencas/LuckiestGuy-Apache-2.0.txt`).
 - Contornos dos mapas: [Natural Earth](https://www.naturalearthdata.com/), versão 5.1.2, escala 1:50 milhões, domínio público.
 
 ## Fontes

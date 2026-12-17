@@ -41,7 +41,10 @@ Com chave de conta paga no ambiente (`plano = "pago"`), `produzir` sem `--audio`
      mapas mostram o lugar certo, com os nomes legíveis.
    - a capa (`producao/<canal>/<id>/capa.png`): texto inteiro, legível, com o destaque nas palavras certas.
    - se o canal tem mascote (`[video.mascote]` no config), que ele não cobre o assunto da imagem nem a
-     legenda; se cobrir, peça no `visual` da cena o assunto bem no centro ou diminua a `altura` dele.
+     legenda; se cobrir, peça no `visual` da cena o assunto no meio ou em cima. A pose de cada cena
+     aparece no `revisao.md`; para trocar, ponha `pose` na cena do rascunho e produza de novo.
+   - com a legenda em balão (`legenda_estilo = "balao"`), que cada balão é legível, sem uma palavra
+     sozinha, e que os `destaques` saíram nas palavras certas, na cor certa.
    Para refazer uma imagem, mude o `visual` daquela cena no rascunho e rode `produzir` de novo: só ela
    é gerada outra vez. Para corrigir um mapa, mude o `mapa` da cena (confira com
    `python -m studio mapa <rascunho> --cena N`) e produza de novo.
