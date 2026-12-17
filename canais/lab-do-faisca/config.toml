@@ -72,7 +72,7 @@ instagram = "a-definir"
 
 [metricas]
 min_horas = 48                   # compara os vídeos pela primeira leitura depois de 48 h no ar
-windsor_conta_youtube = ""       # id da conta do canal no Windsor.ai (vazio = única conta conectada)
+windsor_conta_youtube = "116874" # id da conta do canal no Windsor.ai (vazio = única conta conectada)
 retencao_pelo_upload_post = true # só com servico = "upload-post": retenção do YouTube pelo Upload-Post
 
 [pesquisa]

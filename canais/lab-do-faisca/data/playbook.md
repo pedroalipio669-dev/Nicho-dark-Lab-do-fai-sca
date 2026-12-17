@@ -6,24 +6,52 @@ aprendizado (skill `canal-desempenho`).
 ## Canal
 
 - **Nome:** Lab do Faísca (escolhido pelo dono em 2026-12-16; é o nome do repositório)
-- **Contas:** a criar no YouTube, no TikTok e no Instagram (conta profissional), depois de decididos
-  idioma e nicho; conferir se o @ está livre nas três redes
+- **Contas:** já existem. YouTube @labdofaisca, criado em 2026-11-18, com 26 Shorts feitos em outro
+  projeto do dono, antes deste (números em `aprendizados/2026-12-17-canal-no-youtube.md`). Instagram e
+  TikTok @labdofaisca, ligados ao Windsor.ai, ainda sem publicações; o TikTok é conta pessoal. No
+  Windsor, o YouTube deste canal é a conta 116874
 - **Publicação:** pelo Buffer, numa conta grátis só deste canal, criada com outro e-mail e separada da
   do Planisfério. A chave fica no ambiente Projeto psi (veja "Histórico de decisões")
-- **Identidade visual:** foto de perfil e banner na pasta `marca/` deste canal, a fazer
-- **Idioma:** a definir (depois da primeira pesquisa)
-- **Nicho:** a definir; precisa combinar com o nome
+- **Identidade visual:** nos 26 vídeos, desenho em estilo infográfico com o mascote Faísca (cientista de
+  jaleco) no canto de baixo. Foto de perfil e banner na pasta `marca/` deste canal, a trazer
+- **Idioma:** a confirmar com o dono. Os 26 vídeos são em português do Brasil, e 97% das
+  visualizações vêm do Brasil
+- **Nicho:** a confirmar com o dono. Os 26 vídeos explicam como as coisas funcionam: carro, casa,
+  máquinas, corpo
 - **Público:** a definir (quem é e o que quer sentir ao ver o vídeo)
 - **Voz do canal:** a definir (tom do narrador e voz da ElevenLabs)
 
 ## Fórmulas que funcionam
 
-_Ainda sem dados. Cada item entra com a nota, o número de vídeos e a data._
+_Cada item entra com a nota, o número de vídeos e a data._
+
+- **Dúvida prática do dia a dia, com dinheiro ou segurança em jogo:** "Misturou ETANOL com GASOLINA?
+  Seu motor estraga?" e "Mexeu no CELULAR abastecendo? O posto EXPLODE?" tiveram 2.490 e 1.720 views,
+  contra a mediana de 1.283 dos 19 anteriores. O do etanol teve 294 views da busca do YouTube (os
+  outros, de 13 a 104) e é o único que segue recebendo views depois de uma semana: dúvida que as pessoas
+  digitam na busca rende por mais tempo. (2 vídeos, 2026-12-17: pista, não prova.)
 
 ## Evitar
 
-_Ainda sem dados do canal._ Lições sobre as ferramentas, aprendidas no Planisfério (valem para qualquer
-canal; nada sobre os temas e formatos dele):
+Do canal (26 Shorts de 18/11 a 09/12, feitos antes deste projeto; números em
+`aprendizados/2026-12-17-canal-no-youtube.md`):
+
+- **"E se...?" longe do dia a dia** (arma no espaço, raio no carro, buraco até o Japão, barra de
+  urânio): uns 500 views cada, metade do normal, e mais gente passou direto no início. (4 vídeos,
+  2026-12-17.)
+- **Demorar depois da pergunta:** entre 10% e 30% do vídeo (uns 5 a 15 s) é onde os vídeos mais perdem
+  para outros Shorts de mesma duração; ali sai de um quarto a quase metade de quem estava na tela. Logo
+  depois da pergunta, entregar já um fato concreto. (8 curvas de retenção, 2026-12-17.)
+- **Primeiro quadro cheio de texto pequeno:** quase metade das visualizações não passa dos primeiros
+  segundos (53% passaram; mediana de 42% nos 5 últimos). (26 vídeos, 2026-12-17.)
+- **Mascote, balão de fala ou texto importante no canto de baixo, à direita:** é onde as redes põem os
+  botões e o título. A conferir no celular. (Visto nas prévias de 6 vídeos, 2026-12-17.)
+- **Vídeo marcado como português de Portugal:** os 26 saíram com título e descrição em `pt-PT` e sem
+  idioma do vídeo; o público é do Brasil. Nos padrões de envio do YouTube Studio, usar português do
+  Brasil. (2026-12-17.)
+
+Lições sobre as ferramentas, aprendidas no Planisfério (valem para qualquer canal; nada sobre os temas e
+formatos dele):
 
 - **Três vídeos no YouTube em menos de 24 h:** o plano grátis do Buffer só manda 2 posts a cada 24 h por
   canal do YouTube, e o 3º falha
@@ -75,4 +103,5 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
 | 2026-12-16 | Quatro preferências do Planisfério valem aqui: título em pergunta, capa com o título, narração gravada pelo dono e YouTube público no horário | escolha do dono, ao criar o canal (veja "Preferências do dono") |
 | 2026-12-16 | Publicação por uma conta grátis do Buffer só deste canal, criada com outro e-mail. As chaves do canal ficam no ambiente Projeto psi, não no nicho-dark | escolha do dono: sem custo, e as contas dos dois canais nunca se misturam. O nicho-dark guarda a chave do Buffer do Planisfério |
 | 2026-12-16 | `[publicacao.buffer_canais]` com "a-definir" nas três redes: o `publicar` recusa até as contas deste canal estarem ligadas no Buffer dele e os ids gravados (`python -m studio canais` mostra os ids) | segurança enquanto as contas não existem: com os ids vazios, uma conversa aberta por engano no nicho-dark publicaria nas contas do Planisfério |
+| 2026-12-17 | `windsor_conta_youtube = "116874"` no `config.toml` | o Windsor.ai tem duas contas do YouTube (esta e a do Planisfério); sem o id, as métricas podem vir da conta errada |
 | 2026-12-16 | A pasta do Planisfério sai deste repositório; o Planisfério continua no Nicho-dark-Planisferio. Os testes passam a usar um canal de exemplo em `tests/canais/` (cópia da configuração dele, sem os ids das contas), e o manual (CLAUDE.md, README e a skill de pesquisa) passa a falar do Lab do Faísca e do ambiente Projeto psi | escolha do dono: nada do Planisfério é mexido ou publicado daqui por engano |
