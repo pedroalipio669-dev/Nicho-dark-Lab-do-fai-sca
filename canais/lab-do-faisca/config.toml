@@ -26,7 +26,7 @@ estilo = 0.15
 [imagens]
 provedor = "cloudflare"          # cloudflare (cota grátis diária, dividida entre os canais) | fal | openai (pagos)
 modelo_cloudflare = "@cf/black-forest-labs/flux-1-schnell"
-conta_cloudflare = "32c82af1f6c23ab49211396e31b43e6a"  # Account ID da Cloudflare (não é segredo; a chave fica no ambiente)
+conta_cloudflare = "dce08531648e845ed51902300f82fff6"  # Account ID da Cloudflare do Lab do Faísca (não é segredo; a chave fica no ambiente Projeto psi)
 modelo_fal = "fal-ai/flux/schnell"
 modelo_openai = "gpt-image-1"
 # Estilo das imagens de todos os vídeos do canal: ajuste ao nicho depois da pesquisa.
