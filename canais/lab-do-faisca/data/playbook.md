@@ -60,6 +60,10 @@ formatos dele):
   ([erros do YouTube no Buffer](https://support.buffer.com/article/973-youtube-error-library)). Com a
   grade de 12h e 19h cabe certinho. Antes de aceitar um horário fora da grade ou mandar de novo um vídeo
   que falhou, conferir quantos vídeos subiram ao YouTube nas 24 h anteriores: no máximo 1.
+- **Faixas pretas em cima e embaixo da imagem:** no estilo desenho, o Flux às vezes desenha a cena como
+  um quadro de cinema dentro do quadrado (65 px de preto em cima e embaixo, num teste de 2026-12-17). O
+  fim do `estilo_visual` pede imagem até as bordas; nos 3 testes seguintes, sem faixas. Conferir nos
+  quadros de cada vídeo.
 - **Mapas, fronteiras, bandeiras e texto feitos pelo gerador de imagens:** ele erra formas e letras.
   Mapa vem do campo `mapa` da cena, desenhado com contornos reais.
 - **Animal de frente e de boca aberta no `visual`:** o gerador deforma. Peça o animal inteiro, visto de
