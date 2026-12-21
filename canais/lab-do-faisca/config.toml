@@ -6,10 +6,11 @@ nome = "Lab do Faísca"           # nome do canal nas redes (escolhido pelo dono
 idioma = "pt-BR"                 # pt-BR | en-US | es-MX (o dono escolheu em 2026-12-17: o canal já existe em português)
 nicho = "ciencia"                # id de um nicho de nichos.toml; o canal explica como as coisas funcionam no dia a dia
 plataformas = ["youtube", "tiktok", "instagram"]
-videos_por_dia = 2
-# Duração alvo em segundos. O TikTok só paga (Creator Rewards) vídeos com 60 s ou mais;
-# o YouTube Shorts aceita até 3 min. Deixe as métricas ajustarem.
-duracao_alvo_seg = [60, 90]
+videos_por_dia = 1               # o dono escolheu 1 por dia em 2026-12-21 (rotina diária às 6:50, Brasília)
+# Duração alvo em segundos: de 40 a 50 s, o formato do kit e dos vídeos de dezembro (escolha do dono em
+# 2026-12-21). O TikTok só paga (Creator Rewards) vídeos com 60 s ou mais; o YouTube Shorts aceita até
+# 3 min. Deixe as métricas ajustarem.
+duracao_alvo_seg = [40, 50]
 
 [voz]
 provedor = "elevenlabs"
