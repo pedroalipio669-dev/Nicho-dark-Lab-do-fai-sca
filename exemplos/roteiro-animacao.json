@@ -1,0 +1,134 @@
+{
+  "id": "exemplo-banguela-na-serra",
+  "exemplo": true,
+  "idioma": "pt-BR",
+  "nicho": "ciencia",
+  "formato": "mito-vs-fato",
+  "tipo_gancho": "pergunta",
+  "titulo": "Descer a serra na banguela economiza gasolina?",
+  "legenda": "Engatado, o carro com injeção corta a gasolina na descida; na banguela, o motor queima combustível em marcha lenta. E ainda é infração média. Você já desceu na banguela?",
+  "hashtags": [
+    "#carro",
+    "#banguela",
+    "#dirigir",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "Fontes do kit de design do canal (conferidas em 2026-12-08): AutoPapo e Gazeta do Povo (corte de injeção na descida engatada), Webmotors e iCarros (mito do carburador, mesma marcha da subida), Âmbito Jurídico e MBFT (infração 687-42, média, R$ 130,16, 4 pontos), AutoEntusiastas e Vrum (fading do freio)"
+  ],
+  "hipotese": "Um hábito comum que parece economizar (banguela) segura mais quando o vídeo mostra que ele gasta mais e ainda dá multa?",
+  "tela": {
+    "gancho": {
+      "pilula": "DESCE A SERRA NA BANGUELA PRA ECONOMIZAR...",
+      "pergunta": "ECONOMIZA MESMO?",
+      "no_final": "NO FINAL: O QUE ACONTECE COM SEU FREIO!"
+    },
+    "passos": [
+      {
+        "pilula": "CONSUMO",
+        "titulo": "O CONSUMO",
+        "cor": "roxo",
+        "descricao": [
+          "Engatado, a injeção *corta a gasolina*.",
+          "Na banguela, ela *queima em marcha lenta*."
+        ],
+        "selo": {"texto": "GASTA MAIS!", "quando": "gasta", "ate": "engatado", "tamanho": 60},
+        "rotulos": [
+          {"texto": "mito do tempo do carburador", "quando": "queimando+0.5", "pos": [230, 1176]}
+        ]
+      },
+      {
+        "pilula": "MULTA",
+        "titulo": "A MULTA",
+        "cor": "azul",
+        "descricao": [
+          "Descer desengrenado é *infração média*:",
+          "*R$ 130,16* e *4 pontos* na carteira."
+        ],
+        "selo": {"texto": "R$ 130 + 4 PONTOS!", "cor": "azul", "quando": "pontos", "tamanho": 54},
+        "rotulos": [
+          {"texto": "Código de Trânsito, art. 231, IX", "quando": "descer+0.1", "ate": "pontos-0.1"}
+        ]
+      },
+      {
+        "pilula": "FREIO",
+        "titulo": "O FREIO",
+        "cor": "vermelho",
+        "descricao": [
+          "Sem o *freio-motor*, o freio *superaquece*",
+          "e pode *perder a força* no meio da serra."
+        ],
+        "selo": {"texto": "FREIO SUPERAQUECIDO!", "quando": "superaquece", "tamanho": 50},
+        "rotulos": [
+          {"texto": "fading: o freio perde a força", "quando": "parar+0.3", "pos": [40, 560]}
+        ]
+      },
+      {
+        "pilula": "O CERTO",
+        "titulo": "O CERTO",
+        "cor": "verde",
+        "descricao": [
+          "Desça *engatado*, na mesma marcha",
+          "que você usaria pra *subir*."
+        ],
+        "selo": {"texto": "MESMA MARCHA DA SUBIDA!", "cor": "verde", "quando": "subir", "tamanho": 46},
+        "rotulos": [
+          {"texto": "freio-motor: o motor segura o carro", "quando": "mesma", "pos": [40, 560]}
+        ]
+      }
+    ],
+    "enquete": "VOCÊ JÁ DESCEU NA BANGUELA?",
+    "fim": {
+      "descricao": [
+        "Vai pegar *estrada* no fim de ano?",
+        "*Manda pra quem dirige*!"
+      ],
+      "selo": "SEGUE O FAÍSCA!"
+    }
+  },
+  "cenas": [
+    {
+      "passo": 0,
+      "narracao": "Você desce a serra na banguela pra economizar gasolina... economiza mesmo?",
+      "pose": ["apontando", "pensando@economiza"],
+      "destaques": {"banguela": "laranja", "economizar": "laranja", "mesmo": "roxo"}
+    },
+    {
+      "passo": 1,
+      "narracao": "Não: gasta mais! Engatado, o carro com injeção corta a gasolina na descida. Na banguela, o motor fica em marcha lenta, queimando o tempo todo.",
+      "pose": ["surpreso", "explicando@engatado", "apontando@banguela"],
+      "destaques": {"não": "vermelho", "gasta mais": "vermelho", "corta a gasolina": "verde", "marcha lenta": "roxo", "queimando": "vermelho"}
+    },
+    {
+      "passo": 2,
+      "narracao": "E ainda é multa: descer desengrenado é infração média, com 4 pontos na carteira.",
+      "pose": ["surpreso", "explicando@descer"],
+      "destaques": {"multa": "vermelho", "infração média": "azul", "4 pontos": "azul"}
+    },
+    {
+      "passo": 3,
+      "narracao": "Mas o pior é o freio: sem o motor segurando, você freia o tempo todo, ele superaquece... e pode parar de frear no meio da serra.",
+      "pose": ["surpreso", "explicando@freia", "surpreso@parar"],
+      "destaques": {"freio": "vermelho", "freia o tempo todo": "vermelho", "superaquece": "vermelho", "parar de frear": "vermelho"}
+    },
+    {
+      "passo": 4,
+      "narracao": "O certo é descer engatado, na mesma marcha que você usaria pra subir.",
+      "pose": ["joinha", "explicando@mesma"],
+      "destaques": {"engatado": "verde", "mesma marcha": "verde", "subir": "verde"}
+    },
+    {
+      "passo": 4,
+      "enquete": true,
+      "narracao": "Você já desceu na banguela? Comenta aí: sim ou não.",
+      "pose": ["pensando", "explicando@comenta"],
+      "destaques": {"sim": "verde"}
+    },
+    {
+      "passo": "fim",
+      "narracao": "Agora você sabe o que acontece quando...",
+      "pose": "acenando"
+    }
+  ]
+}

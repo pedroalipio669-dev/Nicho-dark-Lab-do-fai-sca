@@ -15,6 +15,7 @@ ROTEIROS = DADOS / "roteiros"
 EXT_MUSICA = {".mp3", ".m4a", ".wav", ".ogg", ".aac"}
 MUSICAS = (PASTA_CANAL / "musica", ASSETS / "musica")  # as do canal, se ele tiver; senão, as de todos
 ESTILOS_LEGENDA = ("faixa", "balao")
+MODOS = ("imagens", "animacao")  # imagens geradas por IA | animação desenhada em código (studio/animacao.py)
 
 
 class ErroValidacao(ErroAPI):
@@ -94,9 +95,17 @@ def estilo_legenda(cfg: dict) -> str:
     return estilo
 
 
+def modo(cfg: dict) -> str:
+    valor = cfg["video"].get("modo", "imagens")
+    if valor not in MODOS:
+        raise ErroAPI(f"[video] modo = \"{valor}\" no config.toml: use \"imagens\" ou \"animacao\".")
+    return valor
+
+
 def escrever_revisao(roteiro: dict, pasta: Path, duracao: float, avisos: list[str],
                      texto_capa: str | None = None, texto_gancho: str | None = None,
-                     poses: list[list[str]] | None = None) -> Path:
+                     poses: list[list[str]] | None = None, telas: list[str] | None = None) -> Path:
+    """O revisao.md que o dono lê antes de aprovar. `telas`: os textos escritos na tela (modo animação)."""
     linhas = [
         f"# Revisão: {roteiro['id']}",
         "",
@@ -111,17 +120,27 @@ def escrever_revisao(roteiro: dict, pasta: Path, duracao: float, avisos: list[st
     if texto_capa:
         linhas.append(f"- **Capa:** {texto_capa.replace('*', '')} (capa.png; fecha o vídeo e vira a capa no "
                       "TikTok e no Instagram)")
+    if telas is not None:
+        linhas.append("- **Capa:** o primeiro quadro do vídeo, com o gancho escrito na tela (capa.png)")
     if roteiro.get("fontes"):
         linhas.append("- **Fontes:** " + " · ".join(roteiro["fontes"]))
     if roteiro.get("hipotese"):
         linhas.append(f"- **O que este vídeo testa:** {roteiro['hipotese']}")
     if avisos:
         linhas += ["", "**Avisos da validação:**", *[f"- {a}" for a in avisos]]
+    if telas:
+        linhas += ["", "## Escrito na tela", "", *[f"- {t}" for t in telas]]
     linhas += ["", "## Roteiro", ""]
     for i, c in enumerate(roteiro["cenas"], 1):
+        pose = f" · Mascote: {', '.join(poses[i - 1])}" if poses and poses[i - 1] else ""
+        if telas is not None:
+            passo = c.get("passo")
+            onde = "gancho" if passo == 0 else ("fim" if passo == "fim" else f"passo {passo}")
+            onde += " (enquete)" if c.get("enquete") else ""
+            linhas.append(f"{i}. {c['narracao']}  \n   _Na tela: {onde}{pose}_")
+            continue
         visual = c.get("video") or c.get("imagem") or (
             mapas.descrever(c["mapa"]) if c.get("mapa") is not None else c.get("visual"))
-        pose = f" · Mascote: {', '.join(poses[i - 1])}" if poses and poses[i - 1] else ""
         linhas.append(f"{i}. {c['narracao']}  \n   _Visual: {visual}{pose}_")
     linhas += ["", "---", f"Para aprovar, responda **aprovado {roteiro['id']}**. Para mudar algo, diga o quê."]
     arq = pasta / "revisao.md"
@@ -134,6 +153,10 @@ def produzir(caminho: str | Path, cfg: dict, *, audio: str | None = None, tempos
              refazer_imagens: bool = False) -> dict:
     caminho = Path(caminho)
     roteiro = rot.carregar(caminho)
+    if roteiro.get("exemplo"):
+        raise ErroAPI("Este roteiro é um exemplo (\"exemplo\": true): serve de modelo e não vai ao ar. Para um "
+                      "vídeo de verdade, escreva um roteiro novo em data/rascunhos/ (para ver o exemplo, use "
+                      "python -m studio previa).")
     erros_canal = erros_de_canal(roteiro, caminho, cfg)
     if erros_canal:  # nem o --forcar passa: o vídeo iria para as contas de outro canal
         raise ErroAPI(" ".join(erros_canal))
@@ -147,8 +170,14 @@ def produzir(caminho: str | Path, cfg: dict, *, audio: str | None = None, tempos
     if pose_capa and pose_capa not in poses:
         raise ErroAPI(f"[video.mascote] pose_capa = \"{pose_capa}\" no config.toml não é uma das poses do mascote "
                       f"({', '.join(poses) or 'nenhuma'}).")
-    estilo = estilo_legenda(cfg)
+    animado = modo(cfg) == "animacao"
+    if animado:
+        from . import animacao
+    estilo = "balao" if animado else estilo_legenda(cfg)
     erros, avisos = rot.validar(roteiro, cfg, historico(roteiro.get("id")))
+    if animado:  # o campo "tela", os passos e as marcas de tempo (o módulo do vídeo é conferido ao desenhar)
+        erros_anim, avisos_anim = animacao.validar(roteiro, cfg, caminho, poses)
+        erros, avisos = erros + erros_anim, avisos + avisos_anim
     if erros and not forcar:
         raise ErroValidacao("O roteiro não passou na validação:\n- " + "\n- ".join(erros))
     avisos = avisos + montagem.avisos_do_mascote(poses_mascote)
@@ -160,7 +189,14 @@ def produzir(caminho: str | Path, cfg: dict, *, audio: str | None = None, tempos
     pasta = PRODUCAO / vid
     pasta.mkdir(parents=True, exist_ok=True)
     ROTEIROS.mkdir(parents=True, exist_ok=True)
-    (ROTEIROS / f"{vid}.json").write_text(json.dumps(roteiro, ensure_ascii=False, indent=2), encoding="utf-8")
+    copia = {k: v for k, v in roteiro.items() if k != "animacao"}  # o módulo vai junto, com o mesmo nome
+    (ROTEIROS / f"{vid}.json").write_text(json.dumps(copia, ensure_ascii=False, indent=2), encoding="utf-8")
+    if animado:
+        modulo = animacao.arquivo_modulo(caminho, roteiro)
+        if not modulo.exists():
+            raise ErroAPI(f"Falta o módulo com os desenhos do vídeo: {modulo.name}, ao lado do roteiro.")
+        if modulo.resolve() != (ROTEIROS / f"{vid}.py").resolve():
+            shutil.copy(modulo, ROTEIROS / f"{vid}.py")
 
     # 1. Narração (reaproveitada se o texto e a voz não mudaram)
     texto = rot.narracao(roteiro)
@@ -187,6 +223,9 @@ def produzir(caminho: str | Path, cfg: dict, *, audio: str | None = None, tempos
     if not palavras:
         raise ErroAPI("A narração veio sem o tempo das palavras.")
     arq_tempos.write_text(json.dumps(palavras, ensure_ascii=False), encoding="utf-8")
+    if animado:
+        return _produzir_animacao(roteiro, caminho, cfg, pasta, narr, palavras, poses, poses_mascote, avisos,
+                                  audio=audio, musica=musica)
 
     # O gancho: a pergunta (o texto da capa) escrita na tela durante a cena 1, no lugar da legenda
     texto_gancho = capa.texto(roteiro) if cfg["video"].get("gancho_na_tela") and len(roteiro["cenas"]) > 1 else None
@@ -294,7 +333,53 @@ def produzir(caminho: str | Path, cfg: dict, *, audio: str | None = None, tempos
         "gancho_na_tela": bool(arq_gancho),
         "mascote": bool(poses_mascote),
         "legenda_estilo": estilo,
+        "modo": "imagens",
         "avisos": avisos,
     })
     salvar(reg)
     return {"video": final, "revisao": revisao, "avisos": avisos, "duracao": duracao, "capa": arq_capa}
+
+
+def _produzir_animacao(roteiro: dict, caminho: Path, cfg: dict, pasta: Path, narr: Path, palavras: list[dict],
+                       poses: dict[str, Path], poses_mascote: list[Path], avisos: list[str], *,
+                       audio: str | None, musica: str | None) -> dict:
+    """O vídeo do modo animação: o design do canal desenhado em código (studio/animacao.py), só com a voz e os
+    efeitos sonoros. A capa é o primeiro quadro, com o gancho escrito na tela."""
+    from . import animacao
+    vid = roteiro["id"]
+    if musica:
+        avisos = avisos + ["O modo animação não usa música (o design do canal tem só a voz e os efeitos): a música "
+                           "pedida ficou de fora."]
+    r = animacao.produzir_video(roteiro, caminho, cfg, palavras, narr, pasta, poses, pasta / "final.mp4")
+    avisos = avisos + r["avisos"]
+    final = r["video"]
+    duracao = montagem.duracao(final)
+    revisao = escrever_revisao(roteiro, pasta, duracao, avisos,
+                               poses=animacao.poses_por_cena(roteiro, list(poses)) if poses else None,
+                               telas=r["telas"])
+    reg = buscar(vid) or {"id": vid, "criado_em": agora_iso()}
+    reg.update({
+        "status": "aguardando_aprovacao",
+        "produzido_em": agora_iso(),
+        "duracao_seg": round(duracao, 1),
+        "arquivo_sha1": sha1_arquivo(final),  # o que for aprovado e publicado tem de ser este arquivo
+        "titulo": roteiro["titulo"],
+        "nicho": roteiro["nicho"],
+        "idioma": roteiro["idioma"],
+        "formato": roteiro["formato"],
+        "tipo_gancho": roteiro["tipo_gancho"],
+        "n_cenas": len(roteiro["cenas"]),
+        "n_passos": len((roteiro.get("tela") or {}).get("passos") or []),
+        "cenas_com_mapa": 0,
+        "voz": cfg["voz"].get("voice_id") if not audio else "propria",
+        "estilo_visual": "animacao",
+        "musica": None,
+        "capa_ms": 0,                     # a capa é o primeiro quadro, que já mostra o gancho
+        "gancho_na_tela": True,
+        "mascote": bool(poses_mascote),
+        "legenda_estilo": "balao",
+        "modo": "animacao",
+        "avisos": avisos,
+    })
+    salvar(reg)
+    return {"video": final, "revisao": revisao, "avisos": avisos, "duracao": duracao, "capa": r["capa"]}

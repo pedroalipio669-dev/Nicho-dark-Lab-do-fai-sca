@@ -79,8 +79,8 @@ def poses_das_cenas(cenas: list[dict], nomes: list[str]) -> list[list[str]]:
     saida = []
     for i, c in enumerate(cenas):
         pose = c.get("pose")
-        if pose:
-            saida.append([pose] if isinstance(pose, str) else [str(p) for p in pose])
+        if pose:  # "nome@palavra" (troca na palavra) é do modo animação; aqui a cena se divide em partes iguais
+            saida.append([str(p).partition("@")[0].strip() for p in ([pose] if isinstance(pose, str) else pose)])
             continue
         if not kit:
             saida.append([nomes[i % len(nomes)]])
@@ -200,11 +200,12 @@ class Camada:
 
     `poses`: {nome: arquivo}; `linha_poses`: [(início, fim, pose)]; `baloes`: [(imagem, (x, y), ponta,
     entra, sai, emenda, pula)]; `esconder`: (início, fim) em que a camada some (o cartão da capa).
+    `inteira`: a camada cobre o quadro inteiro (o modo animação desenha por cima de cada quadro com `desenhar`).
     """
 
     def __init__(self, cfg_video: dict, total: float, poses: dict[str, Path] | None = None,
                  linha_poses: list[tuple[float, float, str]] = (), baloes: list = (),
-                 esconder: tuple[float, float] | None = None):
+                 esconder: tuple[float, float] | None = None, inteira: bool = False):
         self.w, self.h, self.fps = cfg_video["largura"], cfg_video["altura"], cfg_video["fps"]
         self.total, self.esconder = total, esconder
         self.linha_poses, self.baloes = list(linha_poses), list(baloes)
@@ -218,7 +219,7 @@ class Camada:
         if self.mascote:
             topos.append(self.mascote.topo())
         # a camada cobre só a faixa de baixo do vídeo, do ponto mais alto que algo dela alcança até a base
-        self.y0 = max(int(math.floor(min(topos, default=self.h) - 4)) // 2 * 2, 0)
+        self.y0 = 0 if inteira else max(int(math.floor(min(topos, default=self.h) - 4)) // 2 * 2, 0)
         self.altura = self.h - self.y0
         if self.mascote:
             self.mascote.preparar((0, self.y0, self.w, self.h))
@@ -279,6 +280,22 @@ class Camada:
     def n_quadros(self) -> int:
         return max(int(round(self.total * self.fps)), 1)
 
+    def desenhar(self, quadro: Image.Image, t: float) -> None:
+        """O balão e o mascote do instante t por cima de `quadro` (a faixa da camada, ou o quadro inteiro com
+        `inteira`). Antes do começo (t negativo, na emenda do loop): o primeiro balão e a primeira pose."""
+        self._balao(quadro, max(t, 0.0))
+        if self.mascote:
+            atual = self._pose(max(t, 0.0))
+            if atual:
+                parte = self.mascote.quadro(atual[0], t, atual[1] if t >= 0 else None)
+                if parte:
+                    img, (px, py) = parte
+                    if py < 0:
+                        img, py = img.crop((0, -py, img.width, img.height)), 0
+                    if px < 0:
+                        img, px = img.crop((-px, 0, img.width, img.height)), 0
+                    quadro.alpha_composite(img, (px, py))
+
     def quadros(self):
         """Os quadros da camada, em bytes RGBA (largura x altura da faixa), do primeiro ao último."""
         vazio = bytes(self.w * self.altura * 4)
@@ -288,14 +305,5 @@ class Camada:
                 yield vazio
                 continue
             quadro = self.fundo.copy()
-            self._balao(quadro, t)
-            if self.mascote:
-                atual = self._pose(t)
-                if atual:
-                    parte = self.mascote.quadro(atual[0], t, atual[1])
-                    if parte:
-                        img, (px, py) = parte
-                        if py < 0:
-                            img, py = img.crop((0, -py, img.width, img.height)), 0
-                        quadro.alpha_composite(img, (px, py))
+            self.desenhar(quadro, t)
             yield quadro.tobytes()

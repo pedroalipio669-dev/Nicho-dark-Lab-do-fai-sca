@@ -1,3 +1,4 @@
 requests>=2.31
 Pillow>=10.0      # mapas das cenas (e testes)
+numpy>=1.24       # modo animação: transições e efeitos sonoros
 tzdata; sys_platform == "win32"

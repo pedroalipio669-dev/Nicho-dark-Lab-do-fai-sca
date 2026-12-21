@@ -68,9 +68,12 @@ def validar_poses_e_destaques(cenas: list[dict], cfg_video: dict) -> tuple[list[
             elif not nomes:
                 avisos.append(f"Cena {i}: o canal não tem mascote ([video.mascote] no config.toml); a pose fica "
                               "de fora.")
-            elif [p for p in lista if p not in nomes]:
-                erros.append(f"Cena {i}: a pose {', '.join(p for p in lista if p not in nomes)} não existe. "
-                             f"Poses do mascote: {', '.join(nomes)}.")
+            else:
+                # no modo animação, "pose@palavra" troca a pose quando a palavra é dita
+                faltam = [p for p in (x.partition("@")[0].strip() for x in lista) if p not in nomes]
+                if faltam:
+                    erros.append(f"Cena {i}: a pose {', '.join(faltam)} não existe. "
+                                 f"Poses do mascote: {', '.join(nomes)}.")
         destaques = c.get("destaques")
         if destaques is None:
             continue
@@ -115,11 +118,14 @@ def validar(roteiro: dict, cfg: dict, historico: list[dict] = ()) -> tuple[list[
                      f"Use um destes: {', '.join(sorted(GANCHOS))}.")
 
     cenas = roteiro["cenas"]
+    animado = cfg.get("video", {}).get("modo") == "animacao"  # os desenhos ficam no módulo do vídeo
     if not 3 <= len(cenas) <= 14:
         erros.append(f"O roteiro tem {len(cenas)} cenas; use de 3 a 14.")
     for i, c in enumerate(cenas, 1):
         if not str(c.get("narracao", "")).strip():
             erros.append(f"A cena {i} está sem narração.")
+        if animado:
+            continue
         if not (c.get("visual") or c.get("imagem") or c.get("video") or c.get("mapa")):
             erros.append(f"A cena {i} está sem visual (descrição em 'visual', mapa em 'mapa' ou arquivo em "
                          "'imagem'/'video').")
@@ -164,7 +170,7 @@ def validar(roteiro: dict, cfg: dict, historico: list[dict] = ()) -> tuple[list[
 
     if len(roteiro["titulo"]) > 100:
         erros.append("O título passa de 100 caracteres, o limite do YouTube.")
-    if float(cfg.get("video", {}).get("capa_seg", 0.6) or 0) > 0:
+    if float(cfg.get("video", {}).get("capa_seg", 0.6) or 0) > 0 and not animado:
         from . import capa as _capa
         n_capa = len(_capa.texto(roteiro).replace("*", ""))
         if n_capa > _capa.CARACTERES_IDEAL:

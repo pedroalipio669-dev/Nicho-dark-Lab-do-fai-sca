@@ -55,18 +55,18 @@ nichos, as fontes, os mapas e as chaves são de todos; o resto é de cada canal.
 | `canais/<canal>/config.toml` | o canal (nome, idioma, nicho, duração), voz, imagens, vídeo, publicação, métricas, pesquisa |
 | `canais/<canal>/data/playbook.md` | **o que funciona e o que evitar**; leia antes de escrever e atualize depois de aprender |
 | `canais/<canal>/data/pautas.md` | fila de temas da semana, com formato, gancho e hipótese de cada um |
-| `canais/<canal>/data/rascunhos/` | roteiros em edição (JSON) |
-| `canais/<canal>/data/roteiros/` | cópia de cada roteiro produzido (a trava de variação compara com eles) |
+| `canais/<canal>/data/rascunhos/` | roteiros em edição (JSON; no modo animação, também o `<id>.py` com os desenhos) |
+| `canais/<canal>/data/roteiros/` | cópia de cada roteiro produzido, com o módulo dos desenhos no modo animação (a trava de variação compara com eles) |
 | `canais/<canal>/data/videos.jsonl` | registro de cada vídeo e seu status |
 | `canais/<canal>/data/metricas.csv` | leituras de métricas por vídeo e rede |
 | `canais/<canal>/data/pesquisa/<data>/relatorio.md` | resultado de cada pesquisa de nichos |
 | `canais/<canal>/data/aprendizados/<data>.md` | relatório do que funciona, por característica |
-| `canais/<canal>/marca/` | foto de perfil e banner do canal e, se ele tiver, o mascote que aparece nos vídeos (`[video.mascote]` no config) |
+| `canais/<canal>/marca/` | foto de perfil e banner do canal e, se ele tiver, o mascote que aparece nos vídeos (`[video.mascote]` no config) e os ícones dos desenhos do modo animação (`icones/`) |
 | `canais/<canal>/musica/` | opcional: músicas só deste canal (sem ela, valem as de `assets/musica`) |
 | `producao/<canal>/<id>/` | `final.mp4`, `capa.png`, `revisao.md` e arquivos intermediários (fora do git) |
 | `nichos.toml` | nichos que a pesquisa compara, com buscas em pt, en e es |
 | `studio/` | o código (`python -m studio --help`) |
-| `exemplos/` | modelos de roteiro (`roteiro-geografia.json` tem cenas com mapa) e de canal novo (`canal-novo/`) |
+| `exemplos/` | modelos de roteiro (`roteiro-geografia.json` tem cenas com mapa; `roteiro-animacao.json` e `.py`, o modo animação) e de canal novo (`canal-novo/`) |
 | `assets/mapas/` | contornos de países e estados do Brasil (Natural Earth) para as cenas com mapa |
 
 Status de um vídeo: `aguardando_aprovacao` → `aprovado` → `agendado` → `publicado`
@@ -165,6 +165,7 @@ python -m studio pesquisar [--simular] [--mercados pt-BR,en-US] [--nichos mister
 python -m studio pesquisar --reprocessar AAAA-MM-DD   # refaz a análise de uma pesquisa salva, sem gastar cota
 python -m studio paises <nome>                   # códigos de países e estados para os mapas
 python -m studio mapa canais/<canal>/data/rascunhos/<id>.json   # desenha os mapas do roteiro para conferir
+python -m studio previa canais/<canal>/data/rascunhos/<id>.json [--audio <mp3>] [--video]  # modo animação: quadros para conferir
 python -m studio validar canais/<canal>/data/rascunhos/<id>.json
 python -m studio narracao canais/<canal>/data/rascunhos/<id>.json  # texto exato da narração, para o dono gravar
 python -m studio produzir canais/<canal>/data/rascunhos/<id>.json --audio <narracao.mp3>  # com o MP3 do dono

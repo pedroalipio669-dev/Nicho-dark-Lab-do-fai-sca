@@ -1,6 +1,6 @@
 ---
 name: canal-producao
-description: Produz o vídeo de um roteiro validado (narração, imagens, legendas e montagem), manda para o dono aprovar e, só depois da aprovação explícita dele, agenda a publicação no YouTube Shorts, TikTok e Instagram Reels pelo Buffer. Use depois de escrever os roteiros do dia e quando o dono responder sobre um vídeo produzido (aprovar, pedir mudanças, reprovar ou cancelar um agendamento).
+description: Produz o vídeo de um roteiro validado (narração, imagens ou animação, legendas e montagem), manda para o dono aprovar e, só depois da aprovação explícita dele, agenda a publicação no YouTube Shorts, TikTok e Instagram Reels pelo Buffer. Use depois de escrever os roteiros do dia e quando o dono responder sobre um vídeo produzido (aprovar, pedir mudanças, reprovar ou cancelar um agendamento).
 ---
 
 # Produzir, aprovar e publicar
@@ -30,7 +30,7 @@ Com chave de conta paga no ambiente (`plano = "pago"`), `produzir` sem `--audio`
 
 1. `python -m studio produzir canais/<canal>/data/rascunhos/<id>.json --audio <arquivo.mp3>`
    Usa a narração do dono e gera as imagens (Cloudflare, fal.ai ou OpenAI), os mapas (sem custo), as
-   legendas e `producao/<canal>/<id>/final.mp4`.
+   legendas e `producao/<canal>/<id>/final.mp4`. No modo animação, veja a seção "Modo animação" abaixo.
    Imagens que não mudaram são reaproveitadas, então refazer depois de um ajuste pequeno custa pouco.
    Se a Cloudflare avisar que acabou a cota grátis do dia, produza o resto depois das 21h (Brasília);
    não troque para a fal.ai ou a OpenAI, que são pagas, sem falar com o dono.
@@ -48,6 +48,35 @@ Com chave de conta paga no ambiente (`plano = "pago"`), `produzir` sem `--audio`
    Para refazer uma imagem, mude o `visual` daquela cena no rascunho e rode `produzir` de novo: só ela
    é gerada outra vez. Para corrigir um mapa, mude o `mapa` da cena (confira com
    `python -m studio mapa <rascunho> --cena N`) e produza de novo.
+
+## Modo animação (`[video] modo = "animacao"`, o Lab do Faísca)
+
+O comando é o mesmo (`produzir ... --audio <arquivo.mp3>`), mas o vídeo é desenhado em código, no design
+original do canal (skill `canal-roteiro`, "Modo animação"):
+
+- Precisa do módulo com os desenhos, `<id>.py`, ao lado do rascunho. O `produzir` guarda uma cópia dele
+  com o roteiro em `canais/<canal>/data/roteiros/`.
+- Não gera imagens nem mapas e não usa música (se pedir `--musica`, ela fica de fora, com aviso): o som é
+  a voz com os efeitos sonoros do design. Não gasta nada além da narração.
+- Demora mais que o modo imagens, porque desenha quadro a quadro: uns 40 s a alguns minutos por vídeo.
+- A fala começa no primeiro quadro (o silêncio do começo do MP3 é cortado), e o primeiro quadro, com o
+  gancho escrito, é a capa (`capa.png`). Não há cartão de capa no fim: o vídeo emenda no começo (loop).
+- O `produzir` confere como o kit: número de quadros, emenda do loop, volume (média de -20 a -14 dB, pico
+  até -0,5 dB) e a voz pelo menos 10 dB acima dos efeitos. O que sair fora vira aviso no fim do comando
+  e no `revisao.md`.
+
+Confira antes de mandar ao dono:
+
+- os avisos;
+- a folha de quadros com os tempos reais: `python -m studio previa <rascunho> --audio <arquivo.mp3>`
+  (mais `--quadros 0,4.5,12` para escolher os segundos), ou quadros do `final.mp4` com o ffmpeg. Textos
+  legíveis, desenhos no lugar, nada escondido atrás do Faísca ou do balão, selos e rótulos entrando nas
+  palavras certas;
+- o `revisao.md`: o que fica escrito na tela e a pose do Faísca em cada cena;
+- o fim do vídeo emendando no começo, sem pulo.
+
+Para corrigir um desenho, mude o `<id>.py` do rascunho; para corrigir um texto da tela, o campo `tela`.
+Depois, `validar` e `produzir` de novo com o mesmo MP3. Mudou a narração: peça outro MP3.
 
 ## Pedir aprovação
 

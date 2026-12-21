@@ -22,7 +22,7 @@ depois da sua aprovação e usa as métricas para corrigir os vídeos seguintes.
 | Pesquisa de nichos | automático | YouTube Data API: Shorts mais vistos dos últimos 30 dias em pt-BR, en-US e es-MX, com nota por demanda, abertura para canais pequenos, viralidade e quanto o mercado paga |
 | Tendências | Claude | busca na web por temas, hashtags e sons em alta no TikTok e no Reels |
 | Roteiros | Claude | formato JSON com gancho, cenas, fontes e prompts de imagem; o `studio` valida duração, gancho e fontes e barra roteiros parecidos demais com os anteriores |
-| Produção | automático | narração (ElevenLabs), imagens (Cloudflare, fal.ai ou OpenAI), mapas desenhados com contornos reais (Natural Earth), legendas palavra por palavra (ou em balão de fala, com o mascote do canal animado), movimento de câmera, música com abaixamento automático na fala, áudio a -14 LUFS, 1080×1920 |
+| Produção | automático | narração (ElevenLabs), imagens (Cloudflare, fal.ai ou OpenAI), mapas desenhados com contornos reais (Natural Earth), legendas palavra por palavra (ou em balão de fala, com o mascote do canal animado), movimento de câmera, música com abaixamento automático na fala, áudio a -14 LUFS, 1080×1920. No modo animação (o Lab do Faísca), o vídeo é desenhado em código no design original do canal, com efeitos sonoros e sem imagens geradas nem música |
 | **Aprovação** | **você** | o Claude manda o vídeo e a ficha de revisão; nada vai ao ar sem "aprovado &lt;id&gt;" |
 | Publicação | automático | o Buffer (plano grátis) agenda nas três redes no próximo horário livre, com o rótulo de IA ligado. Opcional: no YouTube, o vídeo sobe privado alguns minutos antes, para você deixá-lo público à mão (`youtube_privacidade` e `youtube_antecedencia_min` no `config.toml` do canal) |
 | Métricas | automático | views, curtidas, comentários, compartilhamentos, salvamentos e tempo assistido (Buffer); retenção do YouTube (Windsor.ai) |
@@ -42,6 +42,8 @@ frequência, e criar as contas e chaves uma vez.
 | YouTube Data API | pesquisa de nichos | grátis |
 | Windsor.ai | retenção do YouTube (opcional; o seu acesso atual é de teste) | veja o preço no site |
 | **Total** | | **cerca de US$ 22 com as imagens da Cloudflare (US$ 25 a 35 com a fal.ai)** |
+
+No modo animação (`[video] modo = "animacao"`, o do Lab do Faísca), os desenhos são feitos em código: não há gasto com imagens, só com a narração.
 
 O Upload-Post (US$ 19 a 24 por mês) continua disponível como alternativa paga: mude
 `[publicacao] servico` para `"upload-post"`. Gerar imagens pela OpenAI em vez da fal.ai custa mais
@@ -186,6 +188,7 @@ O Claude usa estes comandos; você também pode rodá-los à mão.
 | `python -m studio validar <roteiro.json>` | confere um roteiro |
 | `python -m studio paises <nome>` | códigos de países e estados do Brasil para os mapas |
 | `python -m studio mapa <roteiro.json>` | desenha os mapas do roteiro para conferir antes de produzir |
+| `python -m studio previa <roteiro.json> [--audio <mp3>] [--video] [--quadros 0,4.5]` | modo animação: folha com os quadros principais (ou o vídeo inteiro, com a narração) para conferir, sem registrar nada |
 | `python -m studio produzir <roteiro.json>` | gera o vídeo e a ficha de revisão |
 | `python -m studio aprovar <id>` | registra a sua aprovação |
 | `python -m studio reprovar <id> --motivo "..."` | registra a reprovação |
@@ -211,7 +214,7 @@ canal-dark/
 ├── canais/
 │   └── lab-do-faisca/     um canal (cada canal tem a sua pasta)
 │       ├── config.toml    canal, voz, imagens, vídeo, publicação, métricas e pesquisa
-│       ├── marca/         foto de perfil, banner e mascote (se o canal tiver)
+│       ├── marca/         foto de perfil, banner, mascote e ícones dos desenhos (se o canal tiver)
 │       └── data/
 │           ├── playbook.md    o que funciona, o que evitar, decisões
 │           ├── pautas.md      temas da semana
@@ -224,8 +227,9 @@ canal-dark/
 ├── producao/<canal>/      vídeos e arquivos intermediários (fora do git)
 ├── assets/                fontes das legendas e da capa, músicas e contornos dos mapas (de todos os canais)
 ├── ferramentas/           dados_mapas.py: baixa e prepara os contornos (só para atualizar)
-├── exemplos/              roteiros de exemplo (roteiro-geografia.json tem mapas) e canal-novo/,
-│                          o modelo de pasta de um canal novo
+├── exemplos/              roteiros de exemplo (roteiro-geografia.json tem mapas; roteiro-animacao.json e
+│                          roteiro-animacao.py, o modo animação) e canal-novo/, o modelo de pasta de um
+│                          canal novo
 └── tests/                 testes
 ```
 
@@ -246,8 +250,11 @@ canal-dark/
 
 - Skills `viral-*`: [vyralcontent/content-skills](https://github.com/vyralcontent/content-skills), licença MIT (`licencas/vyralcontent-MIT.txt`).
 - Fonte das legendas: Inter Display, SIL Open Font License 1.1 (`licencas/Inter-OFL.txt`).
-- Fontes do Lab do Faísca: Fredoka (balão de fala), SIL Open Font License 1.1 (`licencas/Fredoka-OFL.txt`),
-  e Luckiest Guy (capa), Apache License 2.0 (`licencas/LuckiestGuy-Apache-2.0.txt`).
+- Fontes do Lab do Faísca: Fredoka (balão de fala e textos da animação), SIL Open Font License 1.1
+  (`licencas/Fredoka-OFL.txt`), e Luckiest Guy (capa e títulos da animação), Apache License 2.0
+  (`licencas/LuckiestGuy-Apache-2.0.txt`).
+- Modo animação (`studio/animacao.py`, `studio/efeitos.py`, `exemplos/roteiro-animacao.*`) e ícones do Lab do
+  Faísca (`canais/lab-do-faisca/marca/icones/`): portados do kit de design do canal, do dono.
 - Contornos dos mapas: [Natural Earth](https://www.naturalearthdata.com/), versão 5.1.2, escala 1:50 milhões, domínio público.
 
 ## Fontes

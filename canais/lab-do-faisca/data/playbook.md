@@ -12,14 +12,16 @@ aprendizado (skill `canal-desempenho`).
   Windsor, o YouTube deste canal é a conta 116874
 - **Publicação:** pelo Buffer, numa conta grátis só deste canal, criada com outro e-mail e separada da
   do Planisfério. A chave fica no ambiente Projeto psi (veja "Histórico de decisões")
-- **Identidade visual:** desde 2026-12-17, o design do kit do dono (só o visual; a produção é a deste
-  projeto). Imagens em tela cheia no estilo desenho. O Faísca (cientista de jaleco) fica embaixo à
-  direita, com o corpo saindo pela borda de baixo, balança de leve e muda de pose com a fala (8 poses em
-  `marca/faisca/`: apontando, explicando, surpreso, joinha, pensando, acenando, nervoso, olhala). A
-  narração aparece num balão de fala branco que sai dele, com as palavras-chave em cor (`destaques` do
-  roteiro), e há uma faixa escura embaixo. Capa: título em Luckiest Guy, branco e amarelo, contorno
-  escuro, com o Faísca apontando. Letras: Fredoka no balão e Luckiest Guy na capa. Nos 26 vídeos
-  anteriores: desenho em estilo infográfico, com o Faísca no canto de baixo. Foto de perfil e banner na
+- **Identidade visual:** desde 2026-12-21, o design original do canal, o do kit do dono e dos vídeos de
+  dezembro (a banguela, o etanol), desenhado em código (`[video] modo = "animacao"`; veja a skill
+  `canal-roteiro`). Fundo claro com o cenário do assunto e desenhos que se mexem no meio da tela,
+  acompanhando a fala; no topo, as pílulas numeradas dos passos, o cabeçalho e a descrição em cartões;
+  selos, rótulos, a enquete SIM/NÃO e o CTA "MANDA ESSE VÍDEO!" com "SEGUE O FAÍSCA!"; transições de
+  varredura e de íris, e o fim emenda no começo (loop). O Faísca (cientista de jaleco) fica embaixo à
+  direita, balança de leve e muda de pose com a fala (8 poses em `marca/faisca/`: apontando, explicando,
+  surpreso, joinha, pensando, acenando, nervoso, olhala), com a narração num balão de fala branco e as
+  palavras-chave em cor (`destaques`). Som: a voz com efeitos sonoros sintetizados, sem música. Capa: o
+  primeiro quadro, com o gancho escrito. Letras: Fredoka e Luckiest Guy. Foto de perfil e banner na
   pasta `marca/`, a trazer
 - **Idioma:** português do Brasil (97% das visualizações dos 26 vídeos vêm do Brasil)
 - **Nicho:** como as coisas funcionam no dia a dia: carro, casa, máquinas, corpo. Melhor ainda quando há
@@ -62,13 +64,13 @@ Das prévias feitas neste projeto:
   direita e a faixa do título, embaixo): no design do kit, o Faísca fica embaixo à direita, com o rosto e
   o balão acima do título e só o corpo passando por baixo dos botões. A conferir no celular no primeiro
   vídeo. (Prévias de 6 vídeos e do design do kit, 2026-12-17.)
-- **Objetos que costumam ter escrita no `visual`** (multa, placa, painel, tela, documento, mostrador): o
-  Flux desenha letras e números errados mesmo com "sem texto" no prompt (na prévia do design, "TRAFFIC
+- **Objetos que costumam ter escrita no `visual`** (só no modo imagens; multa, placa, painel, tela,
+  documento, mostrador): o Flux desenha letras e números errados mesmo com "sem texto" no prompt (na prévia do design, "TRAFFIC
   FINE", "Empy" e números soltos num mostrador). Trocar por objetos sem escrita: a luz de uma viatura no
   lugar da multa, moedas saindo do escapamento no lugar do painel. (1 prévia, 2026-12-17.)
 
 Lições sobre as ferramentas, aprendidas no Planisfério (valem para qualquer canal; nada sobre os temas e
-formatos dele):
+formatos dele; as de imagens e mapas, só no modo imagens):
 
 - **Três vídeos no YouTube em menos de 24 h:** o plano grátis do Buffer só manda 2 posts a cada 24 h por
   canal do YouTube, e o 3º falha
@@ -101,7 +103,8 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
   estrutura.
 - **Capa (thumbnail) de todo vídeo com o título em letras grandes.** O Buffer usa a capa no TikTok e no
   Instagram; no YouTube, não: o agente manda a `capa.png` junto com cada vídeo aprovado, e o dono troca a
-  miniatura à mão no YouTube Studio, se quiser.
+  miniatura à mão no YouTube Studio, se quiser. No design original (modo animação), a capa é o primeiro
+  quadro, com a pergunta do gancho em letras grandes, como nos vídeos de dezembro.
 - **Narração gravada pelo dono:** ele gera o áudio no site da ElevenLabs, na conta paga dele, e manda o
   MP3 (`produzir --audio`). Ao pedir os áudios, mandar o texto exato de cada narração
   (`python -m studio narracao`), com a voz e os ajustes. `[voz] plano = "gratis"` enquanto a chave do
@@ -127,5 +130,6 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
 | 2026-12-17 | Seguir o canal que já existe (@labdofaisca), em português do Brasil, no nicho "como as coisas funcionam" (`ciencia` no programa), em vez de começar outro do zero | escolha do dono, depois da análise dos 26 vídeos: ele já tem público e está perto dos melhores nichos da pesquisa em português (curiosidades em 1º e ciência em 3º) |
 | 2026-12-17 | Visual: imagens em tela cheia no estilo desenho, com o Faísca por cima, à esquerda e acima das legendas | escolha do dono. Nos 26 vídeos, quase metade das visualizações passava direto no começo, com a tela cheia de texto pequeno, e o Faísca ficava no canto coberto pelos botões das redes |
 | 2026-12-17 | Design do canal tirado do kit do dono: Faísca embaixo à direita, com 8 poses, balanço e pulinho a cada troca; legenda em balão de fala com destaques coloridos; faixa escura embaixo; capa em Luckiest Guy com o Faísca apontando. Só o visual: roteiro, narração do dono, imagens, montagem, aprovação e Buffer continuam os deste projeto, e as regras de formato do kit (1 vídeo por dia, 40 a 45 s de fala, enquete) não entraram | pedido do dono ("pegue apenas o modelo do design do canal"). Substitui o Faísca à esquerda, acima das legendas, da decisão anterior |
+| 2026-12-21 | Volta o design original do canal, o do kit do dono, desenhado em código (`[video] modo = "animacao"`): gancho com a pergunta escrita, passos com pílulas, cartões, selos e rótulos, enquete SIM/NÃO, CTA e loop, com efeitos sonoros e sem música; a capa é o primeiro quadro. Cada vídeo tem um módulo com os desenhos (`rascunhos/<id>.py`). Continuam os deste projeto: roteiro com fontes e trava de variação, narração gravada pelo dono, aprovação e Buffer | pedido do dono, que recusou o visual com imagens do Flux ("quero o design original do canal que já estava") e escolheu os desenhos em código, como no kit: sem custo de imagens, mais trabalho por vídeo. Substitui a decisão anterior sobre o design. A duração (o kit tem uns 40 s de fala; o config pede de 60 a 90 s) e os vídeos por dia (o kit faz 1) ficam para o dono decidir |
 | 2026-12-17 | `windsor_conta_youtube = "116874"` no `config.toml` | o Windsor.ai tem duas contas do YouTube (esta e a do Planisfério); sem o id, as métricas podem vir da conta errada |
 | 2026-12-16 | A pasta do Planisfério sai deste repositório; o Planisfério continua no Nicho-dark-Planisferio. Os testes passam a usar um canal de exemplo em `tests/canais/` (cópia da configuração dele, sem os ids das contas), e o manual (CLAUDE.md, README e a skill de pesquisa) passa a falar do Lab do Faísca e do ambiente Projeto psi | escolha do dono: nada do Planisfério é mexido ou publicado daqui por engano |

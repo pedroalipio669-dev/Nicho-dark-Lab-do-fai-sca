@@ -39,9 +39,13 @@ estilo_visual = "flat 2D cartoon illustration, clean bold outlines, bright satur
 largura = 1080
 altura = 1920
 fps = 30
-# Design do canal desde 2026-12-17, tirado do kit de design do dono (só o visual; a produção é a deste
-# projeto): legenda num balão de fala que sai do Faísca, letras Fredoka (balão) e Luckiest Guy (capa),
-# contorno e sombra dura em #1E1B2E e uma faixa escura embaixo.
+# Desde 2026-12-21, o design original do canal (o do kit do dono), desenhado em código, como o dono pediu:
+# fundo claro, gancho escrito na tela desde o primeiro quadro, passos numerados com cabeçalho e descrição,
+# desenhos animados de cada vídeo (módulo .py ao lado do roteiro), selos, rótulos, enquete SIM/NÃO, CTA,
+# transições de varredura e íris, loop no fim, o Faísca com o balão de fala e efeitos sonoros, sem música.
+# A capa é o primeiro quadro. Com modo = "imagens", volta às imagens geradas por IA (as opções abaixo de
+# fonte, capa_seg, gancho_na_tela, faixa_escura e volume_musica só valem nesse modo).
+modo = "animacao"                # animacao: o design do kit, desenhado em código | imagens: imagens geradas por IA
 legenda_estilo = "balao"         # balao: a frase inteira num balão de fala do mascote | faixa: poucas palavras por vez
 fonte = "Inter Display Black"    # legendas em faixa (arquivo em assets/fontes)
 fonte_titulo = "LuckiestGuy-Regular.ttf"  # letra da capa e do gancho (arquivo em assets/fontes)
@@ -57,6 +61,11 @@ volume_musica = 0.16
 sobra_final_seg = 0.8            # silêncio no fim para o vídeo não cortar a última palavra
 capa_seg = 0.6                   # cartão com o título no fim do vídeo; vira a capa no TikTok e no Instagram (0 = sem)
 gancho_na_tela = false           # true: a pergunta (o texto da capa) escrita na tela durante a cena 1, no lugar da legenda
+
+# O fim de todo vídeo do modo animação (o CTA, só na tela): cabeçalho e selo, como no kit.
+[video.animacao]
+titulo_fim = "MANDA ESSE VÍDEO!"
+selo_fim = "SEGUE O FAÍSCA!"
 
 # O balão de fala, como no kit: termina em x 612 e y 1440 (acima do título que as redes escrevem por
 # cima do vídeo), com o rabinho apontando para o rosto do Faísca. Medidas em pixels de um vídeo de

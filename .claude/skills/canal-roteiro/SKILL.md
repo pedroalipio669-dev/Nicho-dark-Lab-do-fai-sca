@@ -1,6 +1,6 @@
 ---
 name: canal-roteiro
-description: Escreve roteiros do canal dark no formato JSON do projeto (canais/<canal>/data/rascunhos/<id>.json), com gancho forte, fatos conferidos com fontes, prompts de imagem, mapas corretos e variação em relação aos vídeos anteriores, e valida com o studio. Use ao criar os vídeos do dia, quando o dono pedir um roteiro novo ou mudanças num roteiro.
+description: Escreve roteiros do canal dark no formato JSON do projeto (canais/<canal>/data/rascunhos/<id>.json), com gancho forte, fatos conferidos com fontes, prompts de imagem e mapas corretos (ou, no modo animação, os textos da tela e o módulo com os desenhos) e variação em relação aos vídeos anteriores, e valida com o studio. Use ao criar os vídeos do dia, quando o dono pedir um roteiro novo ou mudanças num roteiro.
 ---
 
 # Escrever um roteiro
@@ -16,10 +16,20 @@ description: Escreve roteiros do canal dark no formato JSON do projeto (canais/<
    preferência duas: enciclopédias, órgãos oficiais, universidades, imprensa reconhecida. Evite sites
    de curiosidades sem fonte. Fato que não se confirma sai do roteiro ou vira "dizem que", como lenda.
 
+## Dois modos de vídeo
+
+Veja `[video] modo` no `canais/<canal>/config.toml`:
+
+- **`"animacao"` (o Lab do Faísca):** o vídeo é desenhado em código, no design original do canal. Siga a
+  seção "Modo animação" no fim desta skill; as seções "Imagem de cada cena", "Mapas" e "Capa" não valem.
+- **`"imagens"` (ou sem `modo`):** imagens geradas por IA e mapas, com as seções abaixo.
+
+Gancho, fatos com fonte, legenda, hashtags e variação valem nos dois.
+
 ## Estrutura: 60 a 90 s, 6 a 10 cenas
 
 A faixa de duração vem de `duracao_alvo_seg` no `canais/<canal>/config.toml` (cerca de 2,6 palavras por segundo em
-português: 160 a 230 palavras).
+português: 160 a 230 palavras). No modo animação, a estrutura é outra (veja "Modo animação").
 
 - **Cena 1, o gancho (até 3 s; até 16 palavras, o ideal é até 12):** a promessa ou o choque do vídeo,
   sem introdução. "Neste vídeo..." e "Você sabia..." gastam o gancho. Use a skill `viral-hooks` para
@@ -144,6 +154,7 @@ Salve em `canais/<canal>/data/rascunhos/<id>.json`. O id usa letras minúsculas,
 | `hipotese` | o que este vídeo testa, quando for um dos 30% de teste |
 | `capa` | opcional: `{"texto": "Por que o Brasil tem *4 fusos*?", "cena": 2}` (veja "Capa") |
 | `pose`, `destaques` | opcionais, em cada cena, nos canais com mascote e balão (veja "Mascote e balão de fala") |
+| `tela`; `passo` e `enquete` nas cenas | só no modo animação (veja "Modo animação") |
 
 ## Validar
 
@@ -155,3 +166,122 @@ nos últimos vídeos). Se a trava de variação apontar semelhança com um víde
 a estrutura e o gancho; trocar sinônimos não basta.
 
 Ao usar uma pauta, marque-a como "roteiro" na coluna Status de `canais/<canal>/data/pautas.md`.
+
+## Modo animação
+
+Com `[video] modo = "animacao"`, cada quadro é desenhado em código, como nos vídeos que o Lab do Faísca já
+publicou: fundo claro com o cenário do assunto, desenhos que se mexem no meio da tela, as pílulas
+numeradas dos passos no topo, cabeçalho e descrição em cartões, selos, a enquete SIM/NÃO, o CTA, o Faísca
+com o balão de fala embaixo à direita e efeitos sonoros, sem música. Não há imagens geradas nem mapas, e
+a capa é o primeiro quadro (o gancho já escrito na tela).
+
+Cada vídeo tem dois arquivos em `canais/<canal>/data/rascunhos/`: `<id>.json` (o roteiro) e `<id>.py` (os
+desenhos). Modelos completos: `exemplos/roteiro-animacao.json` e `exemplos/roteiro-animacao.py` (a banguela
+na serra, o vídeo do kit de design do dono). O exemplo tem `"exemplo": true` e o `produzir` o recusa:
+copie, troque o id, tire essa marca e escreva o vídeo novo.
+
+### Estrutura: gancho, passos, enquete e fim
+
+Cada cena tem `passo`:
+
+- `"passo": 0`: o gancho, uma cena só, a pergunta ou o mito ("Você desce a serra na banguela pra
+  economizar gasolina... economiza mesmo?").
+- `"passo": 1` a `N`: os passos da resposta (o formato do canal usa 4; aceita de 2 a 5). Um passo pode
+  ter mais de uma cena. Cada passo é uma ideia: o consumo, a multa, o freio, o certo.
+- No último passo, uma cena com `"enquete": true`: a pergunta para comentar ("Você já desceu na
+  banguela? Comenta aí: sim ou não.").
+- `"passo": "fim"`: a última fala, curta, que emenda no começo do vídeo (o vídeo roda em loop): "Agora
+  você sabe o que acontece quando..." puxa de volta para a pergunta do gancho.
+
+A duração segue `duracao_alvo_seg` do config.
+
+### O que fica escrito na tela (`tela`)
+
+```json
+"tela": {
+  "gancho": {"pilula": "DESCE A SERRA NA BANGUELA PRA ECONOMIZAR...", "pergunta": "ECONOMIZA MESMO?",
+             "no_final": "NO FINAL: O QUE ACONTECE COM SEU FREIO!"},
+  "passos": [
+    {"pilula": "CONSUMO", "titulo": "O CONSUMO", "cor": "roxo",
+     "descricao": ["Engatado, a injeção *corta a gasolina*.", "Na banguela, ela *queima em marcha lenta*."],
+     "selo": {"texto": "GASTA MAIS!", "quando": "gasta", "ate": "engatado"},
+     "rotulos": [{"texto": "mito do tempo do carburador", "quando": "queimando+0.5", "pos": [230, 1176]}]}
+  ],
+  "enquete": "VOCÊ JÁ DESCEU NA BANGUELA?",
+  "fim": {"descricao": ["Vai pegar *estrada* no fim de ano?", "*Manda pra quem dirige*!"],
+          "selo": "SEGUE O FAÍSCA!"}
+}
+```
+
+| Campo | O que é |
+|---|---|
+| `gancho` | `pilula` (a situação, em cima), `pergunta` (2 ou 3 palavras em letra grande) e `no_final` (a promessa do fim do vídeo). Já aparecem no primeiro quadro: são a capa |
+| `passos[].pilula` | 1 ou 2 palavras curtas: as pílulas de todos os passos dividem a linha do topo |
+| `passos[].titulo` | o cabeçalho do passo |
+| `passos[].cor` | roxo, azul, vermelho, verde, cinza, laranja, amarelo ou `#RRGGBB`. Sem ela, a ordem é roxo, azul, vermelho, verde, cinza. Verde é bom para "o certo" |
+| `passos[].descricao` | 1 ou 2 linhas; `*palavras*` saem na cor do passo. O `validar` acusa a linha que não cabe |
+| `passos[].selo` | o carimbo do passo (até umas 20 letras): texto ou `{"texto", "quando", "ate", "cor", "tamanho"}` |
+| `passos[].rotulos` | textos pequenos que explicam partes do desenho: texto ou `{"texto", "quando", "ate", "pos": [x, y], "alvo": [x, y], "tamanho"}`. `pos` é o canto de cima à esquerda; com `alvo`, uma linha liga o rótulo ao ponto do desenho |
+| `enquete` | a pergunta do cartão SIM/NÃO (até umas 30 letras) |
+| `fim` | `descricao` (1 ou 2 linhas: o convite para mandar o vídeo), `selo` e, se quiser, `titulo`. Sem `selo` e `titulo`, valem os de `[video.animacao]` no config |
+
+`quando` e `ate` marcam quando o selo ou o rótulo entra e sai: uma palavra da fala daquele passo
+(`"gasta"`; `"engatado#2"`, a segunda vez; `"queimando+0.5"`, meio segundo depois) ou um número
+(segundos depois do começo do passo). Sem `quando`, o selo entra perto do meio do passo.
+
+Nas cenas, `pose` aceita "nome@palavra" para trocar a pose do Faísca quando a palavra é dita:
+`["apontando", "pensando@economiza"]`. Sem `@`, as poses dividem a cena em partes iguais; sem `pose`, o
+`studio` escolhe (e põe "pensando" na enquete). `destaques` funciona como no modo imagens. As cenas não
+têm `visual` nem `mapa`.
+
+### Os desenhos (`<id>.py`)
+
+O módulo é Python com os nomes abaixo já prontos (não precisa de `import`). Ele define:
+
+- `FUNDO = tela_svg('...')`: o cenário de todas as cenas, em SVG de 1080x1920 (a estrada na serra, a
+  cozinha, o céu). Claro e simples: os textos e os desenhos ficam por cima.
+- `gancho(q, t, c)`: o desenho do gancho. Precisa estar completo no primeiro quadro, que é a capa.
+- `passo_1(q, t, c)` até `passo_N(q, t, c)`: o desenho de cada passo.
+- Opcionais: `fim(q, t, c)` (sem ela, o fim repete o gancho, o que fecha o loop) e `sons(por)`.
+
+`q` é o quadro (imagem RGBA, já com o FUNDO), `t` é o segundo do vídeo e `c` é o passo: `c.ini`, `c.fim`,
+`c.cor`, `c.k` e `c.t("palavra")`, o segundo em que a palavra começa na fala do passo. As funções rodam em
+cada quadro: monte as peças (`png(svg(...))`) no começo do módulo, fora delas.
+
+| Nomes prontos | Para quê |
+|---|---|
+| `W`, `H`, `FPS`, `OUT`, `OUTC`, `LARANJA`, `AZUL`, `ROXO`, `VERMELHO`, `VERDE`, `CINZA`, `AMARELO`, `CORES`, `rgb()` | medidas e as cores do design (`OUT` é o contorno escuro de tudo) |
+| `T("palavra")`, `S[k]`, `S["fim"]`, `FIM`, `PASSOS`, `PASSO[k]` | tempos: a palavra em toda a fala, o começo de cada passo e do CTA, o fim do vídeo, o número de passos e o `c` de cada passo (útil em `sons`) |
+| `svg(w, h, corpo)`, `png(codigo)`, `tela_svg`, `esc` | desenhar em SVG e virar imagem (com cache) |
+| `colar(q, img, cx, cy, escala, rot, alfa)`, `blit`, `misturar`, `com_alfa`, `sobre(q)` | pôr as peças no quadro (`with sobre(q) as d:` desenha com o ImageDraw por cima) |
+| `pop`, `popout`, `janela`, `tremida`, `ease_out_back`, `ease_out_cubic`, `ease_in_out`, `ease_in`, `ease_in_out_sine`, `clamp`, `lerp` | movimento: entrar com pulinho, sair, tremer, suavizar |
+| `setas`, `nuvens`, `brilhos`, `rotulo`, `selo`, `rotulo_em`, `selo_em`, `fredoka`, `luckiest`, `VEU`, `ESCURO` | peças do design: setas grossas, nuvens que andam, estrelinhas, rótulos e selos extras, as fontes, o véu branco que clareia o fundo nos passos |
+| `ICONE["nome"]` | ícones do canal (`canais/<canal>/marca/icones/`): compartilhar, x, certo, pergunta, carro, termometro, brilho, bum, fumaca, poeira |
+| `Image`, `ImageDraw`, `ImageFilter`, `np`, `math`, `random` | Pillow, numpy e o Python de sempre |
+| `blip`, `click`, `chime`, `ping`, `thump`, `boom`, `whoomp`, `twang`, `hiss`, `jet`, `power_down`, `sizzle`, `zap`, `plop`, `cheer`, `gasp`... | efeitos sonoros sintetizados (a lista completa está em `studio/efeitos.py`) |
+
+Em `sons(por)`, `por(som, segundo)` põe um efeito no vídeo. Os sons do design (transições, pílulas, selos,
+rótulos, enquete, CTA, trocas de pose) o `studio` já põe: o módulo só acrescenta os dos desenhos. Deixe
+os efeitos baixos (volume até uns 0,1): a voz precisa ficar pelo menos 10 dB acima, e o `produzir` avisa
+onde não ficou.
+
+Regras do design:
+
+- O desenho do passo fica no meio da tela, entre y 560 e 1450 mais ou menos: em cima ficam as pílulas, o
+  cabeçalho e a descrição; embaixo, a faixa escura, o selo e o Faísca à direita.
+- O movimento acompanha a fala: cada peça entra quando a palavra dela é dita (`c.t("corta")`).
+- Cada vídeo tem desenhos próprios, feitos para o assunto (regra 2, variação de verdade). Não reaproveite
+  o módulo de outro vídeo trocando só os nomes.
+- Só desenhos feitos em código e os ícones do canal: nada de logotipos, marcas, personagens de outros
+  criadores ou fotos (regra 5).
+
+### Conferir antes de pedir a narração
+
+1. `python -m studio validar canais/<canal>/data/rascunhos/<id>.json` confere o campo `tela`, a ordem dos
+   passos, as palavras de `quando`, `ate` e `pose@`, se os textos cabem, e desenha um quadro de cada parte
+   com o módulo. Erro no módulo aparece com o nome da função e a linha.
+2. `python -m studio previa canais/<canal>/data/rascunhos/<id>.json` salva a folha com os quadros principais
+   em `producao/<canal>/<id>/previa/folha.png`, com os tempos estimados. Olhe a folha: textos legíveis,
+   desenhos no lugar, nada escondido atrás do Faísca ou do balão. `--quadros 0,4.5,12` escolhe os
+   segundos. Com a narração gravada, `--audio <mp3>` usa os tempos reais, e `--audio <mp3> --video` faz o
+   vídeo inteiro com som (`previa.mp4`), sem registrar nada.

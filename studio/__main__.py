@@ -64,6 +64,12 @@ def _novo_canal(nome: str) -> int:
     return 0
 
 
+def _pasta_do_roteiro(r: dict) -> Path:
+    """producao/<canal>/<id do roteiro> (ou /rascunho, se o id ainda não for válido)."""
+    vid = str(r.get("id") or "")
+    return config.PRODUCAO / (vid if re.fullmatch(r"[a-z0-9][a-z0-9-]{2,60}", vid) else "rascunho")
+
+
 def _situacao(cfg: dict) -> None:
     c = cfg.get("canal", {})
     print(f"Canal: {config.CANAL} ({c.get('nome', '')}, {c.get('idioma', '')}, {c.get('nicho', '')})")
@@ -100,6 +106,14 @@ def main(argv: list[str] | None = None) -> int:
 
     s = sub.add_parser("validar", help="confere um roteiro sem produzir")
     s.add_argument("roteiro")
+
+    s = sub.add_parser("previa", help="modo animação: folha com os quadros principais do vídeo (ou, com --audio "
+                       "e --video, o vídeo inteiro) para conferir, sem registrar nada")
+    s.add_argument("roteiro")
+    s.add_argument("--audio", help="narração em MP3 ou WAV: usa o tempo real de cada palavra")
+    s.add_argument("--tempos", help="opcional, com --audio: JSON com o tempo de cada palavra, se já tiver")
+    s.add_argument("--video", action="store_true", help="com --audio: o vídeo inteiro, com os sons")
+    s.add_argument("--quadros", help="segundos dos quadros da folha, separados por vírgula (ex.: 0,5.5,12)")
 
     s = sub.add_parser("narracao", help="texto exato da narração, para gravar fora do programa (ex.: no site "
                        "da ElevenLabs) e voltar com produzir --audio")
@@ -189,6 +203,12 @@ def main(argv: list[str] | None = None) -> int:
             r = roteiro.carregar(a.roteiro)
             erros, avisos = roteiro.validar(r, cfg, producao.historico(r.get("id")))
             erros = producao.erros_de_canal(r, Path(a.roteiro), cfg) + erros
+            if producao.modo(cfg) == "animacao":  # confere a tela e desenha um quadro de cada parte
+                from . import animacao
+                poses = producao.poses_por_nome(producao.mascote_do_canal(cfg, Path(a.roteiro).parent))
+                erros_anim, avisos_anim = animacao.validar(r, cfg, Path(a.roteiro), poses, ensaio=True,
+                                                           pasta=_pasta_do_roteiro(r))
+                erros, avisos = erros + erros_anim, avisos + avisos_anim
             print(f"Duração estimada: {roteiro.duracao_estimada(r):.0f} s")
             for e in erros:
                 print(f"ERRO: {e}")
@@ -196,14 +216,45 @@ def main(argv: list[str] | None = None) -> int:
                 print(f"aviso: {v}")
             print("Roteiro aprovado na validação." if not erros else "Corrija os erros e valide de novo.")
             return 1 if erros else 0
+        elif a.cmd == "previa":
+            from . import animacao, producao, roteiro, sincronia
+            if producao.modo(cfg) != "animacao":
+                raise ErroAPI("A prévia é do modo animação ([video] modo = \"animacao\" no config.toml). No modo "
+                              "imagens, confira os mapas com python -m studio mapa.")
+            r = roteiro.carregar(a.roteiro)
+            caminho = Path(a.roteiro)
+            poses = producao.poses_por_nome(producao.mascote_do_canal(cfg, caminho.parent))
+            palavras, narr = None, None
+            if a.audio:
+                narr = Path(a.audio)
+                if a.tempos:
+                    palavras = json.loads(Path(a.tempos).read_text(encoding="utf-8"))
+                else:
+                    palavras, avisos_sinc = sincronia.alinhar(narr, roteiro.narracao(r))
+                    for v in avisos_sinc:
+                        print(f"aviso: {v}")
+            elif a.video:
+                raise ErroAPI("O vídeo da prévia precisa da narração: use --audio <narracao.mp3> com --video.")
+            quadros = [float(x.replace(",", ".")) for x in a.quadros.split(";" if ";" in a.quadros else ",")
+                       if x.strip()] if a.quadros else None
+            res = animacao.previa(r, caminho, cfg, poses, _pasta_do_roteiro(r) / "previa", palavras, narr,
+                                  video=a.video, instantes=quadros)
+            if a.video:
+                print(f"Vídeo da prévia: {_caminho(res['video'])} ({res['duracao']:.1f} s)")
+                for v in res["avisos"]:
+                    print(f"aviso: {v}")
+            else:
+                print(f"Folha da prévia: {_caminho(res['folha'])} (quadros em "
+                      f"{', '.join(f'{t:g}' for t in res['instantes'])} s; o vídeo terá uns {res['duracao']:.0f} s)")
+                if not a.audio:
+                    print("Os tempos são estimados: com a narração gravada, use --audio para ver os tempos reais.")
         elif a.cmd == "mapa":
             from . import capa, mapas, roteiro
             r = roteiro.carregar(a.roteiro)
             # com o gancho, os nomes do mapa da cena 1 desviam do texto escrito na tela (como na produção)
             gancho = (capa.area_do_gancho(capa.texto(r), cfg["video"])
                       if cfg["video"].get("gancho_na_tela") and len(r["cenas"]) > 1 else None)
-            vid = str(r.get("id") or "")
-            pasta = config.PRODUCAO / (vid if re.fullmatch(r"[a-z0-9][a-z0-9-]{2,60}", vid) else "rascunho") / "previa"
+            pasta = _pasta_do_roteiro(r) / "previa"
             feitos = 0
             for i, c in enumerate(r["cenas"], 1):
                 if c.get("mapa") is not None and a.cena in (None, i):
