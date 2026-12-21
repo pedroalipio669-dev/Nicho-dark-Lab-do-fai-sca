@@ -117,6 +117,8 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
 
 | Hipótese | Variável | Vídeos | Resultado parcial |
 |---|---|---|---|
+| "Para que serve X?", sobre um detalhe de um objeto comum, segura mais gente no começo e traz mais views da busca que o mito-vs-fato (padrão viral da pesquisa de 2026-12-21: "Para que serve o L do câmbio automático?", 3,3 milhões em 3 dias) | formato: explicacao | pauta de 26/12 (recirculação do ar) | ainda sem vídeo |
+| Comparação com a resposta só no fim segura mais gente até o fim e rende mais votos na enquete que o mito-vs-fato (padrão viral da mesma pesquisa: quiz dos carros clássicos, 1,5 milhão) | formato: comparacao | pauta de 28/12 (ar-condicionado ou janela) | ainda sem vídeo |
 
 ## Histórico de decisões
 

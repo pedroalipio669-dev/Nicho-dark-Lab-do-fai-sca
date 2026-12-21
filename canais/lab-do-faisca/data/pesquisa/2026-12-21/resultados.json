@@ -1,0 +1,762 @@
+{
+ "mercados": [
+  {
+   "mercado": "pt-BR",
+   "nota_media_top": 69.6,
+   "rpm_shorts": 0.04,
+   "melhores_nichos": [
+    "geografia",
+    "corpo-humano",
+    "curiosidades",
+    "ciencia",
+    "estoicismo"
+   ],
+   "pct_fora_do_idioma": 0.3508771929824561
+  }
+ ],
+ "combinacoes": [
+  {
+   "nicho": "geografia",
+   "nome": "Geografia e países",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 10,
+   "fora_do_idioma": 15,
+   "mediana_views": 736233.5,
+   "mediana_views_dia": 107388.65779984702,
+   "pct_canais_pequenos": 0.5,
+   "pct_canais_novos": 0.7,
+   "mediana_viralidade": 72.99353466617927,
+   "diversidade": 0.8,
+   "engajamento": 0.018518009784826935,
+   "exemplos": [
+    {
+     "id": "G-7L2bYMM14",
+     "titulo": "E se o Brasil virasse Argentina? 🇧🇷🇦🇷",
+     "canal": "Por Trás da Coisa",
+     "views": 1178759,
+     "inscritos": 4490,
+     "idade_canal_dias": 3749
+    },
+    {
+     "id": "FXx8A2psY80",
+     "titulo": "E se cada país encolhesse 10 km por dia? #curiosidades",
+     "canal": "Tio do Mapa",
+     "views": 694412,
+     "inscritos": 4980,
+     "idade_canal_dias": 69
+    },
+    {
+     "id": "0QPqr9MoNsI",
+     "titulo": "O ano novo chega quatro vezes no Brasil 🎆",
+     "canal": "Geopaís",
+     "views": 832847,
+     "inscritos": 2910,
+     "idade_canal_dias": 59
+    }
+   ],
+   "componentes": {
+    "demanda": 0.894,
+    "abertura": 0.58,
+    "viralidade": 0.986,
+    "diversidade": 0.8,
+    "monetizacao": 0.5
+   },
+   "nota": 74.1,
+   "receita_30d_video_topo_us": 128.86638935981642
+  },
+  {
+   "nicho": "corpo-humano",
+   "nome": "Corpo humano",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 20,
+   "fora_do_idioma": 5,
+   "mediana_views": 405565.0,
+   "mediana_views_dia": 49484.522773982884,
+   "pct_canais_pequenos": 0.55,
+   "pct_canais_novos": 0.6,
+   "mediana_viralidade": 64.33014312137297,
+   "diversidade": 0.95,
+   "engajamento": 0.021389131559495247,
+   "exemplos": [
+    {
+     "id": "8KA2yusKFOs",
+     "titulo": "Arrancar um cabelo branco faz nascer dois? #shorts",
+     "canal": "Por Dentro do Corpo",
+     "views": 182934,
+     "inscritos": 545,
+     "idade_canal_dias": 76
+    },
+    {
+     "id": "IebEwQLCono",
+     "titulo": "O Que Acontece no Seu Corpo Quando Você Beija? 😳",
+     "canal": "The Body Explained",
+     "views": 1153572,
+     "inscritos": 2880,
+     "idade_canal_dias": 85
+    },
+    {
+     "id": "N22DYaBneDQ",
+     "titulo": "O que acontece no seu corpo quando você se corta? 🩸🔬#corpohumano #curiosidades #ciencia #biologia",
+     "canal": "UAU",
+     "views": 1578051,
+     "inscritos": 3310,
+     "idade_canal_dias": 51
+    }
+   ],
+   "componentes": {
+    "demanda": 0.778,
+    "abertura": 0.57,
+    "viralidade": 0.949,
+    "diversidade": 0.95,
+    "monetizacao": 0.5
+   },
+   "nota": 71.3,
+   "receita_30d_video_topo_us": 59.381427328779466
+  },
+  {
+   "nicho": "curiosidades",
+   "nome": "Curiosidades e fatos",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 19,
+   "fora_do_idioma": 6,
+   "mediana_views": 3536303,
+   "mediana_views_dia": 218900.4453811079,
+   "pct_canais_pequenos": 0.15789473684210525,
+   "pct_canais_novos": 0.3157894736842105,
+   "mediana_viralidade": 72.17955032119914,
+   "diversidade": 1.0,
+   "engajamento": 0.016974162401254902,
+   "exemplos": [
+    {
+     "id": "ZFCJMWWiTJY",
+     "titulo": "O piso que a visita queria #horta #curiosidades #animation #agro",
+     "canal": "Horta Explicada",
+     "views": 3204749,
+     "inscritos": 9630,
+     "idade_canal_dias": 39
+    },
+    {
+     "id": "dtFtUi1DTKk",
+     "titulo": "Ele criou Tuneis Embaixo de um exercito # #curiosidades#guerra",
+     "canal": "Juca Aceita",
+     "views": 3627388,
+     "inscritos": 6510,
+     "idade_canal_dias": 139
+    },
+    {
+     "id": "WgkuY-Ng9VQ",
+     "titulo": "Como MOANA virou um filme de verdade? #curiosidades #fatoscuriosos #vocêsabia",
+     "canal": "olerdão",
+     "views": 4015557,
+     "inscritos": 7300,
+     "idade_canal_dias": 51
+    }
+   ],
+   "componentes": {
+    "demanda": 1.0,
+    "abertura": 0.221,
+    "viralidade": 0.983,
+    "diversidade": 1.0,
+    "monetizacao": 0.5
+   },
+   "nota": 70.3,
+   "receita_30d_video_topo_us": 262.6805344573295
+  },
+  {
+   "nicho": "ciencia",
+   "nome": "Ciência",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 10,
+   "fora_do_idioma": 15,
+   "mediana_views": 1692935.0,
+   "mediana_views_dia": 112961.1798004703,
+   "pct_canais_pequenos": 0.3,
+   "pct_canais_novos": 0.2,
+   "mediana_viralidade": 72.96094175366724,
+   "diversidade": 1.0,
+   "engajamento": 0.02145604715876996,
+   "exemplos": [
+    {
+     "id": "0SSa5jGfxao",
+     "titulo": "Ele entortou a asa nova do avião… e o chefe surtou #shorts #aviation #engenharia #curiosidades",
+     "canal": "Curiosidades e Demais",
+     "views": 887353,
+     "inscritos": 4320,
+     "idade_canal_dias": 5735
+    },
+    {
+     "id": "fDbJb_aRDek",
+     "titulo": "Existe Outro Você Vendo Isso Agora... [4K]🪞🌌 #ciência #física #universo #astronomia #curiosidades",
+     "canal": "Ciência Cósmica",
+     "views": 1144464,
+     "inscritos": 8720,
+     "idade_canal_dias": 1602
+    },
+    {
+     "id": "N22DYaBneDQ",
+     "titulo": "O que acontece no seu corpo quando você se corta? 🩸🔬#corpohumano #curiosidades #ciencia #biologia",
+     "canal": "UAU",
+     "views": 1578051,
+     "inscritos": 3310,
+     "idade_canal_dias": 51
+    }
+   ],
+   "componentes": {
+    "demanda": 0.901,
+    "abertura": 0.26,
+    "viralidade": 0.986,
+    "diversidade": 1.0,
+    "monetizacao": 0.5
+   },
+   "nota": 68.3,
+   "receita_30d_video_topo_us": 135.55341576056435
+  },
+  {
+   "nicho": "estoicismo",
+   "nome": "Estoicismo e mentalidade",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 13,
+   "fora_do_idioma": 12,
+   "mediana_views": 162355,
+   "mediana_views_dia": 11276.100060524122,
+   "pct_canais_pequenos": 0.7692307692307693,
+   "pct_canais_novos": 0.3076923076923077,
+   "mediana_viralidade": 76.44563106796116,
+   "diversidade": 0.7692307692307693,
+   "engajamento": 0.030149979982137906,
+   "exemplos": [
+    {
+     "id": "KxRx3Of5OPA",
+     "titulo": "A vida estóica, na prática",
+     "canal": "ShortzHistória",
+     "views": 381874,
+     "inscritos": 447,
+     "idade_canal_dias": 62
+    },
+    {
+     "id": "s0AOhNumA0g",
+     "titulo": "Você se casou? #estoicismo #frases #maturidadeplena",
+     "canal": "O FIM DA SUBMISSÃO ",
+     "views": 548828,
+     "inscritos": 2060,
+     "idade_canal_dias": 735
+    },
+    {
+     "id": "f3jiiIBEfMY",
+     "titulo": "Nunca Implore Por Essas 3 Coisas (A Última Dói) | Estoicismo #shorts",
+     "canal": "Silêncio Estoico BR",
+     "views": 162355,
+     "inscritos": 1620,
+     "idade_canal_dias": 30
+    }
+   ],
+   "componentes": {
+    "demanda": 0.558,
+    "abertura": 0.585,
+    "viralidade": 1.0,
+    "diversidade": 0.769,
+    "monetizacao": 0.5
+   },
+   "nota": 64.1,
+   "receita_30d_video_topo_us": 13.531320072628947
+  },
+  {
+   "nicho": "futebol",
+   "nome": "Futebol e esportes",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 25,
+   "fora_do_idioma": 0,
+   "mediana_views": 914520,
+   "mediana_views_dia": 62166.734783762826,
+   "pct_canais_pequenos": 0.2,
+   "pct_canais_novos": 0.48,
+   "mediana_viralidade": 39.89232686980609,
+   "diversidade": 0.76,
+   "engajamento": 0.021034975263075233,
+   "exemplos": [
+    {
+     "id": "2AzMysHnJUM",
+     "titulo": "O drible do Neymar que deixou o Depay sem reação 🤯 #curiosidades",
+     "canal": "DaniGol",
+     "views": 5133576,
+     "inscritos": 6990,
+     "idade_canal_dias": 359
+    },
+    {
+     "id": "sAgfGvqt344",
+     "titulo": "Do gol do de chinelo ao campo de futebol⚽🥅",
+     "canal": "Dog Mostra Como",
+     "views": 1168518,
+     "inscritos": 4780,
+     "idade_canal_dias": 33
+    },
+    {
+     "id": "qeBGrNtru04",
+     "titulo": "#futebol #curiosidades #sergioramos",
+     "canal": "Caius_B Shorts",
+     "views": 854625,
+     "inscritos": 8670,
+     "idade_canal_dias": 435
+    }
+   ],
+   "componentes": {
+    "demanda": 0.812,
+    "abertura": 0.312,
+    "viralidade": 0.81,
+    "diversidade": 0.76,
+    "monetizacao": 0.5
+   },
+   "nota": 61.9,
+   "receita_30d_video_topo_us": 74.60008174051539
+  },
+  {
+   "nicho": "carros",
+   "nome": "Carros e máquinas",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 22,
+   "fora_do_idioma": 3,
+   "mediana_views": 1398002.5,
+   "mediana_views_dia": 94548.90031786781,
+   "pct_canais_pequenos": 0.18181818181818182,
+   "pct_canais_novos": 0.13636363636363635,
+   "mediana_viralidade": 29.1627053281102,
+   "diversidade": 0.9090909090909091,
+   "engajamento": 0.025918431528008913,
+   "exemplos": [
+    {
+     "id": "HXLJEebGoIw",
+     "titulo": "Acelerador travou no fundo? NUNCA tente desligar o carro pela chave #curiosidades #animação",
+     "canal": "O Mundo Não É Um Morango",
+     "views": 1407159,
+     "inscritos": 3060,
+     "idade_canal_dias": 4477
+    },
+    {
+     "id": "KufoYWqsxek",
+     "titulo": "O capô abriu na rodovia? NUNCA crave o freio #curiosidades #sobrevivencia #animação",
+     "canal": "O Mundo Não É Um Morango",
+     "views": 1026970,
+     "inscritos": 3060,
+     "idade_canal_dias": 4477
+    },
+    {
+     "id": "QDdORsMM5hI",
+     "titulo": "✅ACF: CARROS ANTIGOS NÃO VÃO AGUENTAR A NOVA GASOLINA. #carros #motor #gasolina #acf #shorts",
+     "canal": "AUTOLOVERS",
+     "views": 1024223,
+     "inscritos": 3780,
+     "idade_canal_dias": 1477
+    }
+   ],
+   "componentes": {
+    "demanda": 0.875,
+    "abertura": 0.164,
+    "viralidade": 0.72,
+    "diversidade": 0.909,
+    "monetizacao": 0.5
+   },
+   "nota": 60.2,
+   "receita_30d_video_topo_us": 113.45868038144137
+  },
+  {
+   "nicho": "animais",
+   "nome": "Animais",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 17,
+   "fora_do_idioma": 8,
+   "mediana_views": 3139864,
+   "mediana_views_dia": 151669.25129605536,
+   "pct_canais_pequenos": 0.058823529411764705,
+   "pct_canais_novos": 0.058823529411764705,
+   "mediana_viralidade": 42.79231067961165,
+   "diversidade": 0.7647058823529411,
+   "engajamento": 0.02266408722278452,
+   "exemplos": [
+    {
+     "id": "7uiPpIMpdKU",
+     "titulo": "devo sair da água se encontrar esses animais?",
+     "canal": "bichotopia",
+     "views": 1789634,
+     "inscritos": 5000,
+     "idade_canal_dias": 66
+    }
+   ],
+   "componentes": {
+    "demanda": 0.945,
+    "abertura": 0.059,
+    "viralidade": 0.831,
+    "diversidade": 0.765,
+    "monetizacao": 0.5
+   },
+   "nota": 59.9,
+   "receita_30d_video_topo_us": 182.00310155526643
+  },
+  {
+   "nicho": "espaco",
+   "nome": "Espaço e universo",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 23,
+   "fora_do_idioma": 2,
+   "mediana_views": 195942,
+   "mediana_views_dia": 16284.654737180374,
+   "pct_canais_pequenos": 0.4782608695652174,
+   "pct_canais_novos": 0.6956521739130435,
+   "mediana_viralidade": 12.940903387703889,
+   "diversidade": 0.6956521739130435,
+   "engajamento": 0.0306993867834263,
+   "exemplos": [
+    {
+     "id": "EYDrfNhFq1I",
+     "titulo": "3 Astronautas Voltaram à Terra. Nenhum Estava Vivo.",
+     "canal": "Cosmos Infinito",
+     "views": 1971050,
+     "inscritos": 5600,
+     "idade_canal_dias": 35
+    },
+    {
+     "id": "fDbJb_aRDek",
+     "titulo": "Existe Outro Você Vendo Isso Agora... [4K]🪞🌌 #ciência #física #universo #astronomia #curiosidades",
+     "canal": "Ciência Cósmica",
+     "views": 1144449,
+     "inscritos": 8720,
+     "idade_canal_dias": 1602
+    },
+    {
+     "id": "amwcldw60QI",
+     "titulo": "O NOVO TELESCÓPIO DA NASA MOSTROU O UNIVERSO COMO NUNCA VIMOS ANTES! 🌌 #nasa #universo",
+     "canal": "Ponto de Singularidade",
+     "views": 371094,
+     "inscritos": 1040,
+     "idade_canal_dias": 551
+    }
+   ],
+   "componentes": {
+    "demanda": 0.613,
+    "abertura": 0.565,
+    "viralidade": 0.491,
+    "diversidade": 0.696,
+    "monetizacao": 0.5
+   },
+   "nota": 56.8,
+   "receita_30d_video_topo_us": 19.54158568461645
+  },
+  {
+   "nicho": "tecnologia-ia",
+   "nome": "Tecnologia e IA",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 10,
+   "fora_do_idioma": 14,
+   "mediana_views": 908003.5,
+   "mediana_views_dia": 104227.04665917836,
+   "pct_canais_pequenos": 0.1,
+   "pct_canais_novos": 0.0,
+   "mediana_viralidade": 33.975067183708994,
+   "diversidade": 0.7,
+   "engajamento": 0.04828022123447472,
+   "exemplos": [
+    {
+     "id": "rZzxtgNNMDE",
+     "titulo": "Esse bichinho apareceu no seu WhatsApp? Cuidado com o Muse, a IA da Meta",
+     "canal": "Mateus Oliveira",
+     "views": 836477,
+     "inscritos": 3990,
+     "idade_canal_dias": 4144
+    }
+   ],
+   "componentes": {
+    "demanda": 0.889,
+    "abertura": 0.06,
+    "viralidade": 0.764,
+    "diversidade": 0.7,
+    "monetizacao": 0.5
+   },
+   "nota": 56.6,
+   "receita_30d_video_topo_us": 125.07245599101404
+  },
+  {
+   "nicho": "dinheiro",
+   "nome": "Dinheiro e economia",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": true,
+   "videos": 25,
+   "fora_do_idioma": 0,
+   "mediana_views": 28359,
+   "mediana_views_dia": 5343.727135560832,
+   "pct_canais_pequenos": 0.72,
+   "pct_canais_novos": 0.52,
+   "mediana_viralidade": 11.659097744360903,
+   "diversidade": 0.64,
+   "engajamento": 0.023604954301538836,
+   "exemplos": [
+    {
+     "id": "Crexvc_Q6BM",
+     "titulo": "Como juntar dinheiro em casal durante 12 meses? #educaçãofinanceira #rendaextra #dinheiro #grana",
+     "canal": "Luiz Brasilense",
+     "views": 599006,
+     "inscritos": 1420,
+     "idade_canal_dias": 107
+    },
+    {
+     "id": "eUfWZGK7Usc",
+     "titulo": "Desafio para casais: juntar R$ 10 mil em 2027! #educaçãofinanceira #viagem #desafiosdeeconomia",
+     "canal": "Luiz Brasilense",
+     "views": 90573,
+     "inscritos": 1420,
+     "idade_canal_dias": 107
+    },
+    {
+     "id": "jtmywr-EUXI",
+     "titulo": "Como juntar R$ 6.890 em 2027 começando com apenas R$ 5? #educaçãofinanceira #investimentocerto",
+     "canal": "Luiz Brasilense",
+     "views": 82070,
+     "inscritos": 1420,
+     "idade_canal_dias": 107
+    }
+   ],
+   "componentes": {
+    "demanda": 0.447,
+    "abertura": 0.64,
+    "viralidade": 0.462,
+    "diversidade": 0.64,
+    "monetizacao": 0.5
+   },
+   "nota": 52.7,
+   "receita_30d_video_topo_us": 6.412472562672999
+  },
+  {
+   "nicho": "luxo",
+   "nome": "Luxo e bilionários",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 7,
+   "fora_do_idioma": 18,
+   "mediana_views": 651162,
+   "mediana_views_dia": 39108.977189258665,
+   "pct_canais_pequenos": 0.2857142857142857,
+   "pct_canais_novos": 0.2857142857142857,
+   "mediana_viralidade": 1.6719117647058823,
+   "diversidade": 1.0,
+   "engajamento": 0.041036939733743824,
+   "exemplos": [
+    {
+     "id": "Rp5S87UVYbA",
+     "titulo": "Top 15 brasileiros mais ricos de 2026 #ranking #dinheiro #sucesso #bilionários",
+     "canal": "the animathor",
+     "views": 594553,
+     "inscritos": 1680,
+     "idade_canal_dias": 119
+    },
+    {
+     "id": "la5OyAkrsZ8",
+     "titulo": "O mundo onde todos são bilionários… menos eu 😳 #shorts",
+     "canal": "O Fiasco ",
+     "views": 259440,
+     "inscritos": 1230,
+     "idade_canal_dias": 43
+    }
+   ],
+   "componentes": {
+    "demanda": 0.743,
+    "abertura": 0.286,
+    "viralidade": 0.0,
+    "diversidade": 1.0,
+    "monetizacao": 0.5
+   },
+   "nota": 49.4,
+   "receita_30d_video_topo_us": 46.93077262711039
+  },
+  {
+   "nicho": "historia",
+   "nome": "História",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 24,
+   "fora_do_idioma": 1,
+   "mediana_views": 220562.0,
+   "mediana_views_dia": 23045.544545778597,
+   "pct_canais_pequenos": 0.3333333333333333,
+   "pct_canais_novos": 0.2916666666666667,
+   "mediana_viralidade": 6.337521309760435,
+   "diversidade": 0.6666666666666666,
+   "engajamento": 0.045277852591930484,
+   "exemplos": [
+    {
+     "id": "zQguFZVwMZs",
+     "titulo": "O Duelo de Snipers Que Virou História #curiosidades #historias #carloshathcock",
+     "canal": "Wiki Viki Clips",
+     "views": 2666617,
+     "inscritos": 5590,
+     "idade_canal_dias": 13
+    },
+    {
+     "id": "I8gwTpn8y-g",
+     "titulo": "O que acharam dessa história? #alberteinstein #curiosidades",
+     "canal": "CortesCientíficos",
+     "views": 2224774,
+     "inscritos": 9860,
+     "idade_canal_dias": 3407
+    },
+    {
+     "id": "nHGloeBph-A",
+     "titulo": "De onde veio o seu sobrenome? #Mapa #Geografia #História #Curiosidades ￼",
+     "canal": "zoom no mapa",
+     "views": 161420,
+     "inscritos": 5830,
+     "idade_canal_dias": 13
+    }
+   ],
+   "componentes": {
+    "demanda": 0.665,
+    "abertura": 0.317,
+    "viralidade": 0.3,
+    "diversidade": 0.667,
+    "monetizacao": 0.5
+   },
+   "nota": 49.0,
+   "receita_30d_video_topo_us": 27.654653454934316
+  },
+  {
+   "nicho": "terror",
+   "nome": "Histórias de terror e lendas",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": true,
+   "videos": 15,
+   "fora_do_idioma": 10,
+   "mediana_views": 1051445,
+   "mediana_views_dia": 55841.934476576746,
+   "pct_canais_pequenos": 0.0,
+   "pct_canais_novos": 0.06666666666666667,
+   "mediana_viralidade": 8.975960784313726,
+   "diversidade": 0.6666666666666666,
+   "engajamento": 0.030603165171751417,
+   "exemplos": [],
+   "componentes": {
+    "demanda": 0.796,
+    "abertura": 0.027,
+    "viralidade": 0.391,
+    "diversidade": 0.667,
+    "monetizacao": 0.5
+   },
+   "nota": 47.1,
+   "receita_30d_video_topo_us": 67.01032137189209
+  },
+  {
+   "nicho": "psicologia",
+   "nome": "Psicologia e comportamento",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 14,
+   "fora_do_idioma": 11,
+   "mediana_views": 1501.0,
+   "mediana_views_dia": 265.04614013720413,
+   "pct_canais_pequenos": 0.9285714285714286,
+   "pct_canais_novos": 0.5714285714285714,
+   "mediana_viralidade": 8.949805992742078,
+   "diversidade": 0.8571428571428571,
+   "engajamento": 0.03365912263316605,
+   "exemplos": [
+    {
+     "id": "1kQtFDEJD3c",
+     "titulo": "FATOS DA PSICOLOGIA QUE VÃO TE SURPREENDER #psicologia #comportamentohumano  #reflexão",
+     "canal": "Outromente",
+     "views": 145825,
+     "inscritos": 8090,
+     "idade_canal_dias": 166
+    },
+    {
+     "id": "MfDQNHwNTYs",
+     "titulo": "FATOS DA PSICOLOGIA QUE VÃO TE SURPREENDER #psicologia #comportamentohumano  #reflexão",
+     "canal": "Outromente",
+     "views": 78790,
+     "inscritos": 8090,
+     "idade_canal_dias": 166
+    },
+    {
+     "id": "WjwiZGmt3P0",
+     "titulo": "-fatos psicológicos- 🙃",
+     "canal": "Ranny!!💞",
+     "views": 31564,
+     "inscritos": 6300,
+     "idade_canal_dias": 36
+    }
+   ],
+   "componentes": {
+    "demanda": 0.0,
+    "abertura": 0.786,
+    "viralidade": 0.391,
+    "diversidade": 0.857,
+    "monetizacao": 0.5
+   },
+   "nota": 44.1,
+   "receita_30d_video_topo_us": 0.31805536816464497
+  },
+  {
+   "nicho": "misterios",
+   "nome": "Mistérios não resolvidos",
+   "mercado": "pt-BR",
+   "rpm_shorts": 0.04,
+   "sensivel": false,
+   "videos": 5,
+   "fora_do_idioma": 20,
+   "mediana_views": 19710,
+   "mediana_views_dia": 744.2415664060592,
+   "pct_canais_pequenos": 0.4,
+   "pct_canais_novos": 0.6,
+   "mediana_viralidade": 1.6703389830508475,
+   "diversidade": 1.0,
+   "engajamento": 0.06336884830035515,
+   "exemplos": [
+    {
+     "id": "TnwQ_V6MJHk",
+     "titulo": "O maior mistério do Red Dead 2 apareceu no GTA 6 😳 #shorts",
+     "canal": "Bug Na Matrix",
+     "views": 41851,
+     "inscritos": 161,
+     "idade_canal_dias": 53
+    },
+    {
+     "id": "LSnOQAs7lcQ",
+     "titulo": "ESCOLA ASSOMBRADA !! #casosreais #mistérios #mistériosnãoresolvidos #sobrenatural #fantasmas #medo",
+     "canal": "1914AC",
+     "views": 7995,
+     "inscritos": 71,
+     "idade_canal_dias": 39
+    }
+   ],
+   "componentes": {
+    "demanda": 0.153,
+    "abertura": 0.48,
+    "viralidade": 0.0,
+    "diversidade": 1.0,
+    "monetizacao": 0.5
+   },
+   "nota": 36.6,
+   "receita_30d_video_topo_us": 0.893089879687271
+  }
+ ]
+}
