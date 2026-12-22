@@ -80,8 +80,8 @@ formatos dele; as de imagens e mapas, só no modo imagens):
 
 - **Três vídeos no YouTube em menos de 24 h:** o plano grátis do Buffer só manda 2 posts a cada 24 h por
   canal do YouTube, e o 3º falha
-  ([erros do YouTube no Buffer](https://support.buffer.com/article/973-youtube-error-library)). Com a
-  grade de 12h e 19h cabe certinho. Antes de aceitar um horário fora da grade ou mandar de novo um vídeo
+  ([erros do YouTube no Buffer](https://support.buffer.com/article/973-youtube-error-library)). Com um
+  vídeo por dia às 19h, sobra folga. Antes de aceitar um horário fora da grade ou mandar de novo um vídeo
   que falhou, conferir quantos vídeos subiram ao YouTube nas 24 h anteriores: no máximo 1.
 - **Faixas pretas em cima e embaixo da imagem:** no estilo desenho, o Flux às vezes desenha a cena como
   um quadro de cinema dentro do quadrado (65 px de preto em cima e embaixo, num teste de 2026-12-17). O
@@ -145,3 +145,4 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
 | 2026-12-16 | A pasta do Planisfério sai deste repositório; o Planisfério continua no Nicho-dark-Planisferio. Os testes passam a usar um canal de exemplo em `tests/canais/` (cópia da configuração dele, sem os ids das contas), e o manual (CLAUDE.md, README e a skill de pesquisa) passa a falar do Lab do Faísca e do ambiente Projeto psi | escolha do dono: nada do Planisfério é mexido ou publicado daqui por engano |
 | 2026-12-22 | Ids das três redes gravados em `[publicacao.buffer_canais]`: YouTube "Lab do Faísca", TikTok e Instagram "labdofaisca", conferidos com `python -m studio canais` (nenhuma desconectada ou pausada). Substitui o "a-definir" de 2026-12-16 | o dono salvou a chave do Buffer do canal no Projeto psi e ligou as três redes. Com os ids fixos, o `publicar` só manda para estas contas |
 | 2026-12-22 | Voz do canal: "John Fernandes (Energetic, Clear)", da ElevenLabs | confirmada pelo dono; é a voz dos vídeos de antes, citada no kit de design |
+| 2026-12-22 | Publicação todo dia às 19h (Brasília), nas três redes ao mesmo tempo (`horarios = ["19:00"]`). O primeiro vídeo deste projeto, o da garrafa de água no carro, sai em 22/12 às 19h | escolha do dono |

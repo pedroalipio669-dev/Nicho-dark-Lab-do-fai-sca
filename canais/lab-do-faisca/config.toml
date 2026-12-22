@@ -116,7 +116,7 @@ pose_capa = "apontando"          # a pose na capa: apontando para o título
 [publicacao]
 servico = "buffer"               # buffer (plano grátis, 3 canais) | upload-post (pago)
 fuso = "America/Sao_Paulo"
-horarios = ["12:00", "19:00"]
+horarios = ["19:00"]             # um vídeo por dia, às 19h nas três redes (escolha do dono em 2026-12-22)
 divulgar_ia = true               # marca o conteúdo como gerado por IA em todas as redes
 categoria_youtube = "27"         # categoria dos vídeos no YouTube: 27 = Educação, 24 = Entretenimento
 # Para o dono deixar o vídeo público à mão no YouTube: "privado" e alguns minutos de antecedência
