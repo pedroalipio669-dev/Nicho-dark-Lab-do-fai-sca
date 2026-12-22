@@ -30,8 +30,9 @@ aprendizado (skill `canal-desempenho`).
   dinheiro ou segurança em jogo (veja "Fórmulas que funcionam"). No programa, `ciencia`, o nicho de
   `nichos.toml` mais perto
 - **Público:** a definir (quem é e o que quer sentir ao ver o vídeo)
-- **Voz do canal:** a definir (tom do narrador e voz da ElevenLabs). O kit de design do dono cita a voz
-  "John Fernandes (Energetic, Clear)" da ElevenLabs nos vídeos de antes: confirmar com ele
+- **Voz do canal:** "John Fernandes (Energetic, Clear)", da ElevenLabs, a mesma dos vídeos de antes
+  (confirmada pelo dono em 2026-12-22). O dono grava na conta paga dele, com o modelo e os ajustes do
+  `[voz]` no `config.toml`
 
 ## Fórmulas que funcionam
 
@@ -143,3 +144,4 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
 | 2026-12-17 | `windsor_conta_youtube = "116874"` no `config.toml` | o Windsor.ai tem duas contas do YouTube (esta e a do Planisfério); sem o id, as métricas podem vir da conta errada |
 | 2026-12-16 | A pasta do Planisfério sai deste repositório; o Planisfério continua no Nicho-dark-Planisferio. Os testes passam a usar um canal de exemplo em `tests/canais/` (cópia da configuração dele, sem os ids das contas), e o manual (CLAUDE.md, README e a skill de pesquisa) passa a falar do Lab do Faísca e do ambiente Projeto psi | escolha do dono: nada do Planisfério é mexido ou publicado daqui por engano |
 | 2026-12-22 | Ids das três redes gravados em `[publicacao.buffer_canais]`: YouTube "Lab do Faísca", TikTok e Instagram "labdofaisca", conferidos com `python -m studio canais` (nenhuma desconectada ou pausada). Substitui o "a-definir" de 2026-12-16 | o dono salvou a chave do Buffer do canal no Projeto psi e ligou as três redes. Com os ids fixos, o `publicar` só manda para estas contas |
+| 2026-12-22 | Voz do canal: "John Fernandes (Energetic, Clear)", da ElevenLabs | confirmada pelo dono; é a voz dos vídeos de antes, citada no kit de design |

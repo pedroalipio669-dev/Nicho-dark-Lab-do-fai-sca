@@ -15,6 +15,8 @@ duracao_alvo_seg = [40, 50]
 [voz]
 provedor = "elevenlabs"
 voice_id = ""                    # voz do canal na ElevenLabs, escolhida com o dono
+# Voz do canal: "John Fernandes (Energetic, Clear)" (confirmada pelo dono em 2026-12-22). O id só faz
+# falta com plano = "pago"; no grátis, o dono grava o MP3 na conta paga dele com esta voz.
 # Plano da conta da chave do ambiente: "gratis" ou "pago". No grátis, a narração não tem uso comercial
 # (nada dela vai ao ar) e a voz da biblioteca não funciona pela API: a narração vem em MP3, gerada pelo
 # dono numa conta paga (produzir --audio). Com chave de conta paga, mude para "pago".
