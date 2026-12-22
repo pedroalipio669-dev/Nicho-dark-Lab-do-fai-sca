@@ -40,6 +40,9 @@ _Cada item entra com a nota, o número de vídeos e a data._
   contra a mediana de 1.283 dos 19 anteriores. O do etanol teve 294 views da busca do YouTube (os
   outros, de 13 a 104) e é o único que segue recebendo views depois de uma semana: dúvida que as pessoas
   digitam na busca rende por mais tempo. (2 vídeos, 2026-12-17: pista, não prova.)
+  Em 2026-12-22, o do etanol seguia crescendo (2.533 views, uns 9 por dia desde 17/12) e os outros 25
+  estavam parados: a busca continua sendo a única fonte de views depois da primeira semana. Daí o título
+  com a dúvida do jeito que as pessoas digitam. (Números públicos do YouTube, 2026-12-22.)
 
 ## Evitar
 

@@ -1,0 +1,131 @@
+{
+  "id": "garrafa-agua-carro-fogo",
+  "idioma": "pt-BR",
+  "nicho": "ciencia",
+  "formato": "mito-vs-fato",
+  "tipo_gancho": "pergunta",
+  "titulo": "Garrafa de água esquecida no carro pode causar um incêndio?",
+  "legenda": "Cheia e transparente, a garrafa de água vira uma lupa: junta a luz do sol num ponto só e pode queimar o banco do carro. É raro, mas já aconteceu. Você deixa garrafa de água no carro?",
+  "hashtags": [
+    "#carro",
+    "#verao",
+    "#ciencia",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "https://www.cbsnews.com/news/that-bottled-water-in-your-car-could-start-a-fire-firefighters-warn/",
+    "https://www.eastidahonews.com/?p=319433",
+    "https://www.uai.com.br/dicas-de-casa/2026/11/22/esquecer-uma-garrafa-de-agua-no-banco-do-carro-sob-o-sol-pode-causar-incendio-o-efeito-lente-que-derrete-o-estofado/"
+  ],
+  "hipotese": "Fórmula do canal (segurança), no calor da semana: views acima da mediana do canal (1.283) e views vindas da busca",
+  "tela": {
+    "gancho": {
+      "pilula": "ESQUECEU A GARRAFA DE ÁGUA NO BANCO DO CARRO...",
+      "pergunta": "PEGA FOGO?",
+      "no_final": "NO FINAL: ONDE GUARDAR A GARRAFA!"
+    },
+    "passos": [
+      {
+        "pilula": "O CASO",
+        "titulo": "O CASO DE 2017",
+        "cor": "vermelho",
+        "descricao": [
+          "Nos *Estados Unidos*, o banco de uma",
+          "caminhonete *soltou fumaça* ao sol."
+        ],
+        "selo": {"texto": "FUMAÇA NO BANCO!", "quando": "fumaça", "ate": "luz-0.1"},
+        "rotulos": [
+          {"texto": "Idaho, EUA, julho de 2017", "quando": "2017", "pos": [320, 600]}
+        ]
+      },
+      {
+        "pilula": "A LUPA",
+        "titulo": "A LUPA",
+        "cor": "roxo",
+        "descricao": [
+          "Cheia, a garrafa *junta a luz*",
+          "do sol num *ponto só*."
+        ],
+        "selo": {"texto": "120 °C!", "cor": "azul", "quando": "120", "tamanho": 64},
+        "rotulos": [
+          {"texto": "teste dos bombeiros de Oklahoma (EUA)", "quando": "teste", "pos": [330, 590]}
+        ]
+      },
+      {
+        "pilula": "É RARO",
+        "titulo": "É RARO",
+        "cor": "azul",
+        "descricao": [
+          "Só com *sol direto* e garrafa",
+          "*transparente e cheia*."
+        ],
+        "selo": {"texto": "O QUE CONTA É O SOL!", "cor": "azul", "quando": "conta", "tamanho": 46}
+      },
+      {
+        "pilula": "O CERTO",
+        "titulo": "O CERTO",
+        "cor": "verde",
+        "descricao": [
+          "Guarde *embaixo do banco*",
+          "ou no *porta-luvas*."
+        ],
+        "selo": {"texto": "LONGE DO SOL!", "cor": "verde", "quando": "longe"},
+        "rotulos": [
+          {"texto": "porta-luvas", "quando": "porta-luvas", "pos": [430, 590], "alvo": [720, 720]}
+        ]
+      }
+    ],
+    "enquete": "VOCÊ DEIXA ÁGUA NO CARRO?",
+    "fim": {
+      "descricao": [
+        "Sempre tem *garrafa no carro*?",
+        "*Manda pra quem esquece*!"
+      ],
+      "selo": "SEGUE O FAÍSCA!"
+    }
+  },
+  "cenas": [
+    {
+      "passo": 0,
+      "narracao": "Você esquece a garrafa de água no banco do carro... ela pode causar um incêndio?",
+      "pose": ["apontando", "pensando@pode"],
+      "destaques": {"garrafa de água": "laranja", "incêndio": "vermelho"}
+    },
+    {
+      "passo": 1,
+      "narracao": "Pode! Em 2017, nos Estados Unidos, um homem viu fumaça subindo do banco da caminhonete. Era a luz do sol passando pela garrafa.",
+      "pose": ["surpreso", "explicando@2017", "olhala@luz"],
+      "destaques": {"fumaça": "vermelho", "2017": "azul", "luz do sol": "laranja"}
+    },
+    {
+      "passo": 2,
+      "narracao": "Cheia de água, a garrafa vira uma lupa e junta o sol num ponto só. Num teste dos bombeiros, esse ponto chegou a 120 graus e furou um papel.",
+      "pose": ["explicando", "surpreso@120"],
+      "destaques": {"lupa": "roxo", "ponto só": "roxo", "120 graus": "azul"}
+    },
+    {
+      "passo": 3,
+      "narracao": "Mas é raro: precisa de sol direto e garrafa transparente e cheia. E nem precisa ser dia quente: o que conta é o sol.",
+      "pose": ["joinha", "explicando@sol", "olhala@conta"],
+      "destaques": {"raro": "verde", "sol direto": "laranja", "transparente e cheia": "azul"}
+    },
+    {
+      "passo": 4,
+      "narracao": "O certo é guardar a garrafa embaixo do banco ou no porta-luvas, longe do sol.",
+      "pose": ["joinha", "explicando@embaixo"],
+      "destaques": {"embaixo do banco": "verde", "porta-luvas": "verde"}
+    },
+    {
+      "passo": 4,
+      "enquete": true,
+      "narracao": "Você deixa garrafa de água no carro? Comenta aí: sim ou não.",
+      "pose": ["pensando", "explicando@comenta"],
+      "destaques": {"sim": "verde", "não": "vermelho"}
+    },
+    {
+      "passo": "fim",
+      "narracao": "Então pensa nisso toda vez que...",
+      "pose": "acenando"
+    }
+  ]
+}
