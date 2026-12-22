@@ -11,7 +11,9 @@ aprendizado (skill `canal-desempenho`).
   TikTok @labdofaisca, ligados ao Windsor.ai, ainda sem publicações; o TikTok é conta pessoal. No
   Windsor, o YouTube deste canal é a conta 116874
 - **Publicação:** pelo Buffer, numa conta grátis só deste canal, criada com outro e-mail e separada da
-  do Planisfério. A chave fica no ambiente Projeto psi (veja "Histórico de decisões")
+  do Planisfério. A chave fica no ambiente Projeto psi (veja "Histórico de decisões"). As três redes
+  estão ligadas nela desde 2026-12-22 (YouTube "Lab do Faísca", TikTok e Instagram "labdofaisca"), com
+  os ids em `[publicacao.buffer_canais]` no `config.toml`
 - **Identidade visual:** desde 2026-12-21, o design original do canal, o do kit do dono e dos vídeos de
   dezembro (a banguela, o etanol), desenhado em código (`[video] modo = "animacao"`; veja a skill
   `canal-roteiro`). Fundo claro com o cenário do assunto e desenhos que se mexem no meio da tela,
@@ -140,3 +142,4 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
 | 2026-12-21 | Rotina automática todo dia às 6:50 (Brasília), numa conversa nova: métricas do canal e o que melhorar, e o roteiro do vídeo do dia mandado ao dono para gravar a narração. Na segunda, começa pela pesquisa de nichos e tendências e pelas pautas da semana. A rotina pode ler as métricas do YouTube pelo Windsor.ai | pedido do dono |
 | 2026-12-17 | `windsor_conta_youtube = "116874"` no `config.toml` | o Windsor.ai tem duas contas do YouTube (esta e a do Planisfério); sem o id, as métricas podem vir da conta errada |
 | 2026-12-16 | A pasta do Planisfério sai deste repositório; o Planisfério continua no Nicho-dark-Planisferio. Os testes passam a usar um canal de exemplo em `tests/canais/` (cópia da configuração dele, sem os ids das contas), e o manual (CLAUDE.md, README e a skill de pesquisa) passa a falar do Lab do Faísca e do ambiente Projeto psi | escolha do dono: nada do Planisfério é mexido ou publicado daqui por engano |
+| 2026-12-22 | Ids das três redes gravados em `[publicacao.buffer_canais]`: YouTube "Lab do Faísca", TikTok e Instagram "labdofaisca", conferidos com `python -m studio canais` (nenhuma desconectada ou pausada). Substitui o "a-definir" de 2026-12-16 | o dono salvou a chave do Buffer do canal no Projeto psi e ligou as três redes. Com os ids fixos, o `publicar` só manda para estas contas |

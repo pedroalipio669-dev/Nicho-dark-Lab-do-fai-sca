@@ -126,13 +126,13 @@ perfil = ""                      # só no Upload-Post: nome do perfil criado lá
 
 # Canais do Buffer deste canal (python -m studio canais mostra os ids). Obrigatórios quando o mesmo
 # Buffer tem as contas de mais de um canal do projeto; vazios = a única conta de cada rede.
-# "a-definir" (desde 2026-12-16): o publicar recusa até as contas do Lab do Faísca estarem ligadas
-# na conta do Buffer dele e os ids gravados aqui. Assim, uma conversa aberta por engano no ambiente
-# nicho-dark (o Buffer do Planisfério) nunca publica nas contas do Planisfério.
+# Gravados em 2026-12-22, depois de o dono ligar as três redes na conta do Buffer do Lab do Faísca.
+# Com os ids fixos, uma conversa aberta por engano num ambiente com o Buffer do Planisfério não acha
+# estes canais e recusa publicar, em vez de publicar nas contas do Planisfério.
 [publicacao.buffer_canais]
-youtube = "a-definir"
-tiktok = "a-definir"
-instagram = "a-definir"
+youtube = "6b2add8c01be4a856cb8de16"     # Lab do Faísca
+tiktok = "6b2aded201be4a856cb8efe9"      # labdofaisca
+instagram = "6b2adeb701be4a856cb8ee8f"   # labdofaisca
 
 [metricas]
 min_horas = 48                   # compara os vídeos pela primeira leitura depois de 48 h no ar
