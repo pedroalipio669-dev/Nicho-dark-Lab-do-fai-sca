@@ -8,8 +8,11 @@ aprendizado (skill `canal-desempenho`).
 - **Nome:** Lab do Faísca (escolhido pelo dono em 2026-12-16; é o nome do repositório)
 - **Contas:** já existem. YouTube @labdofaisca, criado em 2026-11-18, com 26 Shorts feitos em outro
   projeto do dono, antes deste (números em `aprendizados/2026-12-17-canal-no-youtube.md`). Instagram e
-  TikTok @labdofaisca, ligados ao Windsor.ai, ainda sem publicações; o TikTok é conta pessoal. No
-  Windsor, o YouTube deste canal é a conta 116874
+  TikTok @labdofaisca, ligados ao Windsor.ai, com vídeos deste projeto desde 2026-12-22; o TikTok é
+  conta pessoal. No Windsor, o YouTube deste canal é a conta 116874. Desde 2026-12-23 a Windsor está
+  com as leituras pausadas: o plano grátis cobre 1 conta e há 4 ligadas (este Instagram, este TikTok e
+  os YouTube deste canal e do Planisfério). Até o dono decidir entre tirar contas e assinar um plano
+  pago, as métricas vêm do Buffer e dos números públicos do YouTube, sem a retenção do YouTube
 - **Publicação:** pelo Buffer, numa conta grátis só deste canal, criada com outro e-mail e separada da
   do Planisfério. A chave fica no ambiente Projeto psi (veja "Histórico de decisões"). As três redes
   estão ligadas nela desde 2026-12-22 (YouTube "Lab do Faísca", TikTok e Instagram "labdofaisca"), com
