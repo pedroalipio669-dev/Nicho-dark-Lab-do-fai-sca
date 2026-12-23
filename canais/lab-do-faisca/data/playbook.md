@@ -46,6 +46,9 @@ _Cada item entra com a nota, o número de vídeos e a data._
   Em 2026-12-22, o do etanol seguia crescendo (2.533 views, uns 9 por dia desde 17/12) e os outros 25
   estavam parados: a busca continua sendo a única fonte de views depois da primeira semana. Daí o título
   com a dúvida do jeito que as pessoas digitam. (Números públicos do YouTube, 2026-12-22.)
+  Em 2026-12-23, o primeiro vídeo deste projeto (a garrafa de água, no ar desde 22/12 às 19h) tinha
+  12 h: zero views no YouTube e no TikTok pelo Buffer, que atrasa até 24 h, e ainda fora do Windsor. A
+  leitura que conta (48 h) sai na rotina de 25/12.
 
 ## Evitar
 
