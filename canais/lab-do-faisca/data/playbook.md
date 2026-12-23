@@ -8,11 +8,10 @@ aprendizado (skill `canal-desempenho`).
 - **Nome:** Lab do Faísca (escolhido pelo dono em 2026-12-16; é o nome do repositório)
 - **Contas:** já existem. YouTube @labdofaisca, criado em 2026-11-18, com 26 Shorts feitos em outro
   projeto do dono, antes deste (números em `aprendizados/2026-12-17-canal-no-youtube.md`). Instagram e
-  TikTok @labdofaisca, ligados ao Windsor.ai, com vídeos deste projeto desde 2026-12-22; o TikTok é
-  conta pessoal. No Windsor, o YouTube deste canal é a conta 116874. Desde 2026-12-23 a Windsor está
-  com as leituras pausadas: o plano grátis cobre 1 conta e há 4 ligadas (este Instagram, este TikTok e
-  os YouTube deste canal e do Planisfério). Até o dono decidir entre tirar contas e assinar um plano
-  pago, as métricas vêm do Buffer e dos números públicos do YouTube, sem a retenção do YouTube
+  TikTok @labdofaisca, com vídeos deste projeto desde 2026-12-22; o TikTok é conta pessoal. No
+  Windsor.ai, o YouTube deste canal é a conta 116874 e, desde 2026-12-23, a única que ela lê: o plano
+  grátis cobre 1 conta, e o dono tirou da seleção o Instagram, o TikTok e o YouTube do Planisfério
+  (seguem ligados e voltam pelo app da Windsor). Os números do TikTok e do Instagram vêm do Buffer
 - **Publicação:** pelo Buffer, numa conta grátis só deste canal, criada com outro e-mail e separada da
   do Planisfério. A chave fica no ambiente Projeto psi (veja "Histórico de decisões"). As três redes
   estão ligadas nela desde 2026-12-22 (YouTube "Lab do Faísca", TikTok e Instagram "labdofaisca"), com
@@ -152,3 +151,4 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
 | 2026-12-22 | Ids das três redes gravados em `[publicacao.buffer_canais]`: YouTube "Lab do Faísca", TikTok e Instagram "labdofaisca", conferidos com `python -m studio canais` (nenhuma desconectada ou pausada). Substitui o "a-definir" de 2026-12-16 | o dono salvou a chave do Buffer do canal no Projeto psi e ligou as três redes. Com os ids fixos, o `publicar` só manda para estas contas |
 | 2026-12-22 | Voz do canal: "John Fernandes (Energetic, Clear)", da ElevenLabs | confirmada pelo dono; é a voz dos vídeos de antes, citada no kit de design |
 | 2026-12-22 | Publicação todo dia às 19h (Brasília), nas três redes ao mesmo tempo (`horarios = ["19:00"]`). O primeiro vídeo deste projeto, o da garrafa de água no carro, sai em 22/12 às 19h | escolha do dono |
+| 2026-12-23 | Na Windsor.ai fica só o YouTube deste canal (conta 116874). O Instagram, o TikTok e o YouTube do Planisfério saíram da seleção da Windsor | escolha do dono, depois de a Windsor pausar as leituras: o plano grátis cobre 1 conta e havia 4. O Buffer já traz os números do TikTok e do Instagram. O Planisfério fica sem a Windsor |
