@@ -1,0 +1,196 @@
+{
+  "id": "pisca-pisca-conta-de-luz",
+  "idioma": "pt-BR",
+  "nicho": "ciencia",
+  "formato": "pergunta-resposta",
+  "tipo_gancho": "numero",
+  "titulo": "Pisca-pisca de Natal ligado a noite toda pesa na conta de luz?",
+  "legenda": "Um pisca-pisca de LED com 100 lâmpadas, ligado 12 horas por dia, custa menos de R$ 2 no mês. O antigo, de lâmpada comum, gasta 5 vezes mais. O que pesa de verdade é a segurança. O seu já é de LED?",
+  "hashtags": [
+    "#natal",
+    "#contadeluz",
+    "#economia",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "https://idec.org.br/dicas-e-direitos/luzes-de-natal-decore-casa-com-economia-e-seguranca",
+    "https://www.correiobraziliense.com.br/cbradar/pisca-pisca-natal-ligado-noite-toda-quanto-ele/",
+    "https://canaltech.com.br/eletro/quanto-um-chuveiro-eletrico-pesa-na-conta-de-luz-fizemos-as-contas/"
+  ],
+  "hipotese": "Fórmula do canal (dinheiro) na semana do Natal: views acima da mediana; ver se a conta feita na tela segura a retenção no meio",
+  "tela": {
+    "gancho": {
+      "pilula": "PISCA-PISCA LIGADO A NOITE TODA...",
+      "pergunta": "PESA NA CONTA?",
+      "no_final": "NO FINAL: O QUE PESA DE VERDADE!"
+    },
+    "passos": [
+      {
+        "pilula": "O LED",
+        "titulo": "O PISCA DE LED",
+        "cor": "azul",
+        "descricao": [
+          "*100 lampadinhas* puxam",
+          "só uns *5 watts*."
+        ],
+        "selo": {
+          "texto": "MENOS DE R$ 2!",
+          "cor": "verde",
+          "quando": "dois"
+        },
+        "rotulos": [
+          {
+            "texto": "12 horas por dia, 30 dias",
+            "quando": "doze",
+            "pos": [
+              300,
+              600
+            ]
+          }
+        ]
+      },
+      {
+        "pilula": "O ANTIGO",
+        "titulo": "O PISCA ANTIGO",
+        "cor": "vermelho",
+        "descricao": [
+          "Lâmpada comum gasta",
+          "*5 vezes mais*."
+        ],
+        "selo": {
+          "texto": "5 VEZES MAIS!",
+          "quando": "vezes"
+        }
+      },
+      {
+        "pilula": "O BANHO",
+        "titulo": "PRA COMPARAR",
+        "cor": "laranja",
+        "descricao": [
+          "*2 banhos* de 10 minutos =",
+          "o pisca de LED o *mês inteiro*."
+        ],
+        "selo": {
+          "texto": "2 BANHOS = 1 MÊS!",
+          "cor": "laranja",
+          "quando": "mesmo",
+          "tamanho": 46
+        },
+        "rotulos": [
+          {
+            "texto": "chuveiro de 5.500 W",
+            "quando": "chuveiro",
+            "pos": [
+              110,
+              600
+            ]
+          }
+        ]
+      },
+      {
+        "pilula": "O CERTO",
+        "titulo": "O QUE PESA DE VERDADE",
+        "cor": "verde",
+        "descricao": [
+          "Compre com *selo do Inmetro*",
+          "e *nada de benjamim*."
+        ],
+        "selo": {
+          "texto": "SEGURANÇA!",
+          "cor": "verde",
+          "quando": "segurança"
+        }
+      }
+    ],
+    "enquete": "SEU PISCA JÁ É DE LED?",
+    "fim": {
+      "descricao": [
+        "Tem *pisca-pisca* em casa?",
+        "*Manda pra quem tem medo da conta*!"
+      ],
+      "selo": "SEGUE O FAÍSCA!"
+    }
+  },
+  "cenas": [
+    {
+      "passo": 0,
+      "narracao": "Você deixa o pisca-pisca ligado a noite toda... ele pesa na conta de luz?",
+      "pose": [
+        "apontando",
+        "pensando@pesa"
+      ],
+      "destaques": {
+        "pisca-pisca": "laranja",
+        "conta de luz": "vermelho"
+      }
+    },
+    {
+      "passo": 1,
+      "narracao": "Quase nada! Um pisca-pisca de LED, com cem lampadinhas, puxa uns cinco watts. Ligado doze horas por noite, dá menos de dois reais no mês.",
+      "pose": [
+        "surpreso",
+        "explicando@cinco",
+        "joinha@dois"
+      ],
+      "destaques": {
+        "cinco watts": "azul",
+        "menos de dois reais": "verde"
+      }
+    },
+    {
+      "passo": 2,
+      "narracao": "Já o antigo, de lâmpada comum, puxa cinco vezes mais: uns nove reais no mês. E ainda esquenta.",
+      "pose": [
+        "explicando",
+        "nervoso@esquenta"
+      ],
+      "destaques": {
+        "cinco vezes mais": "vermelho",
+        "esquenta": "vermelho"
+      }
+    },
+    {
+      "passo": 3,
+      "narracao": "Pra comparar: dois banhos de dez minutos no chuveiro elétrico gastam o mesmo que o pisca de LED ligado o mês inteiro.",
+      "pose": [
+        "pensando",
+        "olhala@mesmo"
+      ],
+      "destaques": {
+        "dois banhos": "laranja",
+        "mês inteiro": "azul"
+      }
+    },
+    {
+      "passo": 4,
+      "narracao": "O que pesa de verdade é a segurança: compre com o selo do Inmetro e não ligue tudo num benjamim só.",
+      "pose": [
+        "explicando",
+        "joinha@Inmetro",
+        "nervoso@benjamim"
+      ],
+      "destaques": {
+        "selo do Inmetro": "verde",
+        "benjamim": "vermelho"
+      }
+    },
+    {
+      "passo": 4,
+      "enquete": true,
+      "narracao": "Seu pisca-pisca já é de LED? Comenta aí: sim ou não.",
+      "pose": [
+        "pensando",
+        "explicando@comenta"
+      ],
+      "destaques": {
+        "sim": "verde",
+        "não": "vermelho"
+      }
+    },
+    {
+      "passo": "fim",
+      "narracao": "Então, antes de desligar com medo da conta...",
+      "pose": "acenando"
+    }
+  ]
+}

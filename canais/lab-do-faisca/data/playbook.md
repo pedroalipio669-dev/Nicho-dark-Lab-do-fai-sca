@@ -34,7 +34,10 @@ aprendizado (skill `canal-desempenho`).
 - **Público:** a definir (quem é e o que quer sentir ao ver o vídeo)
 - **Voz do canal:** "John Fernandes (Energetic, Clear)", da ElevenLabs, a mesma dos vídeos de antes
   (confirmada pelo dono em 2026-12-22). O dono grava na conta paga dele, com o modelo e os ajustes do
-  `[voz]` no `config.toml`
+  `[voz]` no `config.toml`. Em 2026-12-23, o MP3 do pisca-pisca levou nota 0,2 na conferência do áudio
+  (o limite é 0), por pausas um pouco diferentes das esperadas, mas os 25 trechos de fala caíam nas
+  frases certas: o vídeo saiu com os tempos desse alinhamento (`produzir --tempos`), e as legendas
+  foram conferidas nos quadros desses pontos
 
 ## Fórmulas que funcionam
 
