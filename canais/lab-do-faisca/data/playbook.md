@@ -54,6 +54,11 @@ _Cada item entra com a nota, o número de vídeos e a data._
   Em 2026-12-23, o primeiro vídeo deste projeto (a garrafa de água, no ar desde 22/12 às 19h) tinha
   12 h: zero views no YouTube e no TikTok pelo Buffer, que atrasa até 24 h, e ainda fora do Windsor. A
   leitura que conta (48 h) sai na rotina de 25/12.
+  Em 2026-12-24, pelo Buffer: a garrafa, com 36 h, tinha 1.199 views no YouTube (perto da mediana de
+  1.283 dos vídeos antigos, que conta a vida toda de cada um), 111 no Instagram e 0 no TikTok. O
+  pisca-pisca, com 12 h, tinha 556 views no YouTube e 20 curtidas (3,6% de quem viu, contra 1,3% da
+  garrafa). Os dois ainda não aparecem na Windsor. No Instagram, a garrafa foi vista em média por 24%
+  da duração (10,6 s de 44 s): pista de que lá o começo perde gente (1 vídeo).
 
 ## Evitar
 
@@ -103,6 +108,8 @@ formatos dele; as de imagens e mapas, só no modo imagens):
   views no TikTok, mesmo com a conta pública: a rede não recomendou nenhum. Suspeita: conta que nunca foi
   usada como uma pessoa usaria (assistir, curtir, seguir). Aqui, usar a conta pelo app antes e durante os
   primeiros posts e conferir o status dela (Configurações e privacidade > Conta > Status da conta).
+  Em 2026-12-24, a garrafa seguia com 0 views no TikTok pelo Buffer depois de 36 h (o pisca-pisca, com
+  12 h, também). A conferir pelo dono, no app: se o vídeo tiver views, o zero é da leitura do Buffer.
   Conta comercial não entra no Creator Rewards.
 
 ## Preferências do dono

@@ -1,3 +1,8 @@
 video_id,plataforma,coletado_em,horas_desde_publicacao,views,likes,comentarios,compartilhamentos,salvamentos,retencao_media_pct,duracao_media_vista_s,inscritos_ganhos,fonte,extras
 garrafa-agua-carro-fogo,youtube,2026-12-23T09:50:51+00:00,11.8,0.0,0.0,0.0,,,,,,buffer,"{""engagementRate"": 0.0}"
 garrafa-agua-carro-fogo,tiktok,2026-12-23T09:50:51+00:00,11.8,0.0,0.0,0.0,0.0,,,0.0,,buffer,"{""engagementRate"": 0.0, ""reach"": 0.0, ""totalTimeWatched"": 0.0}"
+garrafa-agua-carro-fogo,youtube,2026-12-24T09:51:09+00:00,35.8,1199.0,16.0,0.0,,,,,,buffer,"{""engagementRate"": 1.33}"
+garrafa-agua-carro-fogo,tiktok,2026-12-24T09:51:09+00:00,35.8,0.0,0.0,0.0,0.0,,,0.0,,buffer,"{""engagementRate"": 0.0, ""reach"": 0.0, ""totalTimeWatched"": 0.0}"
+garrafa-agua-carro-fogo,instagram,2026-12-24T09:51:09+00:00,35.8,111.0,0.0,0.0,0.0,0.0,24.1,10.63,,buffer,"{""engagementRate"": 0.0, ""totalTimeWatched"": 18.42, ""reach"": 106.0}"
+pisca-pisca-conta-de-luz,youtube,2026-12-24T09:51:09+00:00,11.8,556.0,20.0,0.0,,,,,,buffer,"{""engagementRate"": 3.6}"
+pisca-pisca-conta-de-luz,tiktok,2026-12-24T09:51:09+00:00,11.8,0.0,0.0,0.0,0.0,,,0.0,,buffer,"{""engagementRate"": 0.0, ""reach"": 0.0, ""totalTimeWatched"": 0.0}"

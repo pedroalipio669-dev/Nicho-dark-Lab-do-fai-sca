@@ -1,0 +1,188 @@
+{
+  "id": "tanque-ate-a-boca",
+  "idioma": "pt-BR",
+  "nicho": "ciencia",
+  "formato": "mito-vs-fato",
+  "tipo_gancho": "pergunta",
+  "titulo": "Completar o tanque até a boca estraga o carro?",
+  "legenda": "Completar o tanque depois que a bomba desarma pode estragar o cânister, um filtro de carvão feito só para vapor. E no calor, num tanque de 60 litros cheio até a boca, 20 graus a mais fazem vazar mais de 1 litro. Você manda completar?",
+  "hashtags": [
+    "#carro",
+    "#combustivel",
+    "#gasolina",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "https://autopapo.com.br/blog-do-boris/canister-danifica-com-tanque-cheio-boca/",
+    "https://autopapo.com.br/blog-do-boris/encher-tanque-detonar-canister-carro/",
+    "https://canaltech.com.br/carros/pode-encher-o-tanque-ate-a-boca-entenda-os-problemas-da-pratica-198223/",
+    "https://olhardigital.com.br/2025/04/11/carros-e-tecnologia/pode-encher-o-tanque-do-carro-ate-a-boca-entenda/",
+    "https://www.xataka.com.br/mobilidade/ha-80-anos-alguem-fez-um-pequeno-furo-no-bico-da-bomba-gasolina-essa-invencao-continua-a-evitar-milhoes-derrames-todos-os-dias",
+    "https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion"
+  ],
+  "hipotese": "Fórmula do canal (dinheiro e carro, como o etanol) na véspera das viagens: views acima da mediana e views da busca por mais de uma semana",
+  "tela": {
+    "gancho": {
+      "pilula": "A BOMBA DESARMOU E VOCÊ MANDA COMPLETAR...",
+      "pergunta": "ESTRAGA O CARRO?",
+      "no_final": "NO FINAL: A HORA CERTA DE PARAR!"
+    },
+    "passos": [
+      {
+        "pilula": "O CLIQUE",
+        "titulo": "O CLIQUE DA BOMBA",
+        "cor": "roxo",
+        "descricao": [
+          "Um *furinho no bico* desarma a bomba",
+          "e o *alto do tanque* fica livre."
+        ],
+        "selo": {
+          "texto": "ESPAÇO LIVRE!",
+          "quando": "livre"
+        },
+        "rotulos": [
+          {
+            "texto": "o furinho",
+            "quando": "furinho",
+            "ate": "alto",
+            "pos": [
+              294,
+              832
+            ],
+            "alvo": [
+              306,
+              716
+            ]
+          },
+          {
+            "texto": "pro cânister",
+            "quando": "cânister",
+            "pos": [
+              250,
+              648
+            ]
+          }
+        ]
+      },
+      {
+        "pilula": "O CÂNISTER",
+        "titulo": "O CÂNISTER",
+        "cor": "vermelho",
+        "descricao": [
+          "Filtro de *carvão* feito *só pra vapor*.",
+          "Com líquido, ele *estraga*."
+        ],
+        "selo": {
+          "texto": "CONSERTO CARO!",
+          "quando": "caro"
+        },
+        "rotulos": [
+          {
+            "texto": "carvão",
+            "quando": "carvão",
+            "ate": "líquido",
+            "pos": [
+              190,
+              770
+            ],
+            "alvo": [
+              530,
+              880
+            ]
+          }
+        ]
+      },
+      {
+        "pilula": "O CALOR",
+        "titulo": "NO CALOR, PIORA",
+        "cor": "laranja",
+        "descricao": [
+          "Tanque de *60 litros* até a boca:",
+          "*20 graus a mais* vazam *1,1 litro*."
+        ],
+        "selo": {
+          "texto": "DESARMOU, PAROU!",
+          "cor": "verde",
+          "quando": "desarmou"
+        }
+      }
+    ],
+    "enquete": "VOCÊ MANDA COMPLETAR?",
+    "fim": {
+      "descricao": [
+        "Tem gente que *completa até a boca*?",
+        "*Manda pro grupo da família*!"
+      ],
+      "selo": "SEGUE O FAÍSCA!"
+    }
+  },
+  "cenas": [
+    {
+      "passo": 0,
+      "narracao": "A bomba desarmou... e você manda completar até a boca. Estraga o carro?",
+      "pose": [
+        "apontando",
+        "pensando@estraga"
+      ],
+      "destaques": {
+        "completar até a boca": "laranja",
+        "estraga": "vermelho"
+      }
+    },
+    {
+      "passo": 1,
+      "narracao": "Pode estragar! Na ponta do bico tem um furinho: quando o combustível cobre ele, a bomba desarma. E o alto do tanque precisa ficar livre: é por ali que o vapor vai pro cânister.",
+      "pose": [
+        "nervoso",
+        "explicando@ponta",
+        "olhala@alto"
+      ],
+      "destaques": {
+        "furinho": "azul",
+        "livre": "verde"
+      }
+    },
+    {
+      "passo": 2,
+      "narracao": "O cânister é um filtro de carvão feito pra vapor. Com o tanque até a boca, chega líquido nele, e ele estraga: o carro bebe mais, perde força... e o conserto é caro.",
+      "pose": [
+        "explicando",
+        "nervoso@estraga"
+      ],
+      "destaques": {
+        "feito pra vapor": "azul",
+        "conserto é caro": "vermelho"
+      }
+    },
+    {
+      "passo": 3,
+      "narracao": "E no calor piora: num tanque de sessenta litros cheio até a boca, vinte graus a mais fazem vazar mais de um litro.",
+      "pose": [
+        "surpreso",
+        "nervoso@vazar"
+      ],
+      "destaques": {
+        "sessenta litros": "azul",
+        "mais de um litro": "vermelho"
+      }
+    },
+    {
+      "passo": 3,
+      "enquete": true,
+      "narracao": "Desarmou, parou! E você, manda completar? Comenta aí: sim ou não.",
+      "pose": [
+        "joinha",
+        "pensando@manda",
+        "explicando@comenta"
+      ],
+      "destaques": {
+        "Desarmou, parou": "verde"
+      }
+    },
+    {
+      "passo": "fim",
+      "narracao": "Então, da próxima vez que ouvir o clique...",
+      "pose": "acenando"
+    }
+  ]
+}
