@@ -59,6 +59,13 @@ _Cada item entra com a nota, o número de vídeos e a data._
   pisca-pisca, com 12 h, tinha 556 views no YouTube e 20 curtidas (3,6% de quem viu, contra 1,3% da
   garrafa). Os dois ainda não aparecem na Windsor. No Instagram, a garrafa foi vista em média por 24%
   da duração (10,6 s de 44 s): pista de que lá o começo perde gente (1 vídeo).
+  Em 2026-12-25, a leitura de 48 h da garrafa (com 60 h no ar): 1.204 views no YouTube, quase parada
+  desde as 36 h (1.199), 111 no Instagram e 0 no TikTok. Pela Windsor, 46% do vídeo assistido em média
+  (24 s por view), abaixo da mediana de 55% dos 16 vídeos antigos com mais de 400 views (só 3 ficaram
+  abaixo dela); mas 61% das views passaram dos primeiros segundos (mediana dos antigos: 54%). O começo
+  segura; o meio e o fim perdem gente. O pisca-pisca, com 36 h, tinha 1.159 views no YouTube (a garrafa
+  tinha 1.199 com as mesmas 36 h), 126 no Instagram (26% assistido, 11,9 s de 46 s) e 0 no TikTok.
+  (1 vídeo com 48 h: pista, não prova.)
 
 ## Evitar
 
@@ -110,6 +117,7 @@ formatos dele; as de imagens e mapas, só no modo imagens):
   primeiros posts e conferir o status dela (Configurações e privacidade > Conta > Status da conta).
   Em 2026-12-24, a garrafa seguia com 0 views no TikTok pelo Buffer depois de 36 h (o pisca-pisca, com
   12 h, também). A conferir pelo dono, no app: se o vídeo tiver views, o zero é da leitura do Buffer.
+  Em 2026-12-25, os dois seguiam com 0 views no TikTok pelo Buffer (com 60 h e 36 h no ar).
   Conta comercial não entra no Creator Rewards.
 
 ## Preferências do dono
@@ -140,6 +148,7 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
 |---|---|---|---|
 | "Para que serve X?", sobre um detalhe de um objeto comum, segura mais gente no começo e traz mais views da busca que o mito-vs-fato (padrão viral da pesquisa de 2026-12-21: "Para que serve o L do câmbio automático?", 3,3 milhões em 3 dias) | formato: explicacao | pauta de 26/12 (recirculação do ar) | ainda sem vídeo |
 | Comparação com a resposta só no fim segura mais gente até o fim e rende mais votos na enquete que o mito-vs-fato (padrão viral da mesma pesquisa: quiz dos carros clássicos, 1,5 milhão) | formato: comparacao | pauta de 28/12 (ar-condicionado ou janela) | ainda sem vídeo |
+| Vídeo de 40 a 42 s, com passos mais curtos (uma ideia e um desenho por passo), segura mais gente do meio para o fim que os de 44 a 47 s (a garrafa, com 44 s, teve 46% assistido no YouTube; mediana dos 16 antigos com mais de 400 views, 55%) | duração | panela de pressão (roteiro de 25/12) | ainda sem vídeo |
 
 ## Histórico de decisões
 

@@ -1,0 +1,178 @@
+{
+  "id": "panela-de-pressao-explode",
+  "idioma": "pt-BR",
+  "nicho": "ciencia",
+  "formato": "mito-vs-fato",
+  "tipo_gancho": "pergunta",
+  "titulo": "Panela de pressão pode explodir?",
+  "legenda": "A panela de pressão tem duas saídas pro vapor: o pino e a válvula de segurança. Se ela parar de chiar no fogo, desligue e espere esfriar antes de abrir. E o pino deve ser trocado a cada 5 anos: você já trocou o seu?",
+  "hashtags": [
+    "#paneladepressao",
+    "#cozinha",
+    "#seguranca",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "https://agenciagov.ebc.com.br/noticias/202601/seguranca-na-cozinha-inmetro-orienta-como-usar-corretamente-a-panela-de-pressao",
+    "https://www.gov.br/inmetro/pt-br/assuntos/uninmetro/capacitacao-e-desenvolvimento/supermercados-na-medida-certa/cartilhas/panelas-metalicas-de-uso-domestico",
+    "https://ital.agricultura.sp.gov.br/arquivos/cetea/informativo/v20n1/v20n1_artigo1.pdf",
+    "https://www.preparaenem.com/amp/quimica/funcionamento-panela-pressao.htm"
+  ],
+  "hipotese": "Teste de duração: 40 a 42 s, com passos mais curtos (uma ideia e um desenho por passo). Mede o % assistido no YouTube (Windsor) contra a garrafa (46%, com 44 s). Fórmula do canal (segurança) no dia de Natal: comparar as views também com a média da semana.",
+  "tela": {
+    "gancho": {
+      "pilula": "A PANELA CHIANDO NO FOGÃO...",
+      "pergunta": "PODE EXPLODIR?",
+      "no_final": "NO FINAL: QUANDO TROCAR O PINO!"
+    },
+    "passos": [
+      {
+        "pilula": "O PINO",
+        "titulo": "A PRIMEIRA SAÍDA",
+        "cor": "azul",
+        "descricao": [
+          "O *vapor preso* aumenta a pressão.",
+          "O *pino* solta o excesso: é o *chiado*."
+        ],
+        "selo": {
+          "texto": "CHIOU, SOLTOU!",
+          "quando": "chiado"
+        },
+        "rotulos": [
+          {
+            "texto": "o pino",
+            "quando": "pino",
+            "ate": "chiado",
+            "pos": [
+              700,
+              600
+            ],
+            "alvo": [
+              560,
+              800
+            ]
+          }
+        ]
+      },
+      {
+        "pilula": "A BORRACHA",
+        "titulo": "A SEGUNDA SAÍDA",
+        "cor": "roxo",
+        "descricao": [
+          "Se a *comida entupir* o pino,",
+          "a *válvula de segurança* solta o vapor."
+        ],
+        "selo": {
+          "texto": "VAPOR PRA FORA!",
+          "quando": "solta"
+        },
+        "rotulos": [
+          {
+            "texto": "a borrachinha",
+            "quando": "borrachinha",
+            "pos": [
+              360,
+              612
+            ],
+            "alvo": [
+              664,
+              836
+            ]
+          }
+        ]
+      },
+      {
+        "pilula": "O PERIGO",
+        "titulo": "QUANDO É PERIGO",
+        "cor": "vermelho",
+        "descricao": [
+          "*Parou de chiar?* As duas podem ter *entupido*.",
+          "*Desligue o fogo* e *espere esfriar*."
+        ],
+        "selo": {
+          "texto": "DESLIGUE E ESPERE!",
+          "cor": "verde",
+          "quando": "desligue"
+        }
+      }
+    ],
+    "enquete": "VOCÊ JÁ TROCOU O PINO?",
+    "fim": {
+      "descricao": [
+        "Tem *panela de pressão* em casa?",
+        "*Manda pra quem cozinha*!"
+      ],
+      "selo": "SEGUE O FAÍSCA!"
+    }
+  },
+  "cenas": [
+    {
+      "passo": 0,
+      "narracao": "A panela de pressão chiando no fogão... ela pode explodir?",
+      "pose": [
+        "apontando",
+        "pensando@explodir"
+      ],
+      "destaques": {
+        "chiando": "laranja",
+        "explodir": "vermelho"
+      }
+    },
+    {
+      "passo": 1,
+      "narracao": "Ela é feita pra não explodir: tem duas saídas pro vapor. A primeira é o pino: quando a pressão passa do ponto, ele solta o excesso. É o chiado!",
+      "pose": [
+        "joinha",
+        "explicando@primeira",
+        "olhala@chiado"
+      ],
+      "destaques": {
+        "duas saídas": "verde",
+        "pino": "azul"
+      }
+    },
+    {
+      "passo": 2,
+      "narracao": "Se a comida entupir o pino, entra a segunda: a válvula de segurança, aquela borrachinha, abre e solta o vapor.",
+      "pose": [
+        "nervoso",
+        "explicando@segunda"
+      ],
+      "destaques": {
+        "entupir": "vermelho",
+        "válvula de segurança": "roxo"
+      }
+    },
+    {
+      "passo": 3,
+      "narracao": "Mas se as duas entupirem, ela pode explodir, sim. O sinal é parar de chiar: desligue o fogo, espere esfriar e nunca force a tampa.",
+      "pose": [
+        "nervoso",
+        "surpreso@sinal",
+        "explicando@desligue"
+      ],
+      "destaques": {
+        "pode explodir": "vermelho",
+        "desligue o fogo": "verde"
+      }
+    },
+    {
+      "passo": 3,
+      "enquete": true,
+      "narracao": "E esse pino tem que ser trocado a cada cinco anos. Você já trocou o seu? Comenta aí: sim ou não.",
+      "pose": [
+        "surpreso",
+        "pensando@trocou",
+        "explicando@comenta"
+      ],
+      "destaques": {
+        "cinco anos": "azul"
+      }
+    },
+    {
+      "passo": "fim",
+      "narracao": "Agora, repara no som da...",
+      "pose": "acenando"
+    }
+  ]
+}
