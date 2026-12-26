@@ -66,6 +66,15 @@ _Cada item entra com a nota, o número de vídeos e a data._
   segura; o meio e o fim perdem gente. O pisca-pisca, com 36 h, tinha 1.159 views no YouTube (a garrafa
   tinha 1.199 com as mesmas 36 h), 126 no Instagram (26% assistido, 11,9 s de 46 s) e 0 no TikTok.
   (1 vídeo com 48 h: pista, não prova.)
+  Em 2026-12-26, pela Windsor, o pisca-pisca (46 s) foi assistido em média por 64% da duração (33 s
+  por view), acima de 12 dos 15 vídeos antigos com mais de 400 views nesta janela de 30 dias (mediana de
+  54%), com 2,0% de curtidas por view (mediana dos antigos: 1,65%) e 3 inscritos. A garrafa (44 s) segue
+  em 46%. A diferença entre os dois não parece ser a duração: o pisca-pisca é pergunta-resposta, com o
+  gancho num número e a conta montada na tela. Leitura de 48 h do pisca-pisca (com 60 h no ar): 1.172
+  views no YouTube, 130 no Instagram (25% assistido) e 0 no TikTok. A garrafa, com 84 h: 1.219 no
+  YouTube, parada. A panela de pressão (no ar desde 25/12 às 19h) tinha 1.258 views no YouTube com 12 h,
+  a largada mais rápida dos três (a garrafa tinha 1.199 com 36 h; o pisca-pisca, 556 com 12 h).
+  (1 vídeo de cada: pista, não prova.)
 
 ## Evitar
 
@@ -118,6 +127,8 @@ formatos dele; as de imagens e mapas, só no modo imagens):
   Em 2026-12-24, a garrafa seguia com 0 views no TikTok pelo Buffer depois de 36 h (o pisca-pisca, com
   12 h, também). A conferir pelo dono, no app: se o vídeo tiver views, o zero é da leitura do Buffer.
   Em 2026-12-25, os dois seguiam com 0 views no TikTok pelo Buffer (com 60 h e 36 h no ar).
+  Em 2026-12-26, os três (garrafa, pisca-pisca e panela) seguiam com 0 views no TikTok pelo Buffer,
+  com 84 h, 60 h e 12 h no ar.
   Conta comercial não entra no Creator Rewards.
 
 ## Preferências do dono
@@ -146,9 +157,10 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
 
 | Hipótese | Variável | Vídeos | Resultado parcial |
 |---|---|---|---|
-| "Para que serve X?", sobre um detalhe de um objeto comum, segura mais gente no começo e traz mais views da busca que o mito-vs-fato (padrão viral da pesquisa de 2026-12-21: "Para que serve o L do câmbio automático?", 3,3 milhões em 3 dias) | formato: explicacao | pauta de 26/12 (recirculação do ar) | ainda sem vídeo |
+| "Para que serve X?", sobre um detalhe de um objeto comum, segura mais gente no começo e traz mais views da busca que o mito-vs-fato (padrão viral da pesquisa de 2026-12-21: "Para que serve o L do câmbio automático?", 3,3 milhões em 3 dias) | formato: explicacao | `botao-recircular-ar-carro` (roteiro de 26/12, 47 s, esperando a narração) | 0 no ar |
 | Comparação com a resposta só no fim segura mais gente até o fim e rende mais votos na enquete que o mito-vs-fato (padrão viral da mesma pesquisa: quiz dos carros clássicos, 1,5 milhão) | formato: comparacao | pauta de 28/12 (ar-condicionado ou janela) | ainda sem vídeo |
-| Vídeo de 40 a 42 s, com passos mais curtos (uma ideia e um desenho por passo), segura mais gente do meio para o fim que os de 44 a 47 s (a garrafa, com 44 s, teve 46% assistido no YouTube; mediana dos 16 antigos com mais de 400 views, 55%) | duração | panela de pressão (roteiro de 25/12) | ainda sem vídeo |
+| Vídeo de 40 a 42 s, com passos mais curtos (uma ideia e um desenho por passo), segura mais gente do meio para o fim que os de 44 a 47 s (a garrafa, com 44 s, teve 46% assistido no YouTube; mediana dos 16 antigos com mais de 400 views, 55%) | duração | panela de pressão (no ar em 25/12) | A panela saiu com 44 s (a gravação foi mais lenta que a estimativa de 42 s), quase a duração da garrafa: mede mais os 3 passos curtos que a duração. Contra a hipótese: o pisca-pisca, com 46 s, teve 64% (2026-12-26). Retenção da panela ainda fora da Windsor. |
+| Pergunta-resposta com o gancho num número e a conta montada na tela segura mais gente até o fim que o mito-vs-fato (o pisca-pisca teve 64% assistido no YouTube; a garrafa, 46%) | formato: pergunta-resposta, gancho: numero | pisca-pisca; próximas pautas a partir da pesquisa de 28/12 | 1 vídeo (2026-12-26) |
 
 ## Histórico de decisões
 
