@@ -1,0 +1,181 @@
+{
+  "id": "botao-recircular-ar-carro",
+  "idioma": "pt-BR",
+  "nicho": "ciencia",
+  "formato": "explicacao",
+  "tipo_gancho": "pergunta",
+  "titulo": "Para que serve o botão de recirculação do ar do carro?",
+  "legenda": "O botão da setinha fecha a entrada de ar de fora: o carro gela mais rápido e a fumaça da rua fica do lado de fora. Mas o gás carbônico da respiração vai se acumulando, e estudos ligam isso a cansaço e falta de concentração. Em viagem longa ou com o carro cheio, volte pro ar de fora de vez em quando: você deixa ligado direto?",
+  "hashtags": [
+    "#carro",
+    "#arcondicionado",
+    "#dicasdecarro",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "https://autopapo.com.br/blog-do-boris/recircular-ar-condicionado-o-que-e",
+    "https://canaltech.com.br/carros/recirculacao-botao-e-truque-para-o-carro-gelar-mais-rapido-mas-exige-atencao/",
+    "https://dl.tufts.edu/concern/pdfs/zc77t205b",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5544137"
+  ],
+  "hipotese": "Teste de formato: \"para que serve X?\" (explicacao), padrão viral da pesquisa de 2026-12-21 (L do câmbio, 3,3 mi em 3 dias). Mede o % de views que passam dos primeiros segundos (engajadas/views na Windsor) e as views da busca, contra os mito-vs-fato da semana (garrafa: 60,5% engajadas, 46% assistido).",
+  "tela": {
+    "gancho": {
+      "pilula": "ESSE BOTÃO DO AR DO CARRO...",
+      "pergunta": "PRA QUE SERVE?",
+      "no_final": "NO FINAL: QUANDO DESLIGAR!"
+    },
+    "passos": [
+      {
+        "pilula": "O BOTÃO",
+        "titulo": "O QUE ELE FAZ",
+        "cor": "azul",
+        "descricao": [
+          "Ele *fecha a entrada* do ar de fora:",
+          "o carro *usa só o ar de dentro*."
+        ],
+        "selo": {
+          "texto": "SÓ AR DE DENTRO!",
+          "quando": "dentro"
+        },
+        "rotulos": [
+          {
+            "texto": "entrada de ar",
+            "quando": "entrada",
+            "ate": "usando",
+            "pos": [
+              60,
+              760
+            ],
+            "alvo": [
+              350,
+              902
+            ]
+          }
+        ]
+      },
+      {
+        "pilula": "VANTAGEM",
+        "titulo": "O LADO BOM",
+        "cor": "roxo",
+        "descricao": [
+          "*Gela mais rápido*: o ar que volta já tá frio.",
+          "E *barra a fumaça* e a poeira da rua."
+        ],
+        "selo": {
+          "texto": "FUMAÇA FICA FORA!",
+          "quando": "fumaça"
+        }
+      },
+      {
+        "pilula": "O PERIGO",
+        "titulo": "O LADO RUIM",
+        "cor": "vermelho",
+        "descricao": [
+          "*Gás carbônico* da respiração *fica preso*:",
+          "2 pessoas, meia hora: *7 vezes* o de fora."
+        ],
+        "selo": {
+          "texto": "CANSA E DISTRAI!",
+          "quando": "cansaço"
+        }
+      },
+      {
+        "pilula": "O CERTO",
+        "titulo": "COMO USAR",
+        "cor": "verde",
+        "descricao": [
+          "Use pra *gelar* ou *fugir da fumaça*.",
+          "Viagem longa? *Volte pro ar de fora*."
+        ],
+        "selo": {
+          "texto": "AR DE FORA DE VOLTA!",
+          "quando": "volte"
+        }
+      }
+    ],
+    "enquete": "VOCÊ DEIXA LIGADO DIRETO?",
+    "fim": {
+      "descricao": [
+        "Vai *pegar estrada* nas férias?",
+        "*Manda pra quem vai dirigir*!"
+      ],
+      "selo": "SEGUE O FAÍSCA!"
+    }
+  },
+  "cenas": [
+    {
+      "passo": 0,
+      "narracao": "Esse botão com a setinha dando a volta... pra que serve?",
+      "pose": [
+        "apontando",
+        "pensando@serve"
+      ],
+      "destaques": {
+        "setinha": "laranja"
+      }
+    },
+    {
+      "passo": 1,
+      "narracao": "Ele fecha a entrada de ar de fora: o carro fica usando só o ar de dentro.",
+      "pose": [
+        "explicando",
+        "olhala@usando"
+      ],
+      "destaques": {
+        "fecha a entrada": "azul",
+        "ar de dentro": "azul"
+      }
+    },
+    {
+      "passo": 2,
+      "narracao": "Por isso gela mais rápido: o ar que volta já tá frio. E barra a fumaça e a poeira da rua.",
+      "pose": [
+        "joinha",
+        "explicando@barra"
+      ],
+      "destaques": {
+        "gela mais rápido": "verde",
+        "barra a fumaça": "verde"
+      }
+    },
+    {
+      "passo": 3,
+      "narracao": "Só que o gás carbônico da respiração fica preso: com duas pessoas, em meia hora, chega a sete vezes o de fora. E isso pode dar cansaço e tirar a atenção.",
+      "pose": [
+        "nervoso",
+        "surpreso@sete",
+        "nervoso@cansaço"
+      ],
+      "destaques": {
+        "gás carbônico": "vermelho",
+        "sete vezes": "azul"
+      }
+    },
+    {
+      "passo": 4,
+      "narracao": "Use pra gelar ou fugir da fumaça. Em viagem longa ou com o carro cheio, volte pro ar de fora de vez em quando.",
+      "pose": [
+        "joinha",
+        "explicando@viagem"
+      ],
+      "destaques": {
+        "volte pro ar de fora": "verde"
+      }
+    },
+    {
+      "passo": 4,
+      "enquete": true,
+      "narracao": "E você, deixa ele ligado direto? Comenta aí: sim ou não.",
+      "pose": [
+        "pensando",
+        "explicando@comenta"
+      ]
+    },
+    {
+      "passo": "fim",
+      "narracao": "Antes de pegar estrada, dá uma olhada...",
+      "pose": "acenando"
+    }
+  ]
+}
