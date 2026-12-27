@@ -75,6 +75,16 @@ _Cada item entra com a nota, o número de vídeos e a data._
   YouTube, parada. A panela de pressão (no ar desde 25/12 às 19h) tinha 1.258 views no YouTube com 12 h,
   a largada mais rápida dos três (a garrafa tinha 1.199 com 36 h; o pisca-pisca, 556 com 12 h).
   (1 vídeo de cada: pista, não prova.)
+  Em 2026-12-27, pelos números públicos do YouTube: a panela, com 36 h, tinha 1.278 views (1.258 com
+  12 h). Fez quase tudo no primeiro dia e parou, como os outros: os três deste projeto pararam entre
+  1.170 e 1.280 views, na mediana dos antigos (1.283). A largada rápida não mudou o total. Entre os
+  antigos, só o do etanol (2.552) e o do celular no posto (1.727) passaram bem desse ponto, os dois
+  sobre combustível, com prejuízo ou perigo no título. A meta é passar de umas 1.300 views, não chegar
+  lá mais cedo. O botão de recircular o ar, com 12 h, tinha só 6 views (a panela tinha 1.258 com as
+  mesmas 12 h), com o envio igual ao da panela (público, mesma categoria e idioma): pode ser atraso do
+  YouTube, a conferir em 28/12. No Instagram, a panela teve 193 views com 36 h, o melhor começo dos
+  três lá (a garrafa tem 111; o pisca-pisca, 130), com 24% assistido. TikTok: 0 views nos quatro.
+  (3 vídeos: pista, não prova.)
 
 ## Evitar
 
@@ -92,6 +102,8 @@ Do canal (26 Shorts de 18/11 a 09/12, feitos antes deste projeto; números em
 - **Vídeo marcado como português de Portugal:** os 26 saíram com título e descrição em `pt-PT` e sem
   idioma do vídeo; o público é do Brasil. Nos padrões de envio do YouTube Studio, usar português do
   Brasil. (2026-12-17.)
+  Em 2026-12-27, os vídeos novos ainda saem com `pt-PT`, mas 98,7% das views dos últimos 30 dias
+  vieram do Brasil (Windsor): a marcação não está desviando o público.
 
 Das prévias feitas neste projeto:
 
@@ -157,9 +169,9 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
 
 | Hipótese | Variável | Vídeos | Resultado parcial |
 |---|---|---|---|
-| "Para que serve X?", sobre um detalhe de um objeto comum, segura mais gente no começo e traz mais views da busca que o mito-vs-fato (padrão viral da pesquisa de 2026-12-21: "Para que serve o L do câmbio automático?", 3,3 milhões em 3 dias) | formato: explicacao | `botao-recircular-ar-carro` (roteiro de 26/12, 47 s, esperando a narração) | 0 no ar |
+| "Para que serve X?", sobre um detalhe de um objeto comum, segura mais gente no começo e traz mais views da busca que o mito-vs-fato (padrão viral da pesquisa de 2026-12-21: "Para que serve o L do câmbio automático?", 3,3 milhões em 3 dias) | formato: explicacao | `botao-recircular-ar-carro` (no ar desde 26/12, 19h; 39 s) | 6 views no YouTube com 12 h, contra 1.258 da panela no mesmo ponto; a conferir em 28/12 (2026-12-27) |
 | Comparação com a resposta só no fim segura mais gente até o fim e rende mais votos na enquete que o mito-vs-fato (padrão viral da mesma pesquisa: quiz dos carros clássicos, 1,5 milhão) | formato: comparacao | pauta de 28/12 (ar-condicionado ou janela) | ainda sem vídeo |
-| Vídeo de 40 a 42 s, com passos mais curtos (uma ideia e um desenho por passo), segura mais gente do meio para o fim que os de 44 a 47 s (a garrafa, com 44 s, teve 46% assistido no YouTube; mediana dos 16 antigos com mais de 400 views, 55%) | duração | panela de pressão (no ar em 25/12) | A panela saiu com 44 s (a gravação foi mais lenta que a estimativa de 42 s), quase a duração da garrafa: mede mais os 3 passos curtos que a duração. Contra a hipótese: o pisca-pisca, com 46 s, teve 64% (2026-12-26). Retenção da panela ainda fora da Windsor. |
+| Vídeo de 40 a 42 s, com passos mais curtos (uma ideia e um desenho por passo), segura mais gente do meio para o fim que os de 44 a 47 s (a garrafa, com 44 s, teve 46% assistido no YouTube; mediana dos 16 antigos com mais de 400 views, 55%) | duração | panela de pressão (no ar em 25/12); botão de recircular o ar (39 s, no ar em 26/12, que também testa o formato) | A panela saiu com 44 s (a gravação foi mais lenta que a estimativa de 42 s), quase a duração da garrafa: mede mais os 3 passos curtos que a duração. Contra a hipótese: o pisca-pisca, com 46 s, teve 64% (2026-12-26). Retenção da panela e do botão ainda fora da Windsor (2026-12-27). |
 | Pergunta-resposta com o gancho num número e a conta montada na tela segura mais gente até o fim que o mito-vs-fato (o pisca-pisca teve 64% assistido no YouTube; a garrafa, 46%) | formato: pergunta-resposta, gancho: numero | pisca-pisca; próximas pautas a partir da pesquisa de 28/12 | 1 vídeo (2026-12-26) |
 
 ## Histórico de decisões

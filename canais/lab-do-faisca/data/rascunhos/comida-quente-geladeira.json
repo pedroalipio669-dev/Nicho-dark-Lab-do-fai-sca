@@ -1,0 +1,198 @@
+{
+  "id": "comida-quente-geladeira",
+  "idioma": "pt-BR",
+  "nicho": "ciencia",
+  "formato": "mito-vs-fato",
+  "tipo_gancho": "contradicao",
+  "titulo": "Pode colocar comida quente na geladeira?",
+  "legenda": "Pode, sim: o erro é deixar a panela horas esfriando na pia. Entre 5 e 60 °C as bactérias podem dobrar a cada 20 minutos, por isso o limite fora da geladeira é de 2 horas (1 hora acima de 32 °C). Divida o panelão em potes rasos, tampe e guarde logo: você espera esfriar na pia?",
+  "hashtags": [
+    "#cozinha",
+    "#dicasdecozinha",
+    "#geladeira",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/ceias-de-fim-de-ano-dicas-da-anvisa-para-evitar-problemas-com-a-comida-e-ter-uma-noite-feliz",
+    "https://www.ndsu.edu/agriculture/extension/publications/questions-and-answers-about-storing-food-refrigerator",
+    "https://hgic.clemson.edu/factsheet/effects-of-temperature-on-food/",
+    "https://hgic.clemson.edu/factsheet/deli-other-take-out-foods/"
+  ],
+  "hipotese": "Fórmula do canal (segurança) com as sobras das festas e gancho de contradição: o que muita gente acha certo (esperar esfriar na pia) é o erro. Mede se passa de umas 1.300 views no YouTube, o ponto em que os últimos vídeos pararam, e os comentários da enquete, que pergunta o hábito de quem vê. A conta na tela (1 bactéria vira 64 em 2 horas) repete o que segurou gente no pisca-pisca.",
+  "tela": {
+    "gancho": {
+      "pilula": "COMIDA QUENTE NA GELADEIRA...",
+      "pergunta": "PODE OU NÃO?",
+      "no_final": "NO FINAL: O TRUQUE DO POTE RASO!"
+    },
+    "passos": [
+      {
+        "pilula": "O ERRO",
+        "titulo": "FORA DA GELADEIRA",
+        "cor": "vermelho",
+        "descricao": [
+          "Entre *5 e 60 graus*, as bactérias",
+          "podem *dobrar a cada 20 minutos*."
+        ],
+        "selo": {
+          "texto": "ZONA DE PERIGO!",
+          "quando": "graus"
+        }
+      },
+      {
+        "pilula": "A CONTA",
+        "titulo": "EM 2 HORAS",
+        "cor": "roxo",
+        "descricao": [
+          "Dobrando 6 vezes, *1 vira 64*.",
+          "Limite: *2 horas* (no calor forte, *1 hora*)."
+        ],
+        "selo": {
+          "texto": "2 HORAS NO MÁXIMO!",
+          "quando": "regra"
+        }
+      },
+      {
+        "pilula": "PODE QUENTE",
+        "titulo": "PODE QUENTE, SIM",
+        "cor": "azul",
+        "descricao": [
+          "Guarde *ainda quente*, sem esperar.",
+          "O problema é o *panelão*: esfria devagar."
+        ],
+        "selo": {
+          "texto": "DEMORA PRA ESFRIAR!",
+          "quando": "demora"
+        },
+        "rotulos": [
+          {
+            "texto": "por dentro, ainda quente",
+            "quando": "dentro",
+            "pos": [
+              468,
+              640
+            ],
+            "alvo": [
+              670,
+              1012
+            ]
+          }
+        ]
+      },
+      {
+        "pilula": "O CERTO",
+        "titulo": "POTE RASO",
+        "cor": "verde",
+        "descricao": [
+          "Potes *rasos* (até *5 cm*), com tampa.",
+          "Na geladeira, *até 3 dias*."
+        ],
+        "selo": {
+          "texto": "POTE RASO, NA HORA!",
+          "cor": "verde",
+          "quando": "rasos"
+        },
+        "rotulos": [
+          {
+            "texto": "até 5 cm de altura",
+            "quando": "centímetros",
+            "pos": [
+              40,
+              610
+            ],
+            "alvo": [
+              522,
+              699
+            ],
+            "ate": "coma"
+          }
+        ]
+      }
+    ],
+    "enquete": "VOCÊ ESPERA ESFRIAR NA PIA?",
+    "fim": {
+      "descricao": [
+        "Vai sobrar comida no *Ano-Novo*?",
+        "*Manda pra quem cozinha* aí!"
+      ],
+      "selo": "SEGUE O FAÍSCA!"
+    }
+  },
+  "cenas": [
+    {
+      "passo": 0,
+      "narracao": "Pode colocar comida quente na geladeira? O erro é deixar a panela horas esfriando na pia.",
+      "pose": [
+        "apontando",
+        "nervoso@erro"
+      ],
+      "destaques": {
+        "quente": "laranja",
+        "erro": "vermelho"
+      }
+    },
+    {
+      "passo": 1,
+      "narracao": "Porque entre cinco e sessenta graus, as bactérias se multiplicam rápido: podem dobrar a cada vinte minutos.",
+      "pose": [
+        "explicando",
+        "surpreso@dobrar"
+      ],
+      "destaques": {
+        "cinco e sessenta graus": "vermelho",
+        "dobrar": "laranja"
+      }
+    },
+    {
+      "passo": 2,
+      "narracao": "Em duas horas, isso dá seis vezes: uma pode virar sessenta e quatro. Daí a regra: no máximo duas horas fora da geladeira. Acima de trinta e dois graus, só uma.",
+      "pose": [
+        "explicando",
+        "surpreso@sessenta",
+        "joinha@regra"
+      ],
+      "destaques": {
+        "sessenta e quatro": "vermelho",
+        "no máximo duas horas": "azul"
+      }
+    },
+    {
+      "passo": 3,
+      "narracao": "Então pode guardar ainda quente, sim. O cuidado é com o panelão: muita comida junta demora pra esfriar por dentro.",
+      "pose": [
+        "joinha",
+        "nervoso@panelão"
+      ],
+      "destaques": {
+        "ainda quente": "verde",
+        "panelão": "vermelho"
+      }
+    },
+    {
+      "passo": 4,
+      "narracao": "O certo: divida em potes rasos, de até cinco centímetros, tampe e guarde logo. E coma em até três dias.",
+      "pose": [
+        "joinha",
+        "explicando@coma"
+      ],
+      "destaques": {
+        "potes rasos": "verde",
+        "três dias": "azul"
+      }
+    },
+    {
+      "passo": 4,
+      "enquete": true,
+      "narracao": "E você, espera esfriar na pia? Comenta aí: sim ou não.",
+      "pose": [
+        "pensando",
+        "explicando@comenta"
+      ]
+    },
+    {
+      "passo": "fim",
+      "narracao": "Na ceia de Ano-Novo, quando alguém perguntar...",
+      "pose": "acenando"
+    }
+  ]
+}
