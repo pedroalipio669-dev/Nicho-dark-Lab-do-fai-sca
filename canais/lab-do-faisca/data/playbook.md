@@ -85,6 +85,16 @@ _Cada item entra com a nota, o número de vídeos e a data._
   YouTube, a conferir em 28/12. No Instagram, a panela teve 193 views com 36 h, o melhor começo dos
   três lá (a garrafa tem 111; o pisca-pisca, 130), com 24% assistido. TikTok: 0 views nos quatro.
   (3 vídeos: pista, não prova.)
+  Em 2026-12-28, pelos números públicos do YouTube: a comida quente (no ar desde 27/12 às 19h) tinha
+  1.007 views com 12 h, no ritmo dos outros; a panela, 1.282 com 60 h (parada desde as 36 h); a garrafa,
+  1.226; o pisca-pisca, 1.178. Pela Windsor, a panela (44 s, 3 passos curtos) foi assistida em média por
+  57% da duração (29 s por view), entre a garrafa (46%) e o pisca-pisca (64%), mas só 52% das views
+  passaram dos primeiros segundos (garrafa, 60%; pisca-pisca, 59%): a largada mais rápida veio com o
+  começo mais fraco. O botão de recircular o ar seguia com 10 views no YouTube com 36 h, com o envio igual
+  ao dos outros (público, processado, mesma categoria e idioma): o YouTube não distribuiu o vídeo. No
+  Instagram, o botão fez 142 views com 36 h (os outros, de 111 a 193). TikTok: 0 views nos cinco. Nota de
+  48 h (`aprender`): panela +0,86, garrafa −0,34, pisca-pisca −0,52. (3 vídeos com 48 h: pista, não
+  prova.)
 
 ## Evitar
 
@@ -141,6 +151,7 @@ formatos dele; as de imagens e mapas, só no modo imagens):
   Em 2026-12-25, os dois seguiam com 0 views no TikTok pelo Buffer (com 60 h e 36 h no ar).
   Em 2026-12-26, os três (garrafa, pisca-pisca e panela) seguiam com 0 views no TikTok pelo Buffer,
   com 84 h, 60 h e 12 h no ar.
+  Em 2026-12-28, os cinco vídeos seguiam com 0 views no TikTok pelo Buffer, de 12 h a 132 h no ar.
   Conta comercial não entra no Creator Rewards.
 
 ## Preferências do dono
@@ -169,10 +180,11 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
 
 | Hipótese | Variável | Vídeos | Resultado parcial |
 |---|---|---|---|
-| "Para que serve X?", sobre um detalhe de um objeto comum, segura mais gente no começo e traz mais views da busca que o mito-vs-fato (padrão viral da pesquisa de 2026-12-21: "Para que serve o L do câmbio automático?", 3,3 milhões em 3 dias) | formato: explicacao | `botao-recircular-ar-carro` (no ar desde 26/12, 19h; 39 s) | 6 views no YouTube com 12 h, contra 1.258 da panela no mesmo ponto; a conferir em 28/12 (2026-12-27) |
-| Comparação com a resposta só no fim segura mais gente até o fim e rende mais votos na enquete que o mito-vs-fato (padrão viral da mesma pesquisa: quiz dos carros clássicos, 1,5 milhão) | formato: comparacao | pauta de 28/12 (ar-condicionado ou janela) | ainda sem vídeo |
-| Vídeo de 40 a 42 s, com passos mais curtos (uma ideia e um desenho por passo), segura mais gente do meio para o fim que os de 44 a 47 s (a garrafa, com 44 s, teve 46% assistido no YouTube; mediana dos 16 antigos com mais de 400 views, 55%) | duração | panela de pressão (no ar em 25/12); botão de recircular o ar (39 s, no ar em 26/12, que também testa o formato) | A panela saiu com 44 s (a gravação foi mais lenta que a estimativa de 42 s), quase a duração da garrafa: mede mais os 3 passos curtos que a duração. Contra a hipótese: o pisca-pisca, com 46 s, teve 64% (2026-12-26). Retenção da panela e do botão ainda fora da Windsor (2026-12-27). |
-| Pergunta-resposta com o gancho num número e a conta montada na tela segura mais gente até o fim que o mito-vs-fato (o pisca-pisca teve 64% assistido no YouTube; a garrafa, 46%) | formato: pergunta-resposta, gancho: numero | pisca-pisca; próximas pautas a partir da pesquisa de 28/12 | 1 vídeo (2026-12-26) |
+| "Para que serve X?", sobre um detalhe de um objeto comum, segura mais gente no começo e traz mais views da busca que o mito-vs-fato (padrão viral da pesquisa de 2026-12-21: "Para que serve o L do câmbio automático?", 3,3 milhões em 3 dias) | formato: explicacao | `botao-recircular-ar-carro` (no ar desde 26/12, 19h; 39 s) | 6 views no YouTube com 12 h, contra 1.258 da panela no mesmo ponto (2026-12-27). Com 36 h, 10 views (a comida quente fez 1.007 com 12 h), com o envio igual ao dos outros: o YouTube não distribuiu o vídeo, e o formato não pode ser medido por ele. No Instagram, 142 views com 36 h, no normal dos outros (111 a 193). A conferir pelo dono no YouTube Studio: algum aviso no vídeo (2026-12-28) |
+| Comparação com a resposta só no fim segura mais gente até o fim e rende mais votos na enquete que o mito-vs-fato (padrão viral da mesma pesquisa: quiz dos carros clássicos, 1,5 milhão) | formato: comparacao | `ar-condicionado-ou-janela` (roteiro de 28/12) | ainda sem vídeo |
+| Vídeo de 40 a 42 s, com passos mais curtos (uma ideia e um desenho por passo), segura mais gente do meio para o fim que os de 44 a 47 s (a garrafa, com 44 s, teve 46% assistido no YouTube; mediana dos 16 antigos com mais de 400 views, 55%) | duração | panela de pressão (no ar em 25/12); botão de recircular o ar (39 s, no ar em 26/12, que também testa o formato) | A panela saiu com 44 s (a gravação foi mais lenta que a estimativa de 42 s), quase a duração da garrafa: mede mais os 3 passos curtos que a duração. Contra a hipótese: o pisca-pisca, com 46 s, teve 64% (2026-12-26). Retenção da panela e do botão ainda fora da Windsor (2026-12-27). Pela Windsor, a panela (44 s, 3 passos curtos) teve 57% assistido, entre a garrafa (46%, 44 s) e o pisca-pisca (64%, 46 s): até aqui, a duração não separa os vídeos. O botão (39 s) não foi distribuído no YouTube e não mede nada (2026-12-28). |
+| Pergunta-resposta com o gancho num número e a conta montada na tela segura mais gente até o fim que o mito-vs-fato (o pisca-pisca teve 64% assistido no YouTube; a garrafa, 46%) | formato: pergunta-resposta, gancho: numero | pisca-pisca; rolha do espumante (pauta de 31/12) | 1 vídeo (2026-12-26) |
+| Título de emergência com "NUNCA faça X" ("Pneu estourou na estrada? NUNCA pise fundo no freio") segura mais gente nos primeiros segundos e traz mais views que o título "Pode...?" (padrão viral da pesquisa de 2026-12-28: um canal de 6,1 mil inscritos fez 1,7 milhão duas vezes com emergências no carro, em desenho 2D) | título e gancho | pauta de 3/1 (pneu estourou), contra a comida quente (27/12, mito-vs-fato com gancho de contradição e título "Pode...?") | ainda sem vídeo |
 
 ## Histórico de decisões
 
