@@ -1,0 +1,171 @@
+{
+  "id": "ar-condicionado-ou-janela",
+  "idioma": "pt-BR",
+  "nicho": "ciencia",
+  "formato": "comparacao",
+  "tipo_gancho": "pergunta",
+  "titulo": "Ar-condicionado ou janela aberta: qual gasta mais combustível?",
+  "legenda": "Na cidade e até uns 100 km/h, a janela aberta gasta menos combustível que o ar-condicionado. Num teste de um laboratório do governo americano, com o ar no máximo, o ar gastou mais até uns 110 km/h, num sedã e num SUV. E você: na estrada, liga o ar?",
+  "hashtags": [
+    "#arcondicionado",
+    "#combustivel",
+    "#estrada",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "https://www.osti.gov/biblio/1092236-effects-air-conditioner-use-real-world-fuel-economy",
+    "https://autopapo.com.br/noticia/janela-aberta-consumo/",
+    "https://autopapo.com.br/noticia/ar-condicionado-consumo-entenda/"
+  ],
+  "hipotese": "Teste: muda só o formato, para comparação (os dois lados, o teste e o veredito só no fim), com a fórmula do canal (combustível e carro, no calorão e nas viagens de fim de ano) e o gancho de pergunta da garrafa e da panela. Mede se a retenção passa dos 57% da panela, se mais gente fica até o fim e os votos da enquete (na estrada, liga o ar: sim ou não).",
+  "tela": {
+    "gancho": {
+      "pilula": "AR-CONDICIONADO OU JANELA ABERTA...",
+      "pergunta": "QUAL GASTA MAIS?",
+      "no_final": "NO FINAL: O RESULTADO DO TESTE!"
+    },
+    "passos": [
+      {
+        "pilula": "O AR",
+        "titulo": "O AR-CONDICIONADO",
+        "cor": "azul",
+        "descricao": [
+          "O compressor *rouba força do motor*.",
+          "E o motor *queima mais* pra compensar."
+        ],
+        "selo": {
+          "texto": "GASTA COMBUSTÍVEL!",
+          "quando": "queima"
+        }
+      },
+      {
+        "pilula": "A JANELA",
+        "titulo": "A JANELA ABERTA",
+        "cor": "laranja",
+        "descricao": [
+          "O vento entra e *segura o carro*.",
+          "Quanto mais rápido, *mais ele segura*."
+        ],
+        "selo": {
+          "texto": "O VENTO SEGURA!",
+          "quando": "rápido"
+        }
+      },
+      {
+        "pilula": "O TESTE",
+        "titulo": "O TESTE",
+        "cor": "roxo",
+        "descricao": [
+          "Laboratório do *governo dos EUA*:",
+          "sedã e SUV, com o *ar no máximo*."
+        ],
+        "selo": {
+          "texto": "O AR GASTOU MAIS!",
+          "quando": "gastou"
+        }
+      },
+      {
+        "pilula": "VEREDITO",
+        "titulo": "O VEREDITO",
+        "cor": "verde",
+        "descricao": [
+          "Até *100 km/h*: janela aberta gasta menos.",
+          "Acima disso, *depende do carro*."
+        ],
+        "selo": {
+          "texto": "ATÉ 100: JANELA!",
+          "cor": "verde",
+          "quando": "menos"
+        }
+      }
+    ],
+    "enquete": "NA ESTRADA, VOCÊ LIGA O AR?",
+    "fim": {
+      "descricao": [
+        "Vai encarar *estrada no calorão*?",
+        "*Manda pra quem vai no volante*!"
+      ],
+      "selo": "SEGUE O FAÍSCA!"
+    }
+  },
+  "cenas": [
+    {
+      "passo": 0,
+      "narracao": "Ar-condicionado ou janela aberta: qual gasta mais combustível? A resposta depende do velocímetro.",
+      "pose": [
+        "apontando",
+        "pensando@depende"
+      ],
+      "destaques": {
+        "Ar-condicionado": "azul",
+        "janela aberta": "laranja"
+      }
+    },
+    {
+      "passo": 1,
+      "narracao": "O ar não sai de graça: o compressor rouba força do motor, que queima mais pra compensar.",
+      "pose": [
+        "explicando",
+        "nervoso@queima"
+      ],
+      "destaques": {
+        "compressor": "azul",
+        "queima mais": "vermelho"
+      }
+    },
+    {
+      "passo": 2,
+      "narracao": "A janela também cobra: o vento entra e segura o carro. Na cidade, quase nada. Quanto mais rápido, mais ele segura.",
+      "pose": [
+        "explicando",
+        "joinha@cidade",
+        "nervoso@rápido"
+      ],
+      "destaques": {
+        "quase nada": "verde",
+        "mais rápido": "vermelho"
+      }
+    },
+    {
+      "passo": 3,
+      "narracao": "Um laboratório do governo americano testou num sedã e num SUV, com o ar no máximo. Até uns cento e dez por hora, o ar gastou mais nos dois.",
+      "pose": [
+        "explicando",
+        "olhala@cento",
+        "surpreso@gastou"
+      ],
+      "destaques": {
+        "ar no máximo": "azul",
+        "o ar gastou mais": "vermelho"
+      }
+    },
+    {
+      "passo": 4,
+      "narracao": "No sedã, a janela só empatou perto dos cento e vinte. No SUV, nem isso. Então: na cidade e até uns cem, janela aberta gasta menos. Acima, depende do carro.",
+      "pose": [
+        "explicando",
+        "surpreso@nem",
+        "joinha@então",
+        "pensando@acima"
+      ],
+      "destaques": {
+        "janela aberta gasta menos": "verde",
+        "depende do carro": "azul"
+      }
+    },
+    {
+      "passo": 4,
+      "enquete": true,
+      "narracao": "Na estrada, você liga o ar? Comenta aí: sim ou não.",
+      "pose": [
+        "pensando",
+        "explicando@comenta"
+      ]
+    },
+    {
+      "passo": "fim",
+      "narracao": "Na próxima viagem, quando bater a dúvida...",
+      "pose": "acenando"
+    }
+  ]
+}
