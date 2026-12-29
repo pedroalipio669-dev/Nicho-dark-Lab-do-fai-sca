@@ -144,9 +144,17 @@ formatos dele; as de imagens e mapas, só no modo imagens):
   que falhou, conferir quantos vídeos subiram ao YouTube nas 24 h anteriores: no máximo 1.
   Em 2026-12-28, o ar-condicionado ou janela falhou no YouTube ("This post would go over this channel's
   daily posting limit") 24 h e 2 min depois do vídeo anterior deste projeto (a comida, que saiu em 27/12
-  às 19h). Pela regra de 2 posts em 24 h, outro post entrou no YouTube do canal pelo Buffer nesse
-  intervalo, fora desta conversa (a conferir pelo dono). O vídeo saiu no TikTok e no Instagram; o post do
-  YouTube ficou guardado no Buffer, para o dono mandar de novo de lá.
+  às 19h). Na hora, a suspeita foi outro post no YouTube do canal pelo Buffer nesse intervalo; com a
+  recusa de 2026-12-29 (abaixo), a causa mais provável é o Buffer ter parado de publicar sozinho no
+  YouTube no plano grátis. O vídeo saiu no TikTok e no Instagram; o post do YouTube ficou guardado no
+  Buffer.
+- **YouTube parou no plano grátis do Buffer (2026-12-29):** ao agendar o celular no sol, o Buffer recusou
+  criar o post do YouTube: "Automatic publishing to YouTube is not available on the Free plan right now.
+  Use notification scheduling (Notify Me) instead, or upgrade your plan." TikTok e Instagram foram
+  agendados normalmente. Enquanto o plano for o grátis, o YouTube não sai sozinho: o dono sobe o vídeo à
+  mão no YouTube Studio, ou decide por um plano pago (o Essentials, pela página de preços do Buffer em
+  2026-12-29, sai por uns US$ 6 por rede por mês). Vídeo postado à mão não tem o id do YouTube no
+  registro: as métricas dele no YouTube não entram sozinhas pelo `registrar-youtube`.
 - **Faixas pretas em cima e embaixo da imagem:** no estilo desenho, o Flux às vezes desenha a cena como
   um quadro de cinema dentro do quadrado (65 px de preto em cima e embaixo, num teste de 2026-12-17). O
   fim do `estilo_visual` pede imagem até as bordas; nos 3 testes seguintes, sem faixas. Conferir nos
