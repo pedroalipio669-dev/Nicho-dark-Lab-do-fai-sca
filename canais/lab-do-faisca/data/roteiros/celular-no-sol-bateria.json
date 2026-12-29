@@ -1,0 +1,169 @@
+{
+  "id": "celular-no-sol-bateria",
+  "idioma": "pt-BR",
+  "nicho": "ciencia",
+  "formato": "mito-vs-fato",
+  "tipo_gancho": "pergunta",
+  "titulo": "Deixar o celular no sol estraga a bateria?",
+  "legenda": "Deixar o celular no sol pode estragar a bateria pra sempre. Os fabricantes pedem de 0 a 35 °C, e num teste no Arizona o carro fechado chegou a quase 47 °C por dentro em uma hora no sol. E você: já esqueceu o celular no carro?",
+  "hashtags": [
+    "#celular",
+    "#bateria",
+    "#calor",
+    "#curiosidades"
+  ],
+  "fontes": [
+    "https://support.apple.com/118431",
+    "https://www.apple.com/batteries/maximizing-performance/",
+    "https://www.samsung.com/br/support/galaxy-battery/care-and-maintenance/",
+    "https://news.asu.edu/20180516-discoveries-asu-study-hot-cars-can-hit-deadly-temperatures-within-one-hour"
+  ],
+  "hipotese": "Fórmula do canal (dinheiro) na onda de calor, que vai até 1º/1: views acima de 1.300 no YouTube e views da busca. Também mede se um assunto da casa toda, como a comida quente (1.777 views e 16 compartilhamentos no Instagram com 36 h), espalha de novo no Instagram.",
+  "tela": {
+    "gancho": {
+      "pilula": "DEIXOU O CELULAR NO SOL...",
+      "pergunta": "ESTRAGA A BATERIA?",
+      "no_final": "NO FINAL: O QUE FAZER QUANDO ESQUENTA!"
+    },
+    "passos": [
+      {
+        "pilula": "LIMITE",
+        "titulo": "O LIMITE",
+        "cor": "azul",
+        "descricao": [
+          "Os fabricantes pedem: *de 0 a 35 °C*.",
+          "Desligado, *guardar no calor* também estraga."
+        ],
+        "selo": {
+          "texto": "ATÉ 35 °C!",
+          "quando": "cinco"
+        }
+      },
+      {
+        "pilula": "CARRO",
+        "titulo": "O CARRO NO SOL",
+        "cor": "vermelho",
+        "descricao": [
+          "Teste no Arizona: *1 hora* no sol.",
+          "Ar: *quase 47 °C*. Painel: *quase 70 °C*."
+        ],
+        "selo": {
+          "texto": "PASSA DO LIMITE!",
+          "quando": "painel"
+        }
+      },
+      {
+        "pilula": "BATERIA",
+        "titulo": "A BATERIA",
+        "cor": "laranja",
+        "descricao": [
+          "Acima de 35 °C, ela *perde capacidade*.",
+          "A carga *dura menos*, e *não volta*."
+        ],
+        "selo": {
+          "texto": "PRA SEMPRE!",
+          "quando": "sempre"
+        }
+      },
+      {
+        "pilula": "O CERTO",
+        "titulo": "O CERTO",
+        "cor": "verde",
+        "descricao": [
+          "Celular no painel? *Nem pensar*.",
+          "Esquentou? *Desliga e põe na sombra*."
+        ],
+        "selo": {
+          "texto": "SOMBRA!",
+          "cor": "verde",
+          "quando": "sombra"
+        }
+      }
+    ],
+    "enquete": "JÁ ESQUECEU O CELULAR NO CARRO?",
+    "fim": {
+      "descricao": [
+        "Conhece quem *larga o celular no painel*?",
+        "*Manda esse vídeo* pra essa pessoa!"
+      ],
+      "selo": "SEGUE O FAÍSCA!"
+    }
+  },
+  "cenas": [
+    {
+      "passo": 0,
+      "narracao": "Deixar o celular no sol estraga a bateria? Pode estragar, e não tem volta.",
+      "pose": [
+        "apontando",
+        "nervoso@pode"
+      ],
+      "destaques": {
+        "não tem volta": "vermelho"
+      }
+    },
+    {
+      "passo": 1,
+      "narracao": "Os fabricantes pedem: use entre zero e trinta e cinco graus. E até desligado, guardar no calor também estraga.",
+      "pose": [
+        "explicando",
+        "nervoso@calor"
+      ],
+      "destaques": {
+        "trinta e cinco graus": "azul",
+        "também estraga": "vermelho"
+      }
+    },
+    {
+      "passo": 2,
+      "narracao": "Só que o carro fechado no sol passa disso fácil. Num teste no Arizona, num calorão, em uma hora, o ar lá dentro chegou a quase quarenta e sete graus. E o painel, a quase setenta.",
+      "pose": [
+        "explicando",
+        "olhala@arizona",
+        "surpreso@painel"
+      ],
+      "destaques": {
+        "quarenta e sete graus": "vermelho",
+        "quase setenta": "vermelho"
+      }
+    },
+    {
+      "passo": 3,
+      "narracao": "Acima dos trinta e cinco, a bateria pode perder capacidade pra sempre: a carga passa a durar menos, e não volta quando esfria.",
+      "pose": [
+        "explicando",
+        "nervoso@sempre",
+        "pensando@esfria"
+      ],
+      "destaques": {
+        "pra sempre": "vermelho",
+        "durar menos": "laranja"
+      }
+    },
+    {
+      "passo": 4,
+      "narracao": "Então: celular no painel, nem pensar. Esquentou? Desliga e deixa na sombra até esfriar.",
+      "pose": [
+        "apontando",
+        "joinha@desliga"
+      ],
+      "destaques": {
+        "nem pensar": "vermelho",
+        "na sombra": "verde"
+      }
+    },
+    {
+      "passo": 4,
+      "enquete": true,
+      "narracao": "Você já esqueceu o celular no carro? Comenta aí: sim ou não.",
+      "pose": [
+        "pensando",
+        "explicando@comenta"
+      ]
+    },
+    {
+      "passo": "fim",
+      "narracao": "Antes de largar o celular no painel, lembra...",
+      "pose": "acenando"
+    }
+  ]
+}
