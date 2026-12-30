@@ -105,7 +105,7 @@ _Cada item entra com a nota, o número de vídeos e a data._
   +0,72, pisca-pisca +0,05, garrafa −0,20, botão −0,57. (1 vídeo no Instagram: pista, não prova.)
   Em 2026-12-30: com 60 h, a comida quase parou no Instagram (1.789 views; 1.777 com 36 h) e tinha 1.044
   no YouTube. Pela Windsor, foi o vídeo que menos segurou gente no YouTube: 41% assistido (22 s de 46 s),
-  contra 46% da garrafa, 57% da panela e 64% do pisca-pisca. O gancho de contradição já dá a resposta na
+  contra 46% da garrafa, 58% da panela e 64% do pisca-pisca. O gancho de contradição já dá a resposta na
   primeira frase ("O erro é deixar a panela horas esfriando na pia"): pode espalhar no Instagram e, ao
   mesmo tempo, deixar menos motivo para ficar até o fim no YouTube (1 vídeo: pista). Nota de 48 h
   (`aprender`): comida +0,80, panela +0,12, pisca-pisca −0,02, garrafa −0,07, botão −0,83.
