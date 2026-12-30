@@ -101,7 +101,7 @@ _Cada item entra com a nota, o número de vídeos e a data._
   46 s; os outros, de 23% a 25%). Foi o primeiro vídeo deste projeto que o Instagram espalhou: assunto de
   cozinha, que serve para a casa toda, com o gancho de contradição ("Pode colocar comida quente na
   geladeira? O erro é deixar a panela horas esfriando na pia."). A Windsor vai até 26/12 e não mudou:
-  panela 57%, pisca-pisca 64% e garrafa 46% assistidos no YouTube. Nota de 48 h (`aprender`): panela
+  panela 58%, pisca-pisca 64% e garrafa 46% assistidos no YouTube. Nota de 48 h (`aprender`): panela
   +0,72, pisca-pisca +0,05, garrafa −0,20, botão −0,57. (1 vídeo no Instagram: pista, não prova.)
   Em 2026-12-30: com 60 h, a comida quase parou no Instagram (1.789 views; 1.777 com 36 h) e tinha 1.044
   no YouTube. Pela Windsor, foi o vídeo que menos segurou gente no YouTube: 41% assistido (22 s de 46 s),
