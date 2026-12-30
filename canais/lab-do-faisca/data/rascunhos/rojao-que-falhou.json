@@ -1,0 +1,58 @@
+{
+  "id": "rojao-que-falhou",
+  "idioma": "pt-BR",
+  "nicho": "ciencia",
+  "formato": "mito-vs-fato",
+  "tipo_gancho": "pergunta",
+  "titulo": "Rojão que falhou pode ser aceso de novo?",
+  "legenda": "Rojão que falhou não se acende de novo: mesmo sem estourar, ele ainda pode explodir. Espere pelo menos 20 minutos, de longe, e depois encharque com água antes de jogar fora. Você já viu um rojão falhar?",
+  "hashtags": ["#fogosdeartificio", "#reveillon", "#anonovo", "#curiosidades"],
+  "fontes": [
+    "https://www.correiobraziliense.com.br/brasil/2022/12/5062762-ano-novo-fogos-de-artificio-exigem-prudencia-e-manuseio-correto.html",
+    "https://cpsc.gov/Newsroom/News-Releases/2026/CPSC-Shares-Fireworks-Safety-Tips-as-America-Turns-250",
+    "https://www.dsfire.gov.uk/safety/home/fireworks",
+    "https://www.notts-fire.gov.uk/community/outdoor-safety/fireworks-and-bonfires",
+    "https://www.gov.uk/government/publications/fire-safety-when-celebrating/fire-safety-when-celebrating-accessible",
+    "https://idec.org.br/consultas/dicas-e-direitos/dicas-para-compra-e-manuseio-de-fogos-de-artificios",
+    "https://www.sbp.com.br/?p=63069"
+  ],
+  "hipotese": "Fórmula do canal (segurança) na véspera do Réveillon: views acima de 1.300 e compartilhamentos (um aviso para mandar a quem vai soltar fogos). Também observa o gancho que não entrega a resposta na primeira frase, depois dos 41% assistidos da comida no YouTube.",
+  "tela": {
+    "gancho": {"pilula": "O ROJÃO NÃO ESTOUROU...", "pergunta": "ACENDE DE NOVO?",
+               "no_final": "NO FINAL: O QUE FAZER COM ELE!"},
+    "passos": [
+      {"pilula": "PAVIO", "titulo": "O PAVIO", "cor": "laranja",
+       "descricao": ["Sem estourar, ele *ainda pode explodir*.", "Parece apagado, mas *pode reacender sozinho*."],
+       "selo": {"texto": "PODE EXPLODIR!", "quando": "explodir"}},
+      {"pilula": "O ERRO", "titulo": "O ERRO", "cor": "vermelho",
+       "descricao": ["Chegar perto, pegar ou *acender de novo*.", "Se estourar, *pega nas mãos e no rosto*."],
+       "selo": {"texto": "NÃO CHEGUE PERTO!", "quando": "estoura"}},
+      {"pilula": "ESPERA", "titulo": "A ESPERA", "cor": "azul",
+       "descricao": ["Espere *pelo menos 20 minutos*,", "*bem longe* dele."],
+       "selo": {"texto": "20 MINUTOS!", "quando": "minutos"}},
+      {"pilula": "O CERTO", "titulo": "O CERTO", "cor": "verde",
+       "descricao": ["Depois, *encharque com bastante água*", "ou *mergulhe num balde*, e só aí jogue fora."],
+       "selo": {"texto": "ÁGUA NELE!", "quando": "água"}}
+    ],
+    "enquete": "JÁ VIU UM ROJÃO FALHAR?",
+    "fim": {"descricao": ["Vai ter *fogos na sua virada*?", "*Manda esse vídeo* pra quem vai soltar!"],
+            "selo": "SEGUE O FAÍSCA!"}
+  },
+  "cenas": [
+    {"passo": 0, "narracao": "O rojão não estourou... dá pra acender de novo? Cuidado: ele pode não ter apagado.",
+     "pose": ["apontando", "nervoso@cuidado"], "destaques": {"não ter apagado": "vermelho"}},
+    {"passo": 1, "narracao": "Os bombeiros avisam: mesmo sem estourar, ele ainda pode explodir. Parece que apagou, mas pode pegar fogo de novo sozinho.",
+     "pose": ["explicando", "nervoso@explodir", "olhala@parece"],
+     "destaques": {"ainda pode explodir": "vermelho", "de novo sozinho": "laranja"}},
+    {"passo": 2, "narracao": "E o erro é chegar perto pra olhar, pegar na mão ou acender de novo. Se ele estoura nessa hora, pega nas mãos e no rosto.",
+     "pose": ["explicando", "surpreso@estoura"],
+     "destaques": {"acender de novo": "vermelho", "mãos e no rosto": "vermelho"}},
+    {"passo": 3, "narracao": "A agência americana de segurança do consumidor manda esperar pelo menos vinte minutos, de longe.",
+     "pose": ["explicando", "apontando@minutos"], "destaques": {"vinte minutos": "azul", "de longe": "azul"}},
+    {"passo": 4, "narracao": "Depois, encharca com bastante água, ou mergulha num balde, antes de jogar fora.",
+     "pose": ["explicando", "joinha@balde"], "destaques": {"bastante água": "verde", "num balde": "verde"}},
+    {"passo": 4, "enquete": true, "narracao": "Você já viu um rojão falhar? Comenta aí: sim ou não.",
+     "pose": ["pensando", "explicando@comenta"]},
+    {"passo": "fim", "narracao": "Antes de chegar perto de um rojão que falhou, lembra...", "pose": "acenando"}
+  ]
+}

@@ -103,6 +103,12 @@ _Cada item entra com a nota, o número de vídeos e a data._
   geladeira? O erro é deixar a panela horas esfriando na pia."). A Windsor vai até 26/12 e não mudou:
   panela 57%, pisca-pisca 64% e garrafa 46% assistidos no YouTube. Nota de 48 h (`aprender`): panela
   +0,72, pisca-pisca +0,05, garrafa −0,20, botão −0,57. (1 vídeo no Instagram: pista, não prova.)
+  Em 2026-12-30: com 60 h, a comida quase parou no Instagram (1.789 views; 1.777 com 36 h) e tinha 1.044
+  no YouTube. Pela Windsor, foi o vídeo que menos segurou gente no YouTube: 41% assistido (22 s de 46 s),
+  contra 46% da garrafa, 57% da panela e 64% do pisca-pisca. O gancho de contradição já dá a resposta na
+  primeira frase ("O erro é deixar a panela horas esfriando na pia"): pode espalhar no Instagram e, ao
+  mesmo tempo, deixar menos motivo para ficar até o fim no YouTube (1 vídeo: pista). Nota de 48 h
+  (`aprender`): comida +0,80, panela +0,12, pisca-pisca −0,02, garrafa −0,07, botão −0,83.
 
 ## Evitar
 
@@ -174,6 +180,7 @@ formatos dele; as de imagens e mapas, só no modo imagens):
   com 84 h, 60 h e 12 h no ar.
   Em 2026-12-28, os cinco vídeos seguiam com 0 views no TikTok pelo Buffer, de 12 h a 132 h no ar.
   Em 2026-12-29, os seis seguiam com 0 views no TikTok pelo Buffer, de 12 h a 156 h no ar.
+  Em 2026-12-30, os sete seguiam com 0 views no TikTok pelo Buffer, de 12 h a 180 h no ar.
   Conta comercial não entra no Creator Rewards.
 
 ## Preferências do dono
@@ -203,7 +210,7 @@ Vindas do Planisfério: em 2026-12-16, ao criar o canal, o dono escolheu as quat
 | Hipótese | Variável | Vídeos | Resultado parcial |
 |---|---|---|---|
 | "Para que serve X?", sobre um detalhe de um objeto comum, segura mais gente no começo e traz mais views da busca que o mito-vs-fato (padrão viral da pesquisa de 2026-12-21: "Para que serve o L do câmbio automático?", 3,3 milhões em 3 dias) | formato: explicacao | `botao-recircular-ar-carro` (no ar desde 26/12, 19h; 39 s) | 6 views no YouTube com 12 h, contra 1.258 da panela no mesmo ponto (2026-12-27). Com 36 h, 10 views (a comida quente fez 1.007 com 12 h), com o envio igual ao dos outros: o YouTube não distribuiu o vídeo, e o formato não pode ser medido por ele. No Instagram, 142 views com 36 h, no normal dos outros (111 a 193). A conferir pelo dono no YouTube Studio: algum aviso no vídeo (2026-12-28). Pela Windsor, 6 views no YouTube no primeiro dia, contra 1.142 a 1.259 dos outros: o YouTube não distribuiu (2026-12-29) |
-| Comparação com a resposta só no fim segura mais gente até o fim e rende mais votos na enquete que o mito-vs-fato (padrão viral da mesma pesquisa: quiz dos carros clássicos, 1,5 milhão) | formato: comparacao | `ar-condicionado-ou-janela` (no ar desde 28/12, 19h; 49 s) | Saiu no TikTok e no Instagram; o YouTube recusou pelo limite de posts por dia do Buffer, e o teste fica sem a retenção do YouTube até o vídeo ser mandado de novo lá (2026-12-29) |
+| Comparação com a resposta só no fim segura mais gente até o fim e rende mais votos na enquete que o mito-vs-fato (padrão viral da mesma pesquisa: quiz dos carros clássicos, 1,5 milhão) | formato: comparacao | `ar-condicionado-ou-janela` (no ar desde 28/12, 19h; 49 s) | Saiu no TikTok e no Instagram; o YouTube recusou pelo limite de posts por dia do Buffer, e o teste fica sem a retenção do YouTube até o vídeo ser mandado de novo lá (2026-12-29). No Instagram, 157 views com 36 h, no normal dos outros (111 a 194) (2026-12-30) |
 | Vídeo de 40 a 42 s, com passos mais curtos (uma ideia e um desenho por passo), segura mais gente do meio para o fim que os de 44 a 47 s (a garrafa, com 44 s, teve 46% assistido no YouTube; mediana dos 16 antigos com mais de 400 views, 55%) | duração | panela de pressão (no ar em 25/12); botão de recircular o ar (39 s, no ar em 26/12, que também testa o formato) | A panela saiu com 44 s (a gravação foi mais lenta que a estimativa de 42 s), quase a duração da garrafa: mede mais os 3 passos curtos que a duração. Contra a hipótese: o pisca-pisca, com 46 s, teve 64% (2026-12-26). Retenção da panela e do botão ainda fora da Windsor (2026-12-27). Pela Windsor, a panela (44 s, 3 passos curtos) teve 57% assistido, entre a garrafa (46%, 44 s) e o pisca-pisca (64%, 46 s): até aqui, a duração não separa os vídeos. O botão (39 s) não foi distribuído no YouTube e não mede nada (2026-12-28). |
 | Pergunta-resposta com o gancho num número e a conta montada na tela segura mais gente até o fim que o mito-vs-fato (o pisca-pisca teve 64% assistido no YouTube; a garrafa, 46%) | formato: pergunta-resposta, gancho: numero | pisca-pisca; rolha do espumante (pauta de 31/12) | 1 vídeo (2026-12-26) |
 | Título de emergência com "NUNCA faça X" ("Pneu estourou na estrada? NUNCA pise fundo no freio") segura mais gente nos primeiros segundos e traz mais views que o título "Pode...?" (padrão viral da pesquisa de 2026-12-28: um canal de 6,1 mil inscritos fez 1,7 milhão duas vezes com emergências no carro, em desenho 2D) | título e gancho | pauta de 3/1 (pneu estourou), contra a comida quente (27/12, mito-vs-fato com gancho de contradição e título "Pode...?") | ainda sem vídeo |
