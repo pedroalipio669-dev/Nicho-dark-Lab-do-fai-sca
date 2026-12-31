@@ -109,6 +109,14 @@ _Cada item entra com a nota, o número de vídeos e a data._
   primeira frase ("O erro é deixar a panela horas esfriando na pia"): pode espalhar no Instagram e, ao
   mesmo tempo, deixar menos motivo para ficar até o fim no YouTube (1 vídeo: pista). Nota de 48 h
   (`aprender`): comida +0,80, panela +0,12, pisca-pisca −0,02, garrafa −0,07, botão −0,83.
+  Em 2026-12-31: no YouTube, os quatro vídeos distribuídos pararam entre 1 mil e 1,3 mil views, quase os
+  mesmos números de ontem: garrafa 1.229 (204 h), pisca-pisca 1.179 (180 h), panela 1.292 (132 h) e
+  comida 1.046 (84 h). Cada vídeo parece ganhar um primeiro lote de 1 mil a 1,3 mil views nos primeiros
+  dias e depois quase para: passar disso depende de o vídeo segurar e trazer mais gente nesse começo. Os
+  dois vídeos antigos que passaram de 1.700 eram de combustível (etanol, 2.561 views e 54% assistido;
+  celular no posto, 1.729 e 68%). No Instagram, a comida parou em 1.790; o ar-condicionado (161 com 60 h)
+  e o celular no sol (153 com 36 h) ficaram no normal (111 a 194). Nota de 48 h (`aprender`): comida
+  +0,88, panela +0,14, pisca-pisca −0,02, garrafa −0,07, ar-condicionado −0,16, botão −0,82.
 
 ## Evitar
 
@@ -181,6 +189,7 @@ formatos dele; as de imagens e mapas, só no modo imagens):
   Em 2026-12-28, os cinco vídeos seguiam com 0 views no TikTok pelo Buffer, de 12 h a 132 h no ar.
   Em 2026-12-29, os seis seguiam com 0 views no TikTok pelo Buffer, de 12 h a 156 h no ar.
   Em 2026-12-30, os sete seguiam com 0 views no TikTok pelo Buffer, de 12 h a 180 h no ar.
+  Em 2026-12-31, os sete seguiam com 0 views no TikTok pelo Buffer, de 36 h a 204 h no ar.
   Conta comercial não entra no Creator Rewards.
 
 ## Preferências do dono

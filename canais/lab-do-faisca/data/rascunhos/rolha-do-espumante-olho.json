@@ -1,0 +1,53 @@
+{
+  "id": "rolha-do-espumante-olho",
+  "idioma": "pt-BR",
+  "nicho": "ciencia",
+  "formato": "pergunta-resposta",
+  "tipo_gancho": "numero",
+  "titulo": "A rolha do espumante pode machucar o olho?",
+  "legenda": "A rolha do espumante pode sair a 80 km/h e chegar no olho em 0,05 segundo, mais rápido que o reflexo de piscar. O certo: bem gelado, sem sacudir, pano em cima da rolha, garrafa inclinada para longe das pessoas, e gire a garrafa, não a rolha. Você já viu uma rolha acertar alguém?",
+  "hashtags": ["#espumante", "#reveillon", "#anonovo", "#curiosidades"],
+  "fontes": [
+    "https://www.sciencedaily.com/releases/2012/12/121217091015.htm",
+    "https://medicalxpress.com/news/2023-12-eye-specialists-injuries-due-corks.html",
+    "https://www.metropoles.com/saude/fim-de-ano-lesoes-nos-olhos"
+  ],
+  "hipotese": "Teste em andamento: 2º vídeo da hipótese 'pergunta-resposta com o gancho num número e a conta na tela' (o pisca-pisca teve 64% assistido). Sai horas antes da virada. Mede: % assistido acima de 55% e views acima de 1.300. O gancho guarda a resposta para o meio ('dá pra desviar?'), depois dos 41% da comida no YouTube.",
+  "tela": {
+    "gancho": {"pilula": "A ROLHA PODE SAIR A 80 KM/H...", "pergunta": "DÁ PRA DESVIAR?",
+               "no_final": "NO FINAL: O JEITO CERTO DE ABRIR!"},
+    "passos": [
+      {"pilula": "PRESSÃO", "titulo": "A PRESSÃO", "cor": "azul",
+       "descricao": ["Lá dentro, a pressão chega a *90 libras*:", "*mais que no pneu* do carro."],
+       "selo": {"texto": "90 LIBRAS!", "quando": "noventa"}},
+      {"pilula": "TEMPO", "titulo": "O TEMPO", "cor": "laranja",
+       "descricao": ["80 km/h = *22 metros por segundo*.", "Chega no olho em *0,05 segundo*."],
+       "selo": {"texto": "0,05 SEGUNDO!", "quando": "centésimos"}},
+      {"pilula": "O OLHO", "titulo": "O OLHO", "cor": "vermelho",
+       "descricao": ["Pode dar *sangramento no olho*,", "*descolamento de retina* e até *cegueira*."],
+       "selo": {"texto": "PODE CEGAR!", "quando": "cegueira"}},
+      {"pilula": "O CERTO", "titulo": "O CERTO", "cor": "verde",
+       "descricao": ["*Bem gelado* e *sem sacudir*. *Pano na rolha*,", "inclinado pra longe e *gire a garrafa*."],
+       "selo": {"texto": "GIRA A GARRAFA!", "quando": "gira"}}
+    ],
+    "enquete": "JÁ VIU ROLHA ACERTAR ALGUÉM?",
+    "fim": {"descricao": ["Vai ter *espumante na virada*?", "*Manda esse vídeo* pra quem vai abrir!"],
+            "selo": "SEGUE O FAÍSCA!"}
+  },
+  "cenas": [
+    {"passo": 0, "narracao": "A rolha do espumante pode sair a oitenta por hora... dá pra desviar?",
+     "pose": ["apontando", "surpreso@desviar"], "destaques": {"oitenta por hora": "azul"}},
+    {"passo": 1, "narracao": "Lá dentro, a pressão chega a noventa libras, mais que no pneu do carro.",
+     "pose": ["explicando", "surpreso@noventa"], "destaques": {"noventa libras": "azul", "pneu do carro": "laranja"}},
+    {"passo": 2, "narracao": "Não dá: a oitenta por hora, ela chega no olho de quem abre em cinco centésimos de segundo, mais rápido que o reflexo de piscar.",
+     "pose": ["explicando", "nervoso@olho"],
+     "destaques": {"cinco centésimos de segundo": "azul", "reflexo de piscar": "vermelho"}},
+    {"passo": 3, "narracao": "Os oftalmologistas alertam: a pancada pode causar sangramento no olho, descolamento de retina e até cegueira.",
+     "pose": ["explicando", "nervoso@cegueira"], "destaques": {"descolamento de retina": "vermelho", "cegueira": "vermelho"}},
+    {"passo": 4, "narracao": "O certo: espumante bem gelado e sem sacudir. Pano em cima da rolha, garrafa inclinada pra longe das pessoas, e gira a garrafa, não a rolha.",
+     "pose": ["explicando", "joinha@gira"], "destaques": {"bem gelado": "verde", "gira a garrafa": "verde"}},
+    {"passo": 4, "enquete": true, "narracao": "Você já viu uma rolha acertar alguém? Comenta aí: sim ou não.",
+     "pose": ["pensando", "explicando@comenta"]},
+    {"passo": "fim", "narracao": "Antes de estourar o espumante na virada, lembra...", "pose": "acenando"}
+  ]
+}
