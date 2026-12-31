@@ -590,7 +590,7 @@ TXT_45 = _texto("45°", 50, AZUL)
 def passo_4(q, t, c):
     q.alpha_composite(VEU)
     tge, tsa, tpa, tin = c.t("gelado"), c.t("sacudir"), c.t("pano"), c.t("inclinada")
-    tpe, tgi, tro = c.t("pessoas"), c.t("gira"), c.t("rolha#2")
+    tpe, tgi, tga, tro = c.t("pessoas"), c.t("gira"), c.t("garrafa#2"), c.t("rolha#2")
     t_enq = c.t("você") - 0.3
     u = t
     v = 1 - clamp((t - t_enq) / 0.3)        # tudo sai quando entra a enquete
@@ -652,7 +652,7 @@ def passo_4(q, t, c):
         if r > 0.01:
             _colar(cena, ROLHA, 900, 700, escala=0.9 * r, rot=12 * math.sin(u * 5))
             _colar(cena, XIS, 950, 650, escala=0.62 * pop(t, tro + 0.05, 0.26, 2.2))
-        _colar(cena, CERTO, 880, 980, escala=0.9 * pop(t, tro + 0.45, 0.28, 2.4))
+        _colar(cena, CERTO, 880, 980, escala=0.9 * pop(t, tga + 0.3, 0.28, 2.4))   # o certo: girar a garrafa
         q.alpha_composite(cena if v > 0.99 else com_alfa(cena, v))
     # na enquete: a garrafinha pulando em cima do cartão
     e = pop(t, t_enq + 0.15, 0.35, 2.0)
@@ -696,4 +696,4 @@ def sons(por):
     por(whirr(0.5, 300, 500, 0.012), p4.t("inclinada"))
     por(whirr(0.9, 400, 700, 0.012), p4.t("gira"))
     por(plop(0.025, 500, 250, 0.12), p4.t("rolha#2") + 0.3)
-    por(chime(0.035), p4.t("rolha#2") + 0.45)
+    por(chime(0.035), p4.t("garrafa#2") + 0.3)
