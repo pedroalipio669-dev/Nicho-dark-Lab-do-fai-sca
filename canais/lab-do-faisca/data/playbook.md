@@ -117,6 +117,16 @@ _Cada item entra com a nota, o número de vídeos e a data._
   celular no posto, 1.729 e 68%). No Instagram, a comida parou em 1.790; o ar-condicionado (161 com 60 h)
   e o celular no sol (153 com 36 h) ficaram no normal (111 a 194). Nota de 48 h (`aprender`): comida
   +0,88, panela +0,14, pisca-pisca −0,02, garrafa −0,07, ar-condicionado −0,16, botão −0,82.
+  Em 2027-01-01: o YouTube não mexeu desde ontem (Buffer e Windsor: garrafa 1.229, pisca-pisca 1.179,
+  panela 1.293, comida 1.044). Pelas leituras de cada dia, os vídeos fizeram quase todas as views nas
+  primeiras 24 a 48 h e depois ganharam de 0 a 20 por dia. Dois vídeos não estão no YouTube: o
+  ar-condicionado (28/12) falhou na hora de sair ("limite diário de posts do canal") e o celular no sol
+  (29/12) foi recusado pelo Buffer ("publicação automática no YouTube não disponível no plano grátis
+  agora"). Segundo a central de ajuda do Buffer (lida em 2026-12-31), ele pausou os Shorts automáticos
+  no plano grátis por um limite do Google, sem data para voltar; no grátis, só o Notify Me (aviso no
+  celular e post à mão no app do YouTube). A rolha (31/12) ficou esperando aprovação e não saiu. Nota de
+  48 h (`aprender`): comida +0,95, panela +0,15, pisca-pisca −0,01, garrafa −0,06, ar-condicionado
+  −0,15, celular −0,18, botão −0,81.
 
 ## Evitar
 
@@ -190,6 +200,7 @@ formatos dele; as de imagens e mapas, só no modo imagens):
   Em 2026-12-29, os seis seguiam com 0 views no TikTok pelo Buffer, de 12 h a 156 h no ar.
   Em 2026-12-30, os sete seguiam com 0 views no TikTok pelo Buffer, de 12 h a 180 h no ar.
   Em 2026-12-31, os sete seguiam com 0 views no TikTok pelo Buffer, de 36 h a 204 h no ar.
+  Em 2027-01-01, os sete seguiam com 0 views no TikTok pelo Buffer, de 60 h a 228 h no ar.
   Conta comercial não entra no Creator Rewards.
 
 ## Preferências do dono
