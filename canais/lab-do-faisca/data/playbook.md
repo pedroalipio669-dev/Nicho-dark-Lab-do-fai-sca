@@ -127,6 +127,11 @@ _Cada item entra com a nota, o número de vídeos e a data._
   celular e post à mão no app do YouTube). A rolha (31/12) ficou esperando aprovação e não saiu. Nota de
   48 h (`aprender`): comida +0,95, panela +0,15, pisca-pisca −0,01, garrafa −0,06, ar-condicionado
   −0,15, celular −0,18, botão −0,81.
+  Em 2027-01-02: quase nada mudou desde ontem (de 0 a 3 views a mais por vídeo; YouTube pela Windsor:
+  garrafa 1.229, pisca-pisca 1.179, panela 1.293, comida 1.045, botão 16; Instagram: comida 1.792, os
+  outros de 112 a 194). O último vídeo novo saiu em 29/12 (o celular no sol, só no TikTok e no
+  Instagram): como cada vídeo faz as views nos dois primeiros dias, sem vídeo novo o canal não cresce.
+  Nota de 48 h (`aprender`): a mesma de ontem.
 
 ## Evitar
 
@@ -201,6 +206,7 @@ formatos dele; as de imagens e mapas, só no modo imagens):
   Em 2026-12-30, os sete seguiam com 0 views no TikTok pelo Buffer, de 12 h a 180 h no ar.
   Em 2026-12-31, os sete seguiam com 0 views no TikTok pelo Buffer, de 36 h a 204 h no ar.
   Em 2027-01-01, os sete seguiam com 0 views no TikTok pelo Buffer, de 60 h a 228 h no ar.
+  Em 2027-01-02, os sete seguiam com 0 views no TikTok pelo Buffer, de 84 h a 252 h no ar.
   Conta comercial não entra no Creator Rewards.
 
 ## Preferências do dono

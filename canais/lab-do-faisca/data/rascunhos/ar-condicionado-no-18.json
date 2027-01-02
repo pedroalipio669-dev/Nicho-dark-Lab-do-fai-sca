@@ -1,0 +1,101 @@
+{
+  "id": "ar-condicionado-no-18",
+  "idioma": "pt-BR",
+  "nicho": "ciencia",
+  "formato": "mito-vs-fato",
+  "tipo_gancho": "pergunta",
+  "titulo": "Ar-condicionado no 18 °C gela mais rápido?",
+  "legenda": "Colocar o ar-condicionado no 18 °C não gela mais rápido: o número do controle é só a meta, e no 18 ou no 23 ele esfria no mesmo ritmo. No 18, ele fica mais tempo ligado e a conta de luz sobe; o Inmetro recomenda 23 °C. Você põe no 18?",
+  "hashtags": ["#arcondicionado", "#contadeluz", "#calor", "#curiosidades"],
+  "fontes": [
+    "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/noticias/2026/confira-cinco-dicas-do-inmetro-para-economizar-energia-com-o-uso-do-ar-condicionado",
+    "https://www.xataka.com.br/diversos/deixar-ar-condicionado-9-000-btus-no-18-c-nao-gela-mais-rapido-e-faz-conta-luz-subir-ajuste-23-c-e-24-c-para-gastar-bem-mes",
+    "https://catracalivre.com.br/noticias/ligar-o-ar-em-16-c-nao-gela-o-quarto-mais-rapido-e-faz-o-aparelho-trabalhar-por-mais-tempo/"
+  ],
+  "hipotese": "Fórmula do canal (dinheiro, a conta de luz) no calor do verão: views acima de 1.300 e views da busca por mais de uma semana. O gancho guarda a resposta para o primeiro passo (a comida deu a resposta já no gancho e teve 41% assistido no YouTube), e a corrida das duas barras mostra a resposta na tela.",
+  "tela": {
+    "gancho": {
+      "pilula": "VOCÊ PÕE O AR NO 18 °C...",
+      "pergunta": "GELA MAIS RÁPIDO?",
+      "no_final": "NO FINAL: O NÚMERO QUE ECONOMIZA!"
+    },
+    "passos": [
+      {
+        "pilula": "A META",
+        "titulo": "O NÚMERO É A META",
+        "cor": "roxo",
+        "descricao": ["O número do controle *não é velocidade*:", "é onde o aparelho *para de forçar*."],
+        "selo": {"texto": "É A META!", "quando": "meta"}
+      },
+      {
+        "pilula": "O RITMO",
+        "titulo": "O MESMO RITMO",
+        "cor": "azul",
+        "descricao": ["No *18* ou no *23*, ele gela no *mesmo ritmo*:", "*já está no máximo*."],
+        "selo": {"texto": "MESMO RITMO!", "quando": "ritmo"}
+      },
+      {
+        "pilula": "A CONTA",
+        "titulo": "A CONTA DE LUZ",
+        "cor": "vermelho",
+        "descricao": ["No *18*, ele *não para de forçar*:", "fica *mais tempo ligado*."],
+        "selo": {"texto": "CONTA MAIS ALTA!", "quando": "sobe"}
+      },
+      {
+        "pilula": "O CERTO",
+        "titulo": "O CERTO: 23 °C",
+        "cor": "verde",
+        "descricao": ["O *Inmetro* recomenda *23 °C*. E ajuda:", "*porta e janela fechadas*, *cortina* e *filtro limpo*."],
+        "selo": {"texto": "23 °C!", "quando": "vinte"}
+      }
+    ],
+    "enquete": "VOCÊ PÕE NO 18?",
+    "fim": {
+      "descricao": ["Tem alguém aí que *briga pelo controle*?", "*Manda esse vídeo* pra essa pessoa!"],
+      "selo": "SEGUE O FAÍSCA!"
+    }
+  },
+  "cenas": [
+    {
+      "passo": 0,
+      "narracao": "Você põe o ar-condicionado no dezoito... ele gela mais rápido?",
+      "pose": ["apontando", "pensando@gela"],
+      "destaques": {"dezoito": "azul", "gela mais rápido": "laranja"}
+    },
+    {
+      "passo": 1,
+      "narracao": "Não gela! O número do controle não é a velocidade, é a meta: onde o aparelho para de forçar.",
+      "pose": ["surpreso", "explicando@número"],
+      "destaques": {"Não gela": "vermelho", "é a meta": "azul"}
+    },
+    {
+      "passo": 2,
+      "narracao": "No dezoito ou no vinte e três, ele gela no mesmo ritmo: já está no máximo.",
+      "pose": ["explicando", "olhala@ritmo"],
+      "destaques": {"mesmo ritmo": "azul"}
+    },
+    {
+      "passo": 3,
+      "narracao": "A diferença vem depois: no dezoito, ele não para de forçar. Fica mais tempo ligado... e a conta de luz sobe.",
+      "pose": ["explicando", "nervoso@conta"],
+      "destaques": {"não para de forçar": "vermelho", "conta de luz sobe": "vermelho"}
+    },
+    {
+      "passo": 4,
+      "narracao": "O Inmetro recomenda vinte e três graus. E o que ajuda de verdade: porta e janela fechadas, cortina e filtro limpo.",
+      "pose": ["joinha", "explicando@porta"],
+      "destaques": {"vinte e três graus": "verde", "filtro limpo": "verde"}
+    },
+    {
+      "passo": 4,
+      "enquete": true,
+      "narracao": "E você, põe no dezoito? Comenta aí: sim ou não.",
+      "pose": ["pensando", "explicando@comenta"]
+    },
+    {
+      "passo": "fim",
+      "narracao": "Então, antes de pegar o controle, lembra...",
+      "pose": "acenando"
+    }
+  ]
+}
